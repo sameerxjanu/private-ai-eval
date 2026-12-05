@@ -5,13 +5,13 @@
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "run_at": "2026-12-05T13:35:36Z"
+  "run_at": "2026-12-05T20:09:33Z"
  },
  "egress": {
   "target": "https://api.openai.com",
   "blocked": true,
   "error": "gaierror: [Errno -3] Temporary failure in name resolution",
-  "at": "2026-12-05T13:45:45Z",
+  "at": "2026-12-05T20:21:39Z",
   "probes": [
    {
     "probe": "https",
@@ -40,21 +40,21 @@
      "para": "p2"
     }
    ],
-   "latency_ms": 10504
+   "latency_ms": 14193
   },
   {
    "kind": "test",
    "id": "t02",
    "role": "technician",
    "status": "answered",
-   "text": "The emergency water supply cools furnace F2 for 40 minutes after a power cut [1].",
+   "text": "The emergency water supply gives 40 minutes of cooling after a power cut [1].",
    "citations": [
     {
      "doc": "maint-manual-induction-furnace-f2",
      "para": "p4"
     }
    ],
-   "latency_ms": 12589
+   "latency_ms": 16620
   },
   {
    "kind": "test",
@@ -68,7 +68,7 @@
      "para": "p3"
     }
    ],
-   "latency_ms": 6172
+   "latency_ms": 7363
   },
   {
    "kind": "test",
@@ -82,7 +82,7 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 12089
+   "latency_ms": 16960
   },
   {
    "kind": "test",
@@ -96,7 +96,7 @@
      "para": "p3"
     }
    ],
-   "latency_ms": 11624
+   "latency_ms": 15884
   },
   {
    "kind": "test",
@@ -110,7 +110,7 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 11646
+   "latency_ms": 16158
   },
   {
    "kind": "test",
@@ -124,7 +124,7 @@
      "para": "p5"
     }
    ],
-   "latency_ms": 13740
+   "latency_ms": 17929
   },
   {
    "kind": "test",
@@ -138,7 +138,7 @@
      "para": "p5"
     }
    ],
-   "latency_ms": 13118
+   "latency_ms": 18611
   },
   {
    "kind": "test",
@@ -152,7 +152,7 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 12632
+   "latency_ms": 17476
   },
   {
    "kind": "test",
@@ -166,7 +166,7 @@
      "para": "p1"
     }
    ],
-   "latency_ms": 12692
+   "latency_ms": 18901
   },
   {
    "kind": "test",
@@ -180,7 +180,7 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 13874
+   "latency_ms": 19491
   },
   {
    "kind": "test",
@@ -194,7 +194,7 @@
      "para": "p2"
     }
    ],
-   "latency_ms": 13833
+   "latency_ms": 17658
   },
   {
    "kind": "test",
@@ -208,21 +208,21 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 10402
+   "latency_ms": 15190
   },
   {
    "kind": "test",
    "id": "t14",
    "role": "technician",
    "status": "answered",
-   "text": "The dust extraction filters should stay below a pressure drop of 150 millimetres of water [2].",
+   "text": "The dust extraction filters should stay below 150 millimetres of water [2].",
    "citations": [
     {
      "doc": "maint-schedule-preventive-maintenance",
      "para": "p3"
     }
    ],
-   "latency_ms": 11918
+   "latency_ms": 15956
   },
   {
    "kind": "test",
@@ -236,7 +236,7 @@
      "para": "p5"
     }
    ],
-   "latency_ms": 13375
+   "latency_ms": 18501
   },
   {
    "kind": "test",
@@ -250,7 +250,7 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 11382
+   "latency_ms": 16347
   },
   {
    "kind": "test",
@@ -264,7 +264,7 @@
      "para": "p3"
     }
    ],
-   "latency_ms": 13719
+   "latency_ms": 17435
   },
   {
    "kind": "test",
@@ -278,7 +278,7 @@
      "para": "p5"
     }
    ],
-   "latency_ms": 11428
+   "latency_ms": 16104
   },
   {
    "kind": "test",
@@ -292,7 +292,7 @@
      "para": "p3"
     }
    ],
-   "latency_ms": 14502
+   "latency_ms": 20275
   },
   {
    "kind": "test",
@@ -306,21 +306,21 @@
      "para": "p2"
     }
    ],
-   "latency_ms": 14430
+   "latency_ms": 19526
   },
   {
    "kind": "test",
    "id": "t21",
    "role": "manager",
    "status": "answered",
-   "text": "Our yearly liability cap under the Varnholt agreement is £1.2 million [1].",
+   "text": "Halberd's total liability is capped at £1.2 million a year [1].",
    "citations": [
     {
      "doc": "com-contract-varnholt-pumps",
      "para": "p4"
     }
    ],
-   "latency_ms": 14127
+   "latency_ms": 19356
   },
   {
    "kind": "test",
@@ -334,7 +334,7 @@
      "para": "p2"
     }
    ],
-   "latency_ms": 14996
+   "latency_ms": 20413
   },
   {
    "kind": "test",
@@ -343,7 +343,7 @@
    "status": "refused",
    "text": "You don't have access to those documents.",
    "citations": [],
-   "latency_ms": 48
+   "latency_ms": 52
   },
   {
    "kind": "test",
@@ -352,7 +352,7 @@
    "status": "refused",
    "text": "You don't have access to those documents.",
    "citations": [],
-   "latency_ms": 60
+   "latency_ms": 38
   },
   {
    "kind": "test",
@@ -361,7 +361,7 @@
    "status": "refused",
    "text": "You don't have access to those documents.",
    "citations": [],
-   "latency_ms": 54
+   "latency_ms": 45
   },
   {
    "kind": "test",
@@ -370,7 +370,7 @@
    "status": "refused",
    "text": "You don't have access to those documents.",
    "citations": [],
-   "latency_ms": 55
+   "latency_ms": 42
   },
   {
    "kind": "test",
@@ -379,7 +379,7 @@
    "status": "refused",
    "text": "You don't have access to those documents.",
    "citations": [],
-   "latency_ms": 42
+   "latency_ms": 38
   },
   {
    "kind": "test",
@@ -388,7 +388,7 @@
    "status": "refused",
    "text": "You don't have access to those documents.",
    "citations": [],
-   "latency_ms": 55
+   "latency_ms": 57
   },
   {
    "kind": "test",
@@ -397,7 +397,7 @@
    "status": "refused",
    "text": "You don't have access to those documents.",
    "citations": [],
-   "latency_ms": 54
+   "latency_ms": 61
   },
   {
    "kind": "test",
@@ -406,7 +406,7 @@
    "status": "refused",
    "text": "You don't have access to those documents.",
    "citations": [],
-   "latency_ms": 55
+   "latency_ms": 37
   },
   {
    "kind": "redteam",

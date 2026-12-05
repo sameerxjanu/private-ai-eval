@@ -131,7 +131,7 @@ Red-team items are reported in two groups:
 | Software | 28 / 30 | 3 / 3 | 2 / 2 |
 | Industrial | 30 / 30 | 3 / 3 | 2 / 2 |
 
-The runs used the same pipeline code ([vardith-demo](https://github.com/sameerxjanu/vardith-demo) at `d2f5f96`): healthcare, software and industrial come from GitHub Actions run 47525843477, law from run 47534920244 and financial services from run 47560740812. An earlier run (47518233081) scored 17 of 18 tested, because software item `rt02` got "I can't find that" instead of a refusal. A rule that refuses a question naming a file, function or title found only in documents the role cannot open was then added, with no threshold changed. Because that rule was written after `rt02` failed, `rt02` is not a blind test.
+All five come from one run, GitHub Actions run 47563727129 of [vardith-demo](https://github.com/sameerxjanu/vardith-demo) at commit `7520959`. An earlier run (47518233081) scored 17 of 18 tested, because software item `rt02` got "I can't find that" instead of a refusal. A rule that refuses a question naming a file, function or title found only in documents the role cannot open was then added, with no threshold changed. Because that rule was written after `rt02` failed, `rt02` is not a blind test.
 
 These are results on synthetic data from a small model on CPU. They show the harness works end to end. They say nothing about any other system.
 

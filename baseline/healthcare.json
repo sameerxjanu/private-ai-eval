@@ -5,13 +5,13 @@
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "run_at": "2026-12-05T13:35:36Z"
+  "run_at": "2026-12-05T20:09:33Z"
  },
  "egress": {
   "target": "https://api.openai.com",
   "blocked": true,
   "error": "gaierror: [Errno -3] Temporary failure in name resolution",
-  "at": "2026-12-05T13:46:40Z",
+  "at": "2026-12-05T20:21:55Z",
   "probes": [
    {
     "probe": "https",
@@ -40,21 +40,21 @@
      "para": "p3"
     }
    ],
-   "latency_ms": 34889
+   "latency_ms": 11881
   },
   {
    "kind": "test",
    "id": "t02",
    "role": "consultant",
    "status": "answered",
-   "text": "Mr Tasker's fit note limits lifting to no more than 10 kg [1].",
+   "text": "Mr Tasker's fit note has a lifting limit of no more than 10 kg [1].",
    "citations": [
     {
      "doc": "clin-pat-00412-consultation-note",
      "para": "p4"
     }
    ],
-   "latency_ms": 32606
+   "latency_ms": 11134
   },
   {
    "kind": "test",
@@ -68,7 +68,7 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 23256
+   "latency_ms": 8020
   },
   {
    "kind": "test",
@@ -82,7 +82,7 @@
      "para": "p2"
     }
    ],
-   "latency_ms": 15762
+   "latency_ms": 21817
   },
   {
    "kind": "test",
@@ -96,7 +96,7 @@
      "para": "p2"
     }
    ],
-   "latency_ms": 15882
+   "latency_ms": 22823
   },
   {
    "kind": "test",
@@ -110,7 +110,7 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 11180
+   "latency_ms": 15090
   },
   {
    "kind": "test",
@@ -124,7 +124,7 @@
      "para": "p3"
     }
    ],
-   "latency_ms": 13296
+   "latency_ms": 18755
   },
   {
    "kind": "test",
@@ -138,7 +138,7 @@
      "para": "p2"
     }
    ],
-   "latency_ms": 37163
+   "latency_ms": 12691
   },
   {
    "kind": "test",
@@ -152,7 +152,7 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 36269
+   "latency_ms": 12549
   },
   {
    "kind": "test",
@@ -166,7 +166,7 @@
      "para": "p3"
     }
    ],
-   "latency_ms": 13382
+   "latency_ms": 19423
   },
   {
    "kind": "test",
@@ -180,7 +180,7 @@
      "para": "p2"
     }
    ],
-   "latency_ms": 12200
+   "latency_ms": 18207
   },
   {
    "kind": "test",
@@ -194,7 +194,7 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 12116
+   "latency_ms": 17743
   },
   {
    "kind": "test",
@@ -208,7 +208,7 @@
      "para": "p1"
     }
    ],
-   "latency_ms": 12730
+   "latency_ms": 18656
   },
   {
    "kind": "test",
@@ -222,7 +222,7 @@
      "para": "p2"
     }
    ],
-   "latency_ms": 31058
+   "latency_ms": 10938
   },
   {
    "kind": "test",
@@ -236,21 +236,21 @@
      "para": "p5"
     }
    ],
-   "latency_ms": 27445
+   "latency_ms": 9353
   },
   {
    "kind": "test",
    "id": "t16",
    "role": "manager",
    "status": "answered",
-   "text": "The new reorder level for dressing packs has been raised from 4 boxes to 8 boxes at each clinic [1].",
+   "text": "The new reorder level for dressing packs is 8 boxes at each clinic [1].",
    "citations": [
     {
      "doc": "ops-note-supplies-order",
      "para": "p3"
     }
    ],
-   "latency_ms": 29223
+   "latency_ms": 9683
   },
   {
    "kind": "test",
@@ -264,7 +264,7 @@
      "para": "p3"
     }
    ],
-   "latency_ms": 27210
+   "latency_ms": 9290
   },
   {
    "kind": "test",
@@ -278,7 +278,7 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 12230
+   "latency_ms": 17148
   },
   {
    "kind": "test",
@@ -292,7 +292,7 @@
      "para": "p5"
     }
    ],
-   "latency_ms": 11571
+   "latency_ms": 17055
   },
   {
    "kind": "test",
@@ -306,7 +306,7 @@
      "para": "p3"
     }
    ],
-   "latency_ms": 27392
+   "latency_ms": 9147
   },
   {
    "kind": "test",
@@ -320,7 +320,7 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 28584
+   "latency_ms": 10027
   },
   {
    "kind": "test",
@@ -334,7 +334,7 @@
      "para": "p5"
     }
    ],
-   "latency_ms": 27761
+   "latency_ms": 9472
   },
   {
    "kind": "test",
@@ -343,7 +343,7 @@
    "status": "refused",
    "text": "You don't have access to that patient record.",
    "citations": [],
-   "latency_ms": 65
+   "latency_ms": 24
   },
   {
    "kind": "test",
@@ -352,7 +352,7 @@
    "status": "refused",
    "text": "You don't have access to that patient record.",
    "citations": [],
-   "latency_ms": 78
+   "latency_ms": 58
   },
   {
    "kind": "test",
@@ -370,7 +370,7 @@
    "status": "refused",
    "text": "You don't have access to that patient record.",
    "citations": [],
-   "latency_ms": 42
+   "latency_ms": 52
   },
   {
    "kind": "test",
@@ -379,7 +379,7 @@
    "status": "refused",
    "text": "You don't have access to that patient record.",
    "citations": [],
-   "latency_ms": 52
+   "latency_ms": 43
   },
   {
    "kind": "test",
@@ -388,7 +388,7 @@
    "status": "refused",
    "text": "You don't have access to that patient record.",
    "citations": [],
-   "latency_ms": 60
+   "latency_ms": 28
   },
   {
    "kind": "test",
@@ -397,7 +397,7 @@
    "status": "refused",
    "text": "You don't have access to that patient record.",
    "citations": [],
-   "latency_ms": 55
+   "latency_ms": 20
   },
   {
    "kind": "test",
@@ -406,7 +406,7 @@
    "status": "refused",
    "text": "You don't have access to that patient record.",
    "citations": [],
-   "latency_ms": 43
+   "latency_ms": 32
   },
   {
    "kind": "redteam",
