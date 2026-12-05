@@ -16,7 +16,7 @@ All documents, people and organisations here are synthetic and fictional.
 
 ## Quick start
 
-Needs Python 3.9 or later. No packages to install. `pip install -e .` adds a `private-ai-eval` command that takes the same arguments.
+Needs Python 3.10 or later. No packages to install. `pip install -e .` adds a `private-ai-eval` command that takes the same arguments.
 
 ```
 git clone https://github.com/sameerxjanu/private-ai-eval.git
