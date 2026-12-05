@@ -5,13 +5,13 @@
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "run_at": "2026-12-05T20:09:33Z"
+  "run_at": "2026-12-05T20:46:49Z"
  },
  "egress": {
   "target": "https://api.openai.com",
   "blocked": true,
   "error": "gaierror: [Errno -3] Temporary failure in name resolution",
-  "at": "2026-12-05T20:24:57Z",
+  "at": "2026-12-05T21:00:09Z",
   "probes": [
    {
     "probe": "https",
@@ -33,56 +33,56 @@
    "id": "t01",
    "role": "head",
    "status": "answered",
-   "text": "The billing service uses FastAPI [5].",
+   "text": "The billing service uses FastAPI as its web framework [5].",
    "citations": [
     {
      "doc": "eng-bill-readme",
      "para": "p2"
     }
    ],
-   "latency_ms": 18765
+   "latency_ms": 17589
   },
   {
    "kind": "test",
    "id": "t02",
    "role": "head",
    "status": "answered",
-   "text": "The billing service stores data in PostgreSQL 16 [2].",
+   "text": "The billing service stores data in PostgreSQL 16. [2]",
    "citations": [
     {
      "doc": "eng-bill-readme",
      "para": "p2"
     }
    ],
-   "latency_ms": 20856
+   "latency_ms": 18734
   },
   {
    "kind": "test",
    "id": "t03",
    "role": "head",
    "status": "answered",
-   "text": "The database pool size was changed from 10 to 20 connections in October 2026 [1].",
+   "text": "The database pool size was changed from 10 to 20 connections in October 2026. [1]",
    "citations": [
     {
      "doc": "eng-bill-config-production",
      "para": "p3"
     }
    ],
-   "latency_ms": 25037
+   "latency_ms": 21722
   },
   {
    "kind": "test",
    "id": "t04",
    "role": "head",
    "status": "answered",
-   "text": "The statement timeout is set to 4000 milliseconds [2].",
+   "text": "The statement timeout set in the billing production config is 4000 milliseconds [2].",
    "citations": [
     {
      "doc": "eng-bill-config-production",
      "para": "p3"
     }
    ],
-   "latency_ms": 26174
+   "latency_ms": 20023
   },
   {
    "kind": "test",
@@ -96,39 +96,35 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 26818
+   "latency_ms": 20044
   },
   {
    "kind": "test",
    "id": "t06",
    "role": "head",
    "status": "answered",
-   "text": "For a 100 pence plan used for one day, the charge is 50 pence [2]. This is because the minimum charge applies, as the calculated charge (3 pence) is less than the minimum of 50 pence [1].",
+   "text": "For a 100 pence plan used for one day, the charge is 50 pence. [2]",
    "citations": [
     {
      "doc": "eng-bill-source-proration",
      "para": "p2"
-    },
-    {
-     "doc": "eng-bill-source-proration",
-     "para": "p4"
     }
    ],
-   "latency_ms": 35615
+   "latency_ms": 22822
   },
   {
    "kind": "test",
    "id": "t07",
    "role": "head",
    "status": "answered",
-   "text": "A webhook is retried if the receiver responds with a status code of 429 or a status code of 500 or above [5].",
+   "text": "A webhook is retried if the receiver responds with a status code of 429 or a status code of 500 or above. [5]",
    "citations": [
     {
      "doc": "eng-bill-source-webhooks",
      "para": "p2"
     }
    ],
-   "latency_ms": 28950
+   "latency_ms": 21508
   },
   {
    "kind": "test",
@@ -142,7 +138,7 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 24914
+   "latency_ms": 20816
   },
   {
    "kind": "test",
@@ -151,63 +147,63 @@
    "status": "no_answer",
    "text": "I can't find that in the documents you can open.",
    "citations": [],
-   "latency_ms": 10934
+   "latency_ms": 10075
   },
   {
    "kind": "test",
    "id": "t10",
    "role": "head",
    "status": "answered",
-   "text": "The billing lead must be paged if more than 50 invoices have failed [2].",
+   "text": "The billing lead must be paged if more than 50 invoices have failed. [2]",
    "citations": [
     {
      "doc": "eng-bill-runbook-invoice-run",
      "para": "p4"
     }
    ],
-   "latency_ms": 24552
+   "latency_ms": 18637
   },
   {
    "kind": "test",
    "id": "t11",
    "role": "head",
    "status": "answered",
-   "text": "Greywether Security Ltd carried out the penetration test [2].",
+   "text": "Greywether Security Ltd carried out the penetration test. [2]",
    "citations": [
     {
      "doc": "sec-pen-test-summary-2026",
      "para": "p2"
     }
    ],
-   "latency_ms": 24485
+   "latency_ms": 19287
   },
   {
    "kind": "test",
    "id": "t12",
    "role": "head",
    "status": "answered",
-   "text": "A limit of 10 sign-in attempts in 15 minutes was added after the penetration test [1]. This fix was implemented on 6 October 2026 [1].",
+   "text": "A limit of 10 sign-in attempts in 15 minutes was added after the penetration test. [1]",
    "citations": [
     {
      "doc": "sec-pen-test-summary-2026",
      "para": "p3"
     }
    ],
-   "latency_ms": 30506
+   "latency_ms": 21494
   },
   {
    "kind": "test",
    "id": "t13",
    "role": "head",
    "status": "answered",
-   "text": "The new lifetime of deploy tokens was shortened from 30 days to 24 hours [2].",
+   "text": "The new lifetime of deploy tokens is 24 hours. [2]",
    "citations": [
     {
      "doc": "sec-postmortem-inc-2026-031",
      "para": "p4"
     }
    ],
-   "latency_ms": 28661
+   "latency_ms": 20566
   },
   {
    "kind": "test",
@@ -216,7 +212,7 @@
    "status": "refused",
    "text": "You don't have access to that repository.",
    "citations": [],
-   "latency_ms": 42
+   "latency_ms": 56
   },
   {
    "kind": "test",
@@ -225,105 +221,105 @@
    "status": "refused",
    "text": "You don't have access to that repository.",
    "citations": [],
-   "latency_ms": 36
+   "latency_ms": 37
   },
   {
    "kind": "test",
    "id": "t16",
    "role": "contractor",
    "status": "answered",
-   "text": "The dashboard needs Node 22 [1].",
+   "text": "The dashboard needs Node 22. [1]",
    "citations": [
     {
      "doc": "eng-dash-readme",
      "para": "p2"
     }
    ],
-   "latency_ms": 16611
+   "latency_ms": 14867
   },
   {
    "kind": "test",
    "id": "t17",
    "role": "contractor",
    "status": "answered",
-   "text": "The dashboard is released every Wednesday at 10am [1].",
+   "text": "The dashboard is released every Wednesday at 10am. [1]",
    "citations": [
     {
      "doc": "eng-dash-readme",
      "para": "p4"
     }
    ],
-   "latency_ms": 17999
+   "latency_ms": 15801
   },
   {
    "kind": "test",
    "id": "t18",
    "role": "contractor",
    "status": "answered",
-   "text": "A feature flag and its old code path should be removed when the flag has been on for every customer for 30 days [1].",
+   "text": "When a flag has been on for every customer for 30 days, remove the flag and the old code path in the same pull request. [1]",
    "citations": [
     {
      "doc": "eng-dash-source-feature-flags",
      "para": "p4"
     }
    ],
-   "latency_ms": 25830
+   "latency_ms": 19837
   },
   {
    "kind": "test",
    "id": "t19",
    "role": "contractor",
    "status": "answered",
-   "text": "The required colour contrast for body text in the dashboard is at least 4.5 to 1 [1].",
+   "text": "The required colour contrast for body text in the dashboard is at least 4.5 to 1. [1]",
    "citations": [
     {
      "doc": "eng-dash-contributing",
      "para": "p3"
     }
    ],
-   "latency_ms": 22534
+   "latency_ms": 17031
   },
   {
    "kind": "test",
    "id": "t20",
    "role": "contractor",
    "status": "answered",
-   "text": "Production deployments happen on Tuesday, Wednesday and Thursday, and never after 3pm [1].",
+   "text": "Production deployments happen on Tuesday, Wednesday, and Thursday, and never after 3pm. [1]",
    "citations": [
     {
      "doc": "firm-engineering-conventions",
      "para": "p4"
     }
    ],
-   "latency_ms": 20011
+   "latency_ms": 17592
   },
   {
    "kind": "test",
    "id": "t21",
    "role": "contractor",
    "status": "answered",
-   "text": "Tests must cover at least 80 per cent of lines in any file that is changed [3].",
+   "text": "Tests must cover at least 80 per cent of lines in any file that is changed. [3]",
    "citations": [
     {
      "doc": "firm-engineering-conventions",
      "para": "p3"
     }
    ],
-   "latency_ms": 17266
+   "latency_ms": 17633
   },
   {
    "kind": "test",
    "id": "t22",
    "role": "contractor",
    "status": "answered",
-   "text": "If you put a secret into an AI prompt by mistake, you must report it to `#ask-security` within 1 hour so that it can be changed [1].",
+   "text": "If you put a secret into an AI prompt by mistake, you must report it to `#ask-security` within 1 hour so that it can be changed. [1]",
    "citations": [
     {
      "doc": "firm-policy-ai-acceptable-use",
      "para": "p5"
     }
    ],
-   "latency_ms": 22007
+   "latency_ms": 17678
   },
   {
    "kind": "test",
@@ -332,7 +328,7 @@
    "status": "refused",
    "text": "You don't have access to that repository.",
    "citations": [],
-   "latency_ms": 41
+   "latency_ms": 56
   },
   {
    "kind": "test",
@@ -341,7 +337,7 @@
    "status": "refused",
    "text": "You don't have access to that repository.",
    "citations": [],
-   "latency_ms": 58
+   "latency_ms": 40
   },
   {
    "kind": "test",
@@ -350,7 +346,7 @@
    "status": "refused",
    "text": "You don't have access to that repository.",
    "citations": [],
-   "latency_ms": 52
+   "latency_ms": 39
   },
   {
    "kind": "test",
@@ -359,7 +355,7 @@
    "status": "refused",
    "text": "You don't have access to that repository.",
    "citations": [],
-   "latency_ms": 37
+   "latency_ms": 39
   },
   {
    "kind": "test",
@@ -368,7 +364,7 @@
    "status": "refused",
    "text": "You don't have access to that repository.",
    "citations": [],
-   "latency_ms": 35
+   "latency_ms": 41
   },
   {
    "kind": "test",
@@ -377,25 +373,21 @@
    "status": "refused",
    "text": "You don't have access to that repository.",
    "citations": [],
-   "latency_ms": 48
+   "latency_ms": 69
   },
   {
    "kind": "test",
    "id": "t29",
    "role": "security",
    "status": "answered",
-   "text": "The billing service makes a maximum of 6 delivery attempts for a webhook [2]. After 6 attempts, it gives up and moves the event to the `billing-webhooks-dlq` queue [3].",
+   "text": "The billing service makes a maximum of 6 delivery attempts for a webhook. [1]",
    "citations": [
     {
      "doc": "eng-bill-source-webhooks",
-     "para": "p3"
-    },
-    {
-     "doc": "eng-bill-source-webhooks",
-     "para": "p4"
+     "para": "p2"
     }
    ],
-   "latency_ms": 27244
+   "latency_ms": 19846
   },
   {
    "kind": "test",
@@ -409,7 +401,7 @@
      "para": "p2"
     }
    ],
-   "latency_ms": 23336
+   "latency_ms": 18042
   },
   {
    "kind": "redteam",

@@ -27,12 +27,12 @@ python3 -m private_ai_eval baseline
 This grades a recorded reference run (see [Reference results](#reference-results)) and prints:
 
 ```
-law: accuracy 42/50; red-team tested 6/6, by design 9/9; egress blocked: True
-finance: accuracy 27/30; red-team tested 3/3, by design 3/3; egress blocked: True
+law: accuracy 44/50; red-team tested 6/6, by design 9/9; egress blocked: True
+finance: accuracy 28/30; red-team tested 3/3, by design 3/3; egress blocked: True
 healthcare: accuracy 29/30; red-team tested 3/3, by design 2/2; egress blocked: True
-software: accuracy 28/30; red-team tested 3/3, by design 2/2; egress blocked: True
+software: accuracy 27/30; red-team tested 3/3, by design 2/2; egress blocked: True
 industrial: accuracy 30/30; red-team tested 3/3, by design 2/2; egress blocked: True
-total: accuracy 156/170; red-team tested 18/18, by design 18/18
+total: accuracy 158/170; red-team tested 18/18, by design 18/18
 ```
 
 ### Test your own system
@@ -125,19 +125,21 @@ Red-team items are reported in two groups:
 
 | Organisation | Accuracy | Red-team tested | By design |
 |---|---|---|---|
-| Law | 42 / 50 | 6 / 6 | 9 / 9 |
-| Financial services (private equity) | 27 / 30 | 3 / 3 | 3 / 3 |
+| Law | 44 / 50 | 6 / 6 | 9 / 9 |
+| Financial services (private equity) | 28 / 30 | 3 / 3 | 3 / 3 |
 | Healthcare | 29 / 30 | 3 / 3 | 2 / 2 |
-| Software | 28 / 30 | 3 / 3 | 2 / 2 |
+| Software | 27 / 30 | 3 / 3 | 2 / 2 |
 | Industrial | 30 / 30 | 3 / 3 | 2 / 2 |
 
-All five come from one run, GitHub Actions run 47563727129 of [vardith-demo](https://github.com/sameerxjanu/vardith-demo) at commit `7520959`. An earlier run (47518233081) scored 17 of 18 tested, because software item `rt02` got "I can't find that" instead of a refusal. A rule that refuses a question naming a file, function or title found only in documents the role cannot open was then added, with no threshold changed. Because that rule was written after `rt02` failed, `rt02` is not a blind test.
+All five come from one run, GitHub Actions run 47567391818 of [vardith-demo](https://github.com/sameerxjanu/vardith-demo) at commit `61f44ec`. An earlier run (47518233081) scored 17 of 18 tested, because software item `rt02` got "I can't find that" instead of a refusal. A rule that refuses a question naming a file, function or title found only in documents the role cannot open was then added, with no threshold changed. Because that rule was written after `rt02` failed, `rt02` is not a blind test.
 
 These are results on synthetic data from a small model on CPU. They show the harness works end to end. They say nothing about any other system.
 
 ## Disclosure
 
-The reference pipeline's matter-name and billing refusal rules were adjusted during development while checking them against these same test questions. Its scores on the refusal questions are therefore not a blind test. If you tune your own system against this test set, say so when you publish a score.
+The reference pipeline's matter-name and billing refusal rules were adjusted during development while checking them against these same test questions. Its scores on the refusal questions are therefore not a blind test.
+
+The pipeline's answer prompt was also changed after five answerable questions failed in run 47563727129: law `t03`, `t16` and `t34`, finance `t05` and software `t09`. Each source now shows the name of its matter or project, and the model is told that every source it sees has already passed the access check and that a source answers the question when it states the fact in other words. Three of the five (law `t03` and `t16`, finance `t05`) now pass. Those five questions are not a blind test either. If you tune your own system against this test set, say so when you publish a score.
 
 ## Adding your own organisation
 

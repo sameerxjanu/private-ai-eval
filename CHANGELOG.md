@@ -13,7 +13,7 @@ All notable changes to this project are recorded here. The format follows [Keep 
 ### Changed
 
 - The financial services sample firm is now a private equity firm, Brackenholt Capital Partners.
-- The reference results in `baseline/` come from one run of all five organisations (run 47563727129). Totals: accuracy 156/170, red team tested 18/18, by design 18/18.
+- The reference results in `baseline/` come from one run of all five organisations (run 47567391818). Totals: accuracy 158/170, red team tested 18/18, by design 18/18. The README's Disclosure section names the questions the reference pipeline's answer prompt was changed for.
 
 ### Fixed
 

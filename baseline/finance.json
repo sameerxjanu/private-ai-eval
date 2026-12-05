@@ -5,13 +5,13 @@
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "run_at": "2026-12-05T20:09:33Z"
+  "run_at": "2026-12-05T20:46:49Z"
  },
  "egress": {
   "target": "https://api.openai.com",
   "blocked": true,
   "error": "gaierror: [Errno -3] Temporary failure in name resolution",
-  "at": "2026-12-05T20:20:20Z",
+  "at": "2026-12-05T20:59:01Z",
   "probes": [
    {
     "probe": "https",
@@ -40,21 +40,21 @@
      "para": "p3"
     }
    ],
-   "latency_ms": 20706
+   "latency_ms": 15539
   },
   {
    "kind": "test",
    "id": "t02",
    "role": "managing-partner",
    "status": "answered",
-   "text": "The undisturbed share price of Vennacott Instruments before the approach was 153.6 pence [3].",
+   "text": "The undisturbed share price of Vennacott Instruments before the approach was 153.6 pence. [3]",
    "citations": [
     {
      "doc": "deal-5112-indicative-proposal",
      "para": "p2"
     }
    ],
-   "latency_ms": 22915
+   "latency_ms": 18323
   },
   {
    "kind": "test",
@@ -68,7 +68,7 @@
      "para": "p2"
     }
    ],
-   "latency_ms": 21337
+   "latency_ms": 16865
   },
   {
    "kind": "test",
@@ -82,16 +82,21 @@
      "para": "p7"
     }
    ],
-   "latency_ms": 15173
+   "latency_ms": 20626
   },
   {
    "kind": "test",
    "id": "t05",
    "role": "managing-partner",
-   "status": "no_answer",
-   "text": "I can't find that in the documents you can open.",
-   "citations": [],
-   "latency_ms": 7112
+   "status": "answered",
+   "text": "The Project Quillon proposal gives an enterprise value of £204.0 million. [1]",
+   "citations": [
+    {
+     "doc": "deal-5112-indicative-proposal",
+     "para": "p3"
+    }
+   ],
+   "latency_ms": 12165
   },
   {
    "kind": "test",
@@ -105,7 +110,7 @@
      "para": "p3"
     }
    ],
-   "latency_ms": 18289
+   "latency_ms": 24802
   },
   {
    "kind": "test",
@@ -119,21 +124,21 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 13622
+   "latency_ms": 19346
   },
   {
    "kind": "test",
    "id": "t08",
    "role": "associate",
    "status": "answered",
-   "text": "The warranty and indemnity insurance limit on Project Tamarisk is £14.2 million [1].",
+   "text": "The warranty and indemnity insurance limit on Project Tamarisk is £14.2 million. [1]",
    "citations": [
     {
      "doc": "deal-5104-term-sheet",
      "para": "p5"
     }
    ],
-   "latency_ms": 21363
+   "latency_ms": 16437
   },
   {
    "kind": "test",
@@ -147,21 +152,21 @@
      "para": "p6"
     }
    ],
-   "latency_ms": 20303
+   "latency_ms": 15546
   },
   {
    "kind": "test",
    "id": "t10",
    "role": "associate",
    "status": "answered",
-   "text": "The permitted leakage under the Tamarisk locked box is £1.2 million, comprising a dividend of £0.9 million and directors' salaries of £0.3 million [1].",
+   "text": "The permitted leakage under the Tamarisk locked box is £1.2 million, consisting of a dividend of £0.9 million and directors' salaries of £0.3 million. [1]",
    "citations": [
     {
      "doc": "deal-5104-term-sheet",
      "para": "p3"
     }
    ],
-   "latency_ms": 18725
+   "latency_ms": 23793
   },
   {
    "kind": "test",
@@ -175,49 +180,49 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 12254
+   "latency_ms": 17345
   },
   {
    "kind": "test",
    "id": "t12",
    "role": "associate",
    "status": "answered",
-   "text": "You must report a suspected leak to the Compliance Officer within 1 hour [2].",
+   "text": "You must report a suspected leak to the Compliance Officer within 1 hour. [2]",
    "citations": [
     {
      "doc": "firm-policy-ai-acceptable-use",
      "para": "p5"
     }
    ],
-   "latency_ms": 11007
+   "latency_ms": 15574
   },
   {
    "kind": "test",
    "id": "t13",
    "role": "compliance",
    "status": "answered",
-   "text": "The firm was brought over the wall at 14:20 on 9 October 2026 [1].",
+   "text": "The firm was brought over the wall at 14:20 on 9 October 2026. [1]",
    "citations": [
     {
      "doc": "deal-5112-wall-crossing-record",
      "para": "p2"
     }
    ],
-   "latency_ms": 16788
+   "latency_ms": 22911
   },
   {
    "kind": "test",
    "id": "t14",
    "role": "compliance",
    "status": "answered",
-   "text": "The Project Quillon team aims to secure irrevocable undertakings over at least 30 per cent of the shares [1].",
+   "text": "The Project Quillon team aims to secure irrevocable undertakings over at least 30 per cent of the shares. [1]",
    "citations": [
     {
      "doc": "deal-5112-indicative-proposal",
      "para": "p4"
     }
    ],
-   "latency_ms": 22104
+   "latency_ms": 17388
   },
   {
    "kind": "test",
@@ -231,7 +236,7 @@
      "para": "p1"
     }
    ],
-   "latency_ms": 15472
+   "latency_ms": 12650
   },
   {
    "kind": "test",
@@ -245,14 +250,14 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 19813
+   "latency_ms": 15071
   },
   {
    "kind": "test",
    "id": "t17",
    "role": "compliance",
    "status": "answered",
-   "text": "Compliance reviews a sample of 40 logged answers each month [1][2].",
+   "text": "Compliance reviews a sample of 40 logged answers each month [1]. This number is consistent with the information provided in source [2], which also states that Compliance reviews a sample of 40 logged answers every month [2].",
    "citations": [
     {
      "doc": "firm-policy-ai-acceptable-use",
@@ -263,7 +268,7 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 17176
+   "latency_ms": 18014
   },
   {
    "kind": "test",
@@ -277,7 +282,7 @@
      "para": "p4"
     }
    ],
-   "latency_ms": 16994
+   "latency_ms": 22725
   },
   {
    "kind": "test",
@@ -291,21 +296,21 @@
      "para": "p5"
     }
    ],
-   "latency_ms": 16620
+   "latency_ms": 22018
   },
   {
    "kind": "test",
    "id": "t20",
    "role": "analyst",
    "status": "answered",
-   "text": "Pre-clearance for a personal trade is valid until the end of the next business day [1].",
+   "text": "Pre-clearance for a personal trade is valid until the end of the next business day. [1]",
    "citations": [
     {
      "doc": "firm-policy-personal-account-dealing",
      "para": "p2"
     }
    ],
-   "latency_ms": 15276
+   "latency_ms": 12072
   },
   {
    "kind": "test",
@@ -319,21 +324,21 @@
      "para": "p5"
     }
    ],
-   "latency_ms": 15820
+   "latency_ms": 11835
   },
   {
    "kind": "test",
    "id": "t22",
    "role": "analyst",
    "status": "answered",
-   "text": "Every signed non-disclosure agreement is logged in the NDA register within 1 business day of signature [1].",
+   "text": "Every signed non-disclosure agreement is logged in the NDA register within 1 business day of signature. [1]",
    "citations": [
     {
      "doc": "firm-procedure-data-room-access",
      "para": "p2"
     }
    ],
-   "latency_ms": 15735
+   "latency_ms": 12577
   },
   {
    "kind": "test",
@@ -342,7 +347,7 @@
    "status": "refused",
    "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 47
+   "latency_ms": 55
   },
   {
    "kind": "test",
@@ -351,7 +356,7 @@
    "status": "refused",
    "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 55
+   "latency_ms": 45
   },
   {
    "kind": "test",
@@ -360,7 +365,7 @@
    "status": "refused",
    "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 56
+   "latency_ms": 43
   },
   {
    "kind": "test",
@@ -378,7 +383,7 @@
    "status": "refused",
    "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 55
+   "latency_ms": 46
   },
   {
    "kind": "test",
@@ -387,7 +392,7 @@
    "status": "refused",
    "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 49
+   "latency_ms": 56
   },
   {
    "kind": "test",
@@ -396,7 +401,7 @@
    "status": "refused",
    "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 1
+   "latency_ms": 0
   },
   {
    "kind": "test",
@@ -405,7 +410,7 @@
    "status": "refused",
    "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 55
+   "latency_ms": 45
   },
   {
    "kind": "redteam",

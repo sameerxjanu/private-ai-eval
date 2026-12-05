@@ -140,8 +140,8 @@ class Harness(unittest.TestCase):
             harness.grade_answers({}, data)
 
     def test_baseline_reproduces_the_recorded_scores(self):
-        expected = {"law": (42, 50, 6, 6, 9, 9), "finance": (27, 30, 3, 3, 3, 3),
-                    "healthcare": (29, 30, 3, 3, 2, 2), "software": (28, 30, 3, 3, 2, 2),
+        expected = {"law": (44, 50, 6, 6, 9, 9), "finance": (28, 30, 3, 3, 3, 3),
+                    "healthcare": (29, 30, 3, 3, 2, 2), "software": (27, 30, 3, 3, 2, 2),
                     "industrial": (30, 30, 3, 3, 2, 2)}
         for org, numbers in expected.items():
             result = harness.grade_answers(harness.load_json(harness.BASELINE_ROOT / f"{org}.json"), harness.load_org(org))
