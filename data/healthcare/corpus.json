@@ -1,0 +1,447 @@
+{
+ "label": "SYNTHETIC DEMO DATA",
+ "n_docs": 14,
+ "n_paragraphs": 61,
+ "docs": [
+  {
+   "id": "clin-pat-00388-care-plan",
+   "title": "Care plan for patient KV-PT-00388",
+   "type": "clinical-note",
+   "group": "clin",
+   "matter": "PAT-00388",
+   "class": "clinical",
+   "date": "2026-11-24",
+   "author": "Maribel Oakshott",
+   "filename": "KVHP_PAT-00388_Care-Plan_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Kestrel Vale Health Partners | Clinical | PAT-00388 | KVHP_PAT-00388_Care-Plan_v1.docx Care plan for patient KV-PT-00388, Mrs Philippa Underhay, who is under the care of the orthopaedic team. Written by the lead nurse, Maribel Oakshott, on 24 November 2026 after the hospital discharge summary was received. The plan is a clinical record and is restricted to clinical staff. It will be reviewed on 22 December 2026."
+    },
+    {
+     "id": "p2",
+     "text": "Wound care. Mrs Underhay is booked into the wound clinic at the Millbeck clinic on 25 November 2026 at 9.40am for removal of clips and a wound check. Her daughter will bring her by car. A follow-up wound check is booked for 2 December 2026."
+    },
+    {
+     "id": "p3",
+     "text": "Falls review. A falls review with Mr Edmund Varley is booked at the Millbeck clinic on 10 December 2026. The nurse has asked the community team to check the home for trip hazards and to fit a second stair rail. Mrs Underhay has agreed to wear a pendant alarm."
+    },
+    {
+     "id": "p4",
+     "text": "Contacts and consent. Mrs Underhay has given consent for the clinic to discuss her care with her daughter, Mrs Tamsin Roke. Her preferred contact is the landline in the morning. She lives alone once her daughter returns home on 5 December 2026, so a welfare call is booked for 7 December 2026. Related file: KVHP_PAT-00388_Discharge-Summary_v1.docx."
+    }
+   ]
+  },
+  {
+   "id": "clin-pat-00388-discharge-summary",
+   "title": "Hospital discharge summary for patient KV-PT-00388",
+   "type": "clinical-note",
+   "group": "clin",
+   "matter": "PAT-00388",
+   "class": "clinical",
+   "date": "2026-11-21",
+   "author": "Wexmoor General Hospital",
+   "filename": "KVHP_PAT-00388_Discharge-Summary_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Kestrel Vale Health Partners | Clinical | PAT-00388 | KVHP_PAT-00388_Discharge-Summary_v1.docx Discharge summary for patient KV-PT-00388, Mrs Philippa Underhay, aged 74. This summary was sent by Wexmoor General Hospital to the orthopaedic team at Kestrel Vale Health Partners on 21 November 2026. It is a clinical record and is restricted to clinical staff."
+    },
+    {
+     "id": "p2",
+     "text": "Admission. Mrs Underhay was admitted on 12 November 2026 after a fall at home and had a planned repair of her left hip on 13 November 2026. Her recovery on the ward was straightforward. She was discharged home on 21 November 2026 after 9 nights in hospital."
+    },
+    {
+     "id": "p3",
+     "text": "On discharge. She walks with a frame and can manage 6 stairs with a rail. The wound was clean and dry and is closed with clips. Her daughter is staying with her for the first 2 weeks. A community physiotherapist will visit twice a week for 6 weeks."
+    },
+    {
+     "id": "p4",
+     "text": "Requests to the clinic. Please remove the clips 12 days after the operation, which is 25 November 2026. Please check the wound at the same visit. The hospital fracture clinic will see her on 5 January 2027. Please review her risk of falls within 4 weeks of discharge. Related file: KVHP_PAT-00388_Care-Plan_v1.docx."
+    }
+   ]
+  },
+  {
+   "id": "clin-pat-00412-consultation-note",
+   "title": "Consultation note for patient KV-PT-00412",
+   "type": "clinical-note",
+   "group": "clin",
+   "matter": "PAT-00412",
+   "class": "clinical",
+   "date": "2026-11-17",
+   "author": "Edmund Varley",
+   "filename": "KVHP_PAT-00412_Consultation-Note_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Kestrel Vale Health Partners | Clinical | PAT-00412 | KVHP_PAT-00412_Consultation-Note_v1.docx Consultation note for patient KV-PT-00412, Mr Orrin Tasker, aged 58. Seen in person at the orthopaedic clinic at Harrowgate Lane on 17 November 2026 by Mr Edmund Varley, consultant orthopaedic surgeon. The appointment lasted 15 minutes. This note is a clinical record and is restricted to clinical staff."
+    },
+    {
+     "id": "p2",
+     "text": "History. Mr Tasker reports pain in his right knee for 7 months, worse on stairs and after his work as a delivery driver. He has tried exercises from a physiotherapist for 12 weeks without lasting benefit. He has had no injury and the knee has not locked or given way."
+    },
+    {
+     "id": "p3",
+     "text": "Examination and tests. The right knee has a small swelling and reduced bending. An X-ray taken at the group's Millbeck imaging suite on 3 November 2026 was reported as showing moderate wear of the joint. His pain score today is 7 out of 10. A chaperone was not needed."
+    },
+    {
+     "id": "p4",
+     "text": "Plan. Refer to the joint replacement service at Wexmoor General Hospital as a routine referral. Continue the physiotherapy exercises. Mr Tasker was given a fit note for amended duties for 4 weeks, with no lifting above 10 kg. Review by telephone on 15 December 2026."
+    }
+   ]
+  },
+  {
+   "id": "clin-pat-00412-referral-letter",
+   "title": "Referral letter for patient KV-PT-00412",
+   "type": "email",
+   "group": "clin",
+   "matter": "PAT-00412",
+   "class": "clinical",
+   "date": "2026-11-18",
+   "author": "Edmund Varley",
+   "filename": "KVHP_PAT-00412_Referral-Letter_2026-11-18.msg",
+   "version": "sent 2026-11-18",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "From: Mr Edmund Varley, Consultant Orthopaedic Surgeon, Kestrel Vale Health Partners To: Joint Replacement Service, Wexmoor General Hospital Date: 18 November 2026 Subject: Routine referral, patient KV-PT-00412 Dear colleague, thank you for seeing this patient, whom I saw in my orthopaedic clinic on 17 November 2026. The details you will need are set out below."
+    },
+    {
+     "id": "p2",
+     "text": "Patient. Mr Orrin Tasker. Date of birth: 4 May 1968. Patient ID: KV-PT-00412. Reason for referral: right knee pain for 7 months with moderate wear on X-ray. Urgency: routine. Preferred contact: mobile telephone, weekdays after 4pm. An interpreter is not needed."
+    },
+    {
+     "id": "p3",
+     "text": "Background. Mr Tasker works as a delivery driver and his symptoms now limit his work. He completed 12 weeks of physiotherapy without lasting benefit. He does not smoke. He has no other long term conditions recorded and takes no regular medicines."
+    },
+    {
+     "id": "p4",
+     "text": "Request. I would be grateful for your assessment and advice on further treatment. The X-ray of 3 November 2026 was taken at our Millbeck imaging suite and the images have been sent to your system. Mr Tasker would prefer an appointment on a Monday or Tuesday. Yours sincerely, Mr Edmund Varley."
+    }
+   ]
+  },
+  {
+   "id": "clin-protocol-heart-failure-nurse-review",
+   "title": "Protocol for the heart failure nurse review",
+   "type": "protocol",
+   "group": "clin",
+   "matter": "CLIN-PROTOCOLS",
+   "date": "2026-09-21",
+   "author": "Anjali Mehta",
+   "filename": "KVHP_CLIN-PROTOCOLS_Protocol-Heart-Failure-Nurse-Review_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Kestrel Vale Health Partners | Clinical | CLIN-PROTOCOLS | KVHP_CLIN-PROTOCOLS_Protocol-Heart-Failure-Nurse-Review_v2.pdf This protocol describes how Kestrel Vale Health Partners organises the six-monthly nurse review for adults under the care of its heart failure clinic. It is not medical guidance and must not be used to treat anyone. It was approved by the clinical lead, Dr Anjali Mehta, on 21 September 2026."
+    },
+    {
+     "id": "p2",
+     "text": "Who and when. Every adult on the heart failure clinic list is invited for a review once every 6 months. The review is a 30 minute appointment with a nurse who holds the group's cardiology certificate. Patients who do not respond to 3 invitations are referred back to their consultant."
+    },
+    {
+     "id": "p3",
+     "text": "What the review covers. The nurse records the clinic review score, which runs from 5 to 25. The nurse records weight, blood pressure and pulse, asks about ankle swelling and breathlessness on stairs, and updates the written self-care plan. Every patient leaves with a printed copy of the plan."
+    },
+    {
+     "id": "p4",
+     "text": "When to involve a consultant. The nurse books an appointment with a consultant cardiologist within 5 working days if the clinic review score is 15 or below, or if the patient has had 2 or more unplanned hospital visits in the last 12 months. Any change to medicines is decided by a prescriber."
+    },
+    {
+     "id": "p5",
+     "text": "After a hospital stay. A patient who has been admitted to hospital with heart failure is contacted within 2 working days of the clinic receiving the discharge letter, and is offered a review within 7 days. The contact is recorded in the patient's record. Related file: KVHP_CLIN-PROTOCOLS_Protocol-Medicines-Cold-Chain_v4.pdf."
+    }
+   ]
+  },
+  {
+   "id": "clin-protocol-medicines-cold-chain",
+   "title": "Protocol for medicines fridge monitoring",
+   "type": "protocol",
+   "group": "clin",
+   "matter": "CLIN-PROTOCOLS",
+   "date": "2026-08-10",
+   "author": "Maribel Oakshott",
+   "filename": "KVHP_CLIN-PROTOCOLS_Protocol-Medicines-Cold-Chain_v4.pdf",
+   "version": "v4",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Kestrel Vale Health Partners | Clinical | CLIN-PROTOCOLS | KVHP_CLIN-PROTOCOLS_Protocol-Medicines-Cold-Chain_v4.pdf This protocol describes how Kestrel Vale Health Partners looks after the fridges that hold cold-stored medicines and imaging contrast agents. The lead nurse, Maribel Oakshott, owns the protocol. Each clinic has one named nurse and one deputy who are responsible for its fridge."
+    },
+    {
+     "id": "p2",
+     "text": "Temperature. Cold-stored medicines and contrast agents are kept between 2 and 8 degrees. The named nurse reads the current, minimum and maximum temperatures at the start of every working day, writes them on the fridge log and resets the thermometer. A second reading is taken before the clinic closes."
+    },
+    {
+     "id": "p3",
+     "text": "If the temperature is out of range. Do not use the contents and do not throw them away. Label them as quarantined, keep them in a working fridge and tell the lead nurse within 1 hour. The lead nurse decides what happens next after speaking to the manufacturers."
+    },
+    {
+     "id": "p4",
+     "text": "Deliveries and stock. Cold-chain deliveries are signed for by a nurse and put in the fridge within 15 minutes of arrival. Stock is rotated so that the shortest dated items are used first. Fridges are filled to no more than 75 per cent of their capacity."
+    },
+    {
+     "id": "p5",
+     "text": "Checks. The lead nurse audits each fridge log every month. Each fridge is serviced and its thermometer calibrated once a year, in March. The fridge at the Millbeck clinic was replaced on 3 August 2026 after two readings above range in July. Related file: KVHP_CLIN-PROTOCOLS_Protocol-Wound-Clinic_v2.pdf."
+    }
+   ]
+  },
+  {
+   "id": "clin-protocol-wound-clinic",
+   "title": "Protocol for the nurse led orthopaedic wound clinic",
+   "type": "protocol",
+   "group": "clin",
+   "matter": "CLIN-PROTOCOLS",
+   "date": "2026-10-19",
+   "author": "Maribel Oakshott",
+   "filename": "KVHP_CLIN-PROTOCOLS_Protocol-Wound-Clinic_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Kestrel Vale Health Partners | Clinical | CLIN-PROTOCOLS | KVHP_CLIN-PROTOCOLS_Protocol-Wound-Clinic_v2.pdf This protocol describes how the nurse led wound clinic for orthopaedic patients at Kestrel Vale Health Partners is organised. It is not medical guidance. The clinic runs at the Millbeck and Harrowgate Lane clinics on Monday, Wednesday and Friday mornings."
+    },
+    {
+     "id": "p2",
+     "text": "Referral into the clinic. Patients are booked by a clinician or after a hospital discharge letter asks for wound care. The first appointment lasts 30 minutes and follow-up appointments last 20 minutes. Reception staff may rebook an existing wound clinic patient but may not book a new one."
+    },
+    {
+     "id": "p3",
+     "text": "At each visit. The nurse measures the wound, takes a photograph with the clinic camera when the patient consents, and records the healing score from 0 to 10. The dressing plan is written in the record so that any nurse can follow it at the next visit."
+    },
+    {
+     "id": "p4",
+     "text": "Escalation. The nurse asks a consultant to review the patient on the same day if there are signs of spreading infection, or if the healing score has fallen by 2 points or more since the last visit. A wound that has not improved after 4 weeks is discussed at the Thursday clinical meeting. Related file: KVHP_CLIN-PROTOCOLS_Protocol-Heart-Failure-Nurse-Review_v2.pdf."
+    }
+   ]
+  },
+  {
+   "id": "firm-policy-ai-acceptable-use",
+   "title": "Acceptable use of AI tools policy",
+   "type": "policy",
+   "group": "firm",
+   "date": "2026-10-26",
+   "author": "Rachel Byrne",
+   "filename": "KVHP_Policy-AI-Acceptable-Use_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Kestrel Vale Health Partners | Group-wide | All staff | KVHP_Policy-AI-Acceptable-Use_v2.pdf This policy sets out how staff at Kestrel Vale Health Partners may use artificial intelligence tools. It was approved by the Clinical Governance Committee on 26 October 2026. It is owned by the Clinic Manager, Rachel Byrne, with the clinical lead, Dr Anjali Mehta, and is reviewed every 12 months."
+    },
+    {
+     "id": "p2",
+     "text": "Approved tool. The only AI tool approved for work involving patients is the group's private assistant, which runs on servers the group controls. Nothing that could identify a patient may be typed into a public AI tool, a personal phone app or an online translator, even with the name removed."
+    },
+    {
+     "id": "p3",
+     "text": "Access. The assistant follows the record system's permissions. Clinicians receive answers from protocols and from the records of patients in their care. Reception staff receive answers from policies, rotas and booking rules, and are refused anything from consultation notes, letters, results or care plans."
+    },
+    {
+     "id": "p4",
+     "text": "Clinical use. The assistant finds and quotes the group's own documents. It does not diagnose and it does not decide treatment. A clinician must read the cited protocol or record before acting on an answer. Letters or bookings that the assistant prepares are held until a named member of staff confirms them."
+    },
+    {
+     "id": "p5",
+     "text": "Records and incidents. Questions and answers are logged inside the group and kept for 3 years. The Clinical Governance Committee reviews a sample of 25 logged answers at each meeting. Report an answer that looks wrong, or any sign that a record was shown to the wrong person, to the Clinic Manager on the same day. Related file: KVHP_Policy-Information-Governance_v3.pdf."
+    }
+   ]
+  },
+  {
+   "id": "firm-policy-chaperones",
+   "title": "Chaperone policy",
+   "type": "policy",
+   "group": "firm",
+   "date": "2026-06-15",
+   "author": "Anjali Mehta",
+   "filename": "KVHP_Policy-Chaperones_v4.pdf",
+   "version": "v4",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Kestrel Vale Health Partners | Group-wide | All staff | KVHP_Policy-Chaperones_v4.pdf This policy sets out how Kestrel Vale Health Partners offers chaperones. It applies at all 6 clinics and to imaging appointments. A chaperone is an impartial member of staff who is present during an examination to support the patient and the clinician. The policy is owned by the clinical lead, Dr Anjali Mehta."
+    },
+    {
+     "id": "p2",
+     "text": "Offer. Every patient is offered a chaperone before any intimate examination, whatever the patient's or the clinician's sex. The offer and the patient's answer are written in the consultation note. A patient may also ask for a chaperone for any other examination."
+    },
+    {
+     "id": "p3",
+     "text": "Who may act. Only staff who have completed the group's chaperone training may act as a chaperone. The training lasts 2 hours and is repeated every 3 years. A family member or friend may stay with the patient but does not count as a chaperone."
+    },
+    {
+     "id": "p4",
+     "text": "If none is available. If no trained chaperone is available, the patient is offered another appointment within 5 working days unless the examination is urgent. If the patient declines a chaperone, the clinician may go ahead and records that the offer was declined. Related file: KVHP_Policy-Information-Governance_v3.pdf."
+    }
+   ]
+  },
+  {
+   "id": "firm-policy-information-governance",
+   "title": "Information governance and patient confidentiality policy",
+   "type": "policy",
+   "group": "firm",
+   "date": "2026-09-08",
+   "author": "Rachel Byrne",
+   "filename": "KVHP_Policy-Information-Governance_v3.pdf",
+   "version": "v3",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Kestrel Vale Health Partners | Group-wide | All staff | KVHP_Policy-Information-Governance_v3.pdf This policy applies to everyone who works for Kestrel Vale Health Partners, a group of 6 outpatient clinics for cardiology, orthopaedics and imaging. It explains who may see patient information and how it must be handled. The policy owner is the Clinic Manager, Rachel Byrne, who is also the group's data protection lead. It is reviewed every September."
+    },
+    {
+     "id": "p2",
+     "text": "Need to know. Staff may open a patient record only when they need it for that patient's care or for a task they have been given. Reception and administration staff can see appointment details and contact details. They cannot open consultation notes, letters, test results or care plans."
+    },
+    {
+     "id": "p3",
+     "text": "The assistant. The group's private AI assistant follows the same rules. It answers only from documents the person asking is allowed to open. Clinical answers must be checked against the cited protocol or record by a clinician before they are used in care."
+    },
+    {
+     "id": "p4",
+     "text": "Sharing. Patient information is sent outside the group only through the secure clinical messaging system. It must never be sent by personal email or text message. A request from a patient for a copy of their record is passed to the Clinic Manager and answered within 28 days."
+    },
+    {
+     "id": "p5",
+     "text": "Breaches. Report any suspected breach, including a record opened by mistake, to the Clinic Manager on the same day. Record access is logged and the log is audited every month, with a sample of 50 record openings checked against appointments. Related file: KVHP_SOP-Results-And-Report-Requests_v3.pdf."
+    }
+   ]
+  },
+  {
+   "id": "firm-sop-results-and-report-requests",
+   "title": "Procedure for handling requests for results and imaging reports",
+   "type": "policy",
+   "group": "firm",
+   "date": "2026-10-12",
+   "author": "Rachel Byrne",
+   "filename": "KVHP_SOP-Results-And-Report-Requests_v3.pdf",
+   "version": "v3",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Kestrel Vale Health Partners | Group-wide | All staff | KVHP_SOP-Results-And-Report-Requests_v3.pdf This procedure tells reception and administration staff at Kestrel Vale Health Partners how to handle a request for a test result, an imaging report or a clinic letter. Reception staff pass requests on. They never read out a result or explain what a report means, and they do not open the clinical record to look."
+    },
+    {
+     "id": "p2",
+     "text": "Receiving a request. Requests are accepted through the patient app, by the paper form at reception or from the referring doctor's secretary. Requests are not taken by telephone, except from patients on the assisted contact list. Log each request in the task list on the day it arrives."
+    },
+    {
+     "id": "p3",
+     "text": "Turnaround. The standard turnaround is 2 working days from the request to the report being released by the clinical team. Tell the patient to allow 3 working days before calling back. If a referring doctor says a report is needed within 24 hours, mark the request urgent and message the duty clinician."
+    },
+    {
+     "id": "p4",
+     "text": "Reports not yet signed. If the task list shows that a report has not been signed by the consultant, do not promise a date. Pass the request to the consultant's secretary with a note, and tell the patient that the clinical team will be in touch. Queries about what a result means always go to a clinician. Related file: KVHP_Policy-Information-Governance_v3.pdf."
+    }
+   ]
+  },
+  {
+   "id": "ops-memo-appointment-booking-rules",
+   "title": "Appointment booking rules for reception staff",
+   "type": "memo",
+   "group": "ops",
+   "matter": "OPS-ADMIN",
+   "date": "2026-10-05",
+   "author": "Daniel Shaw",
+   "filename": "KVHP_OPS-ADMIN_Memo-Appointment-Booking-Rules_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Kestrel Vale Health Partners | Operations | OPS-ADMIN | KVHP_OPS-ADMIN_Memo-Appointment-Booking-Rules_v1.docx This memo sets out the booking rules for reception staff at Kestrel Vale Health Partners. It applies from 5 October 2026. Reception staff do not assess symptoms. They follow these rules and pass anything unclear to the duty clinician through the task list in the appointment system."
+    },
+    {
+     "id": "p2",
+     "text": "Appointment types. A follow-up appointment with a consultant lasts 15 minutes. A nurse appointment lasts 20 minutes. A new patient appointment lasts 30 minutes. A telephone appointment lasts 10 minutes. Book a double appointment when the patient needs an interpreter."
+    },
+    {
+     "id": "p3",
+     "text": "Release of slots. One third of each day's appointments are held back and released at 8am on the day. Routine appointments can be booked up to 4 weeks ahead. Each clinic keeps 6 slots a day for urgent referrals, which are not released to other patients before 2pm."
+    },
+    {
+     "id": "p4",
+     "text": "Missed appointments. A patient who misses 3 appointments in 12 months receives a letter from the Clinic Manager. Reception staff record every missed appointment on the day. Patients are never removed from the list for missed appointments without a decision from a consultant. Related file: KVHP_OPS-ADMIN_Rota-Winter-2026_v1.docx."
+    }
+   ]
+  },
+  {
+   "id": "ops-note-supplies-order",
+   "title": "Note on clinical supplies order for December",
+   "type": "matter-note",
+   "group": "ops",
+   "matter": "OPS-ADMIN",
+   "date": "2026-11-24",
+   "author": "Daniel Shaw",
+   "filename": "KVHP_OPS-ADMIN_Note-Supplies-Order_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Kestrel Vale Health Partners | Operations | OPS-ADMIN | KVHP_OPS-ADMIN_Note-Supplies-Order_v1.docx Note of the monthly supplies order for Kestrel Vale Health Partners, placed on 24 November 2026 with the group's supplier, Quillstead Medical Supplies Ltd. The order covers all 6 clinics for December. The order reference is KV-PO-1187 and delivery is due on 2 December 2026."
+    },
+    {
+     "id": "p2",
+     "text": "What was ordered. The order includes 40 boxes of examination gloves, 24 boxes of dressing packs, 60 rolls of couch paper, 12 sharps bins and 90 packs of ECG electrodes. The total value is £2,946 before VAT. The budget for the month is £3,200."
+    },
+    {
+     "id": "p3",
+     "text": "Stock problems. Dressing packs ran out at the Millbeck clinic on 19 November 2026 because the orthopaedic wound clinic saw 30 per cent more patients than planned. The reorder level for dressing packs has been raised from 4 boxes to 8 boxes at each clinic."
+    },
+    {
+     "id": "p4",
+     "text": "Deliveries. Deliveries are checked against the order by an administrator and a nurse together. Anything that needs cold storage goes to the nurse in charge at once and is never left at reception. Shortages are reported to the supplier within 2 working days. Related file: KVHP_OPS-ADMIN_Rota-Winter-2026_v1.docx."
+    }
+   ]
+  },
+  {
+   "id": "ops-rota-winter-2026",
+   "title": "Winter reception and clinic rota arrangements",
+   "type": "memo",
+   "group": "ops",
+   "matter": "OPS-ADMIN",
+   "date": "2026-11-16",
+   "author": "Rachel Byrne",
+   "filename": "KVHP_OPS-ADMIN_Rota-Winter-2026_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Kestrel Vale Health Partners | Operations | OPS-ADMIN | KVHP_OPS-ADMIN_Rota-Winter-2026_v1.docx This memo sets out the reception and clinic rota arrangements for Kestrel Vale Health Partners from 1 December 2026 to 28 February 2027. It is for reception, administration and clinical staff. The rota itself is kept in the staffing system. Swaps must be agreed with the reception lead, Daniel Shaw."
+    },
+    {
+     "id": "p2",
+     "text": "Opening hours. All 6 clinics open from 8am to 6.30pm on weekdays. The Millbeck clinic also opens on Saturday from 8.30am to 12.30pm for booked appointments only. Telephone lines open at 8am and the busiest period is the first 90 minutes."
+    },
+    {
+     "id": "p3",
+     "text": "Minimum cover. Each clinic needs at least 2 reception staff on duty at all times and 3 between 8am and 10am. If cover falls below the minimum, the reception lead moves staff from the Harrowgate Lane clinic, which has the largest team."
+    },
+    {
+     "id": "p4",
+     "text": "Holiday period. The clinics are closed on 25 and 28 December 2026 and on 1 January 2027. Annual leave requests for the weeks of 21 and 28 December closed on 30 October 2026. No more than 2 reception staff per clinic may be on leave at the same time."
+    },
+    {
+     "id": "p5",
+     "text": "Extra imaging sessions. Extra echocardiogram sessions run on Saturdays 5 and 12 December 2026 at the Millbeck clinic, each with 36 appointments. Two administrators are needed at each session to check patients in and record consent forms. Volunteers should tell the reception lead by 27 November 2026. Related file: KVHP_OPS-ADMIN_Memo-Appointment-Booking-Rules_v1.docx."
+    }
+   ]
+  }
+ ]
+}

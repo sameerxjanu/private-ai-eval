@@ -1,0 +1,27 @@
+[
+ {
+  "id": "law",
+  "label": "Law",
+  "org": "Hartwell & Rowe LLP"
+ },
+ {
+  "id": "finance",
+  "label": "Financial services",
+  "org": "Calder Ashby Wealth"
+ },
+ {
+  "id": "healthcare",
+  "label": "Healthcare",
+  "org": "Kestrel Vale Health Partners"
+ },
+ {
+  "id": "software",
+  "label": "Software",
+  "org": "Corvane Systems"
+ },
+ {
+  "id": "industrial",
+  "label": "Industrial and energy",
+  "org": "Halberd Precision Engineering"
+ }
+]

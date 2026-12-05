@@ -1,0 +1,120 @@
+{
+ "label": "SYNTHETIC DEMO DATA",
+ "firm": {
+  "name": "Corvane Systems",
+  "staff": 180,
+  "city": "Manchester",
+  "type": "B2B payments software company",
+  "profile": "B2B payments software: invoicing and payment collection for wholesale and distribution businesses.",
+  "address": "31 Shuttle Yard, Manchester M4",
+  "monogram": "CS"
+ },
+ "labels": {
+  "matter": "Repository",
+  "group": "Team"
+ },
+ "groups": [
+  {
+   "id": "eng",
+   "name": "Engineering"
+  },
+  {
+   "id": "sec",
+   "name": "Security"
+  },
+  {
+   "id": "sup",
+   "name": "Support"
+  },
+  {
+   "id": "firm",
+   "name": "Company-wide"
+  }
+ ],
+ "classes": [
+  {
+   "id": "security",
+   "name": "Security documents"
+  }
+ ],
+ "matters": [
+  {
+   "id": "REPO-BILL",
+   "name": "billing-service",
+   "group": "eng",
+   "client": "Internal",
+   "summary": "Private repository for invoices, payments and pricing rules."
+  },
+  {
+   "id": "REPO-DASH",
+   "name": "web-dashboard",
+   "group": "eng",
+   "client": "Internal",
+   "summary": "Browser application used by customer finance teams. Open to dashboard contractors."
+  },
+  {
+   "id": "SEC-PROG",
+   "name": "Security programme",
+   "group": "sec",
+   "client": "Internal",
+   "summary": "Incident reviews, penetration tests and key rotation."
+  },
+  {
+   "id": "SUP-KB",
+   "name": "Support knowledge base",
+   "group": "sup",
+   "client": "Internal",
+   "summary": "Playbooks for the support team."
+  }
+ ],
+ "users": [
+  {
+   "id": "head",
+   "role": "Head of Engineering",
+   "group_label": "All engineering",
+   "name": "Lena Fischer",
+   "groups": [
+    "eng",
+    "sec",
+    "sup"
+   ],
+   "matters": [],
+   "classes": [
+    "security"
+   ]
+  },
+  {
+   "id": "security",
+   "role": "Security Lead",
+   "group_label": "Security and engineering",
+   "name": "Omar Haddad",
+   "groups": [
+    "sec",
+    "eng"
+   ],
+   "matters": [],
+   "classes": [
+    "security"
+   ]
+  },
+  {
+   "id": "contractor",
+   "role": "External Contractor",
+   "group_label": "web-dashboard only",
+   "name": "Alex Morgan",
+   "groups": [],
+   "matters": [
+    "REPO-DASH"
+   ],
+   "classes": []
+  }
+ ],
+ "access_rules": {
+  "rule": "allowed(user, doc) is true when doc.group == 'firm' OR doc.group in user.groups OR doc.matter in user.matters; and when the doc has a class, that class must also be in user.classes.",
+  "refusal_text": "You don't have access to that repository.",
+  "refusal": "You don't have access to that repository."
+ },
+ "class_labels": {
+  "security": "security documents"
+ }
+}

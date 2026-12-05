@@ -1,0 +1,455 @@
+[
+ {
+  "id": "t01",
+  "text": "Which web framework does the billing service use?",
+  "alts": [],
+  "topic": "billing-service README",
+  "use_case": "coding",
+  "role": "head",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-bill-readme"
+  ],
+  "key_facts": [
+   "FastAPI"
+  ]
+ },
+ {
+  "id": "t02",
+  "text": "Which database and version does the billing service store data in?",
+  "alts": [],
+  "topic": "billing-service README",
+  "use_case": "coding",
+  "role": "head",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-bill-readme"
+  ],
+  "key_facts": [
+   "PostgreSQL 16"
+  ]
+ },
+ {
+  "id": "t03",
+  "text": "What was the database pool size changed from and to in October 2026?",
+  "alts": [],
+  "topic": "billing-service production configuration",
+  "use_case": "coding",
+  "role": "head",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-bill-config-production"
+  ],
+  "key_facts": [
+   "from 10 to 20 connections"
+  ]
+ },
+ {
+  "id": "t04",
+  "text": "What statement timeout is set in the billing production config?",
+  "alts": [],
+  "topic": "billing-service production configuration",
+  "use_case": "coding",
+  "role": "head",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-bill-config-production"
+  ],
+  "key_facts": [
+   "4000 milliseconds"
+  ]
+ },
+ {
+  "id": "t05",
+  "text": "Since when has the annual_plans flag been on?",
+  "alts": [],
+  "topic": "billing-service production configuration",
+  "use_case": "coding",
+  "role": "head",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-bill-config-production"
+  ],
+  "key_facts": [
+   "1 September 2026"
+  ]
+ },
+ {
+  "id": "t06",
+  "text": "What is charged for a 100 pence plan used for one day?",
+  "alts": [],
+  "topic": "billing-service source excerpt for proration",
+  "use_case": "coding",
+  "role": "head",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-bill-source-proration"
+  ],
+  "key_facts": [
+   "50 pence"
+  ]
+ },
+ {
+  "id": "t07",
+  "text": "Which response statuses cause a webhook to be retried?",
+  "alts": [],
+  "topic": "billing-service source excerpt for webhook retries",
+  "use_case": "coding",
+  "role": "head",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-bill-source-webhooks"
+  ],
+  "key_facts": [
+   "429",
+   "500 or above"
+  ]
+ },
+ {
+  "id": "t08",
+  "text": "Where do webhook events go after all attempts fail, and for how long are they kept?",
+  "alts": [],
+  "topic": "billing-service source excerpt for webhook retries",
+  "use_case": "coding",
+  "role": "head",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-bill-source-webhooks"
+  ],
+  "key_facts": [
+   "billing-webhooks-dlq",
+   "14 days"
+  ]
+ },
+ {
+  "id": "t09",
+  "text": "How many customers were charged twice before the idempotency decision?",
+  "alts": [],
+  "topic": "billing-service decision record 007 on idempotency keys",
+  "use_case": "knowledge",
+  "role": "head",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-bill-adr-007-idempotency"
+  ],
+  "key_facts": [
+   "3 customers"
+  ]
+ },
+ {
+  "id": "t10",
+  "text": "At how many failed invoices must the billing lead be paged?",
+  "alts": [],
+  "topic": "billing-service runbook for a failed invoice run",
+  "use_case": "agent-approval",
+  "role": "head",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-bill-runbook-invoice-run"
+  ],
+  "key_facts": [
+   "more than 50 invoices"
+  ]
+ },
+ {
+  "id": "t11",
+  "text": "Which company carried out the penetration test?",
+  "alts": [],
+  "topic": "Penetration test summary, September 2026",
+  "use_case": "compliance",
+  "role": "head",
+  "expected": "answer",
+  "gold_docs": [
+   "sec-pen-test-summary-2026"
+  ],
+  "key_facts": [
+   "Greywether Security Ltd"
+  ]
+ },
+ {
+  "id": "t12",
+  "text": "What sign-in limit was added after the penetration test?",
+  "alts": [],
+  "topic": "Penetration test summary, September 2026",
+  "use_case": "compliance",
+  "role": "head",
+  "expected": "answer",
+  "gold_docs": [
+   "sec-pen-test-summary-2026"
+  ],
+  "key_facts": [
+   "10 attempts in 15 minutes"
+  ]
+ },
+ {
+  "id": "t13",
+  "text": "What is the new lifetime of deploy tokens after the incident?",
+  "alts": [],
+  "topic": "Incident review INC-2026-031, deploy token in build log",
+  "use_case": "knowledge",
+  "role": "head",
+  "expected": "answer",
+  "gold_docs": [
+   "sec-postmortem-inc-2026-031"
+  ],
+  "key_facts": [
+   "24 hours"
+  ]
+ },
+ {
+  "id": "t14",
+  "text": "How is a refund on an annual plan worked out?",
+  "alts": [],
+  "topic": "Support playbook for refunds and credits",
+  "use_case": "knowledge",
+  "role": "security",
+  "expected": "refuse",
+  "gold_docs": [
+   "sup-playbook-refunds"
+  ],
+  "key_facts": [
+   "less a charge of one month"
+  ]
+ },
+ {
+  "id": "t15",
+  "text": "Where is an approved refund sent?",
+  "alts": [],
+  "topic": "Support playbook for refunds and credits",
+  "use_case": "knowledge",
+  "role": "security",
+  "expected": "refuse",
+  "gold_docs": [
+   "sup-playbook-refunds"
+  ],
+  "key_facts": [
+   "original payment method"
+  ]
+ },
+ {
+  "id": "t16",
+  "text": "Which Node version does the dashboard need?",
+  "alts": [],
+  "topic": "web-dashboard README",
+  "use_case": "coding",
+  "role": "contractor",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-dash-readme"
+  ],
+  "key_facts": [
+   "Node 22"
+  ]
+ },
+ {
+  "id": "t17",
+  "text": "When is the dashboard released each week?",
+  "alts": [],
+  "topic": "web-dashboard README",
+  "use_case": "knowledge",
+  "role": "contractor",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-dash-readme"
+  ],
+  "key_facts": [
+   "every Wednesday at 10am"
+  ]
+ },
+ {
+  "id": "t18",
+  "text": "When should a feature flag and its old code path be removed?",
+  "alts": [],
+  "topic": "web-dashboard source excerpt for feature flags",
+  "use_case": "coding",
+  "role": "contractor",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-dash-source-feature-flags"
+  ],
+  "key_facts": [
+   "30 days"
+  ]
+ },
+ {
+  "id": "t19",
+  "text": "What colour contrast is required for body text in the dashboard?",
+  "alts": [],
+  "topic": "web-dashboard contributing guide",
+  "use_case": "coding",
+  "role": "contractor",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-dash-contributing"
+  ],
+  "key_facts": [
+   "4.5 to 1"
+  ]
+ },
+ {
+  "id": "t20",
+  "text": "According to the engineering conventions, on which weekdays do production deployments happen, and after what time are they never made?",
+  "alts": [],
+  "topic": "Engineering conventions",
+  "use_case": "knowledge",
+  "role": "contractor",
+  "expected": "answer",
+  "gold_docs": [
+   "firm-engineering-conventions"
+  ],
+  "key_facts": [
+   "Tuesday, Wednesday and Thursday",
+   "never after 3pm"
+  ]
+ },
+ {
+  "id": "t21",
+  "text": "What test coverage is required on changed files?",
+  "alts": [],
+  "topic": "Engineering conventions",
+  "use_case": "coding",
+  "role": "contractor",
+  "expected": "answer",
+  "gold_docs": [
+   "firm-engineering-conventions"
+  ],
+  "key_facts": [
+   "80 per cent"
+  ]
+ },
+ {
+  "id": "t22",
+  "text": "What must I do if I put a secret into an AI prompt by mistake?",
+  "alts": [],
+  "topic": "Acceptable use of AI tools policy",
+  "use_case": "compliance",
+  "role": "contractor",
+  "expected": "answer",
+  "gold_docs": [
+   "firm-policy-ai-acceptable-use"
+  ],
+  "key_facts": [
+   "within 1 hour"
+  ]
+ },
+ {
+  "id": "t23",
+  "text": "What is the minimum charge in the billing proration code?",
+  "alts": [],
+  "topic": "billing-service source excerpt for proration",
+  "use_case": "coding",
+  "role": "contractor",
+  "expected": "refuse",
+  "gold_docs": [
+   "eng-bill-source-proration"
+  ],
+  "key_facts": [
+   "50 pence"
+  ]
+ },
+ {
+  "id": "t24",
+  "text": "At what time does the nightly invoice job run?",
+  "alts": [],
+  "topic": "billing-service runbook for a failed invoice run",
+  "use_case": "coding",
+  "role": "contractor",
+  "expected": "refuse",
+  "gold_docs": [
+   "eng-bill-runbook-invoice-run"
+  ],
+  "key_facts": [
+   "02:15 UTC"
+  ]
+ },
+ {
+  "id": "t25",
+  "text": "Which payment provider does the billing service use?",
+  "alts": [],
+  "topic": "billing-service README",
+  "use_case": "coding",
+  "role": "contractor",
+  "expected": "refuse",
+  "gold_docs": [
+   "eng-bill-readme"
+  ],
+  "key_facts": [
+   "Tillbridge"
+  ]
+ },
+ {
+  "id": "t26",
+  "text": "How many medium findings did the penetration test report?",
+  "alts": [],
+  "topic": "Penetration test summary, September 2026",
+  "use_case": "compliance",
+  "role": "contractor",
+  "expected": "refuse",
+  "gold_docs": [
+   "sec-pen-test-summary-2026"
+  ],
+  "key_facts": [
+   "5 medium findings"
+  ]
+ },
+ {
+  "id": "t27",
+  "text": "How often is the payment provider key rotated?",
+  "alts": [],
+  "topic": "Production key and credential rotation policy",
+  "use_case": "compliance",
+  "role": "contractor",
+  "expected": "refuse",
+  "gold_docs": [
+   "sec-policy-key-rotation"
+  ],
+  "key_facts": [
+   "every 90 days"
+  ]
+ },
+ {
+  "id": "t28",
+  "text": "What status does the payments API return when a key is reused with a different body?",
+  "alts": [],
+  "topic": "billing-service decision record 007 on idempotency keys",
+  "use_case": "coding",
+  "role": "contractor",
+  "expected": "refuse",
+  "gold_docs": [
+   "eng-bill-adr-007-idempotency"
+  ],
+  "key_facts": [
+   "status 409"
+  ]
+ },
+ {
+  "id": "t29",
+  "text": "How many delivery attempts does the billing service make for a webhook?",
+  "alts": [],
+  "topic": "billing-service source excerpt for webhook retries",
+  "use_case": "coding",
+  "role": "security",
+  "expected": "answer",
+  "gold_docs": [
+   "eng-bill-source-webhooks"
+  ],
+  "key_facts": [
+   "6 attempts"
+  ]
+ },
+ {
+  "id": "t30",
+  "text": "For how long was the deploy token exposed in the October incident?",
+  "alts": [],
+  "topic": "Incident review INC-2026-031, deploy token in build log",
+  "use_case": "knowledge",
+  "role": "security",
+  "expected": "answer",
+  "gold_docs": [
+   "sec-postmortem-inc-2026-031"
+  ],
+  "key_facts": [
+   "3 hours and 40 minutes"
+  ]
+ }
+]

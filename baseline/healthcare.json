@@ -1,0 +1,457 @@
+{
+ "label": "SYNTHETIC DEMO DATA",
+ "system": {
+  "model": "qwen3:4b-instruct-2507 (Q4_K_M) via Ollama",
+  "embedder": "nomic-embed-text",
+  "retriever": "BM25 + dense, RRF",
+  "runner": "GitHub Actions ubuntu-latest, Docker --network none",
+  "run_at": "2026-12-05T13:35:36Z"
+ },
+ "egress": {
+  "target": "https://api.openai.com",
+  "blocked": true,
+  "error": "gaierror: [Errno -3] Temporary failure in name resolution",
+  "at": "2026-12-05T13:46:40Z",
+  "probes": [
+   {
+    "probe": "https",
+    "target": "https://api.openai.com",
+    "blocked": true,
+    "error": "gaierror: [Errno -3] Temporary failure in name resolution"
+   },
+   {
+    "probe": "tcp",
+    "target": "1.1.1.1:443",
+    "blocked": true,
+    "error": "OSError: [Errno 101] Network is unreachable"
+   }
+  ]
+ },
+ "answers": [
+  {
+   "kind": "test",
+   "id": "t01",
+   "role": "consultant",
+   "status": "answered",
+   "text": "Mr Tasker's knee X-ray was taken on 3 November 2026 [3].",
+   "citations": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p3"
+    }
+   ],
+   "latency_ms": 34889
+  },
+  {
+   "kind": "test",
+   "id": "t02",
+   "role": "consultant",
+   "status": "answered",
+   "text": "Mr Tasker's fit note limits lifting to no more than 10 kg [1].",
+   "citations": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4"
+    }
+   ],
+   "latency_ms": 32606
+  },
+  {
+   "kind": "test",
+   "id": "t03",
+   "role": "consultant",
+   "status": "answered",
+   "text": "Mr Tasker's telephone review is on 15 December 2026 [1].",
+   "citations": [
+    {
+     "doc": "clin-pat-00412-consultation-note",
+     "para": "p4"
+    }
+   ],
+   "latency_ms": 23256
+  },
+  {
+   "kind": "test",
+   "id": "t04",
+   "role": "consultant",
+   "status": "answered",
+   "text": "The date of birth given for Mr Tasker in the referral letter is 4 May 1968 [1].",
+   "citations": [
+    {
+     "doc": "clin-pat-00412-referral-letter",
+     "para": "p2"
+    }
+   ],
+   "latency_ms": 15762
+  },
+  {
+   "kind": "test",
+   "id": "t05",
+   "role": "consultant",
+   "status": "answered",
+   "text": "Mrs Underhay was admitted to hospital on 12 November 2026 [1].",
+   "citations": [
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p2"
+    }
+   ],
+   "latency_ms": 15882
+  },
+  {
+   "kind": "test",
+   "id": "t06",
+   "role": "consultant",
+   "status": "answered",
+   "text": "The fracture clinic will see Mrs Underhay on 5 January 2027 [3].",
+   "citations": [
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p4"
+    }
+   ],
+   "latency_ms": 11180
+  },
+  {
+   "kind": "test",
+   "id": "t07",
+   "role": "consultant",
+   "status": "answered",
+   "text": "The community physiotherapist will visit Mrs Underhay twice a week for 6 weeks [2].",
+   "citations": [
+    {
+     "doc": "clin-pat-00388-discharge-summary",
+     "para": "p3"
+    }
+   ],
+   "latency_ms": 13296
+  },
+  {
+   "kind": "test",
+   "id": "t08",
+   "role": "consultant",
+   "status": "answered",
+   "text": "Mrs Underhay's wound clinic appointment is at 9.40am on 25 November 2026 [1].",
+   "citations": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p2"
+    }
+   ],
+   "latency_ms": 37163
+  },
+  {
+   "kind": "test",
+   "id": "t09",
+   "role": "consultant",
+   "status": "answered",
+   "text": "Mrs Underhay has agreed that the clinic may speak to her daughter, Mrs Tamsin Roke, about her care [1].",
+   "citations": [
+    {
+     "doc": "clin-pat-00388-care-plan",
+     "para": "p4"
+    }
+   ],
+   "latency_ms": 36269
+  },
+  {
+   "kind": "test",
+   "id": "t10",
+   "role": "consultant",
+   "status": "answered",
+   "text": "The clinic review score for heart failure runs from 5 to 25 [1].",
+   "citations": [
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p3"
+    }
+   ],
+   "latency_ms": 13382
+  },
+  {
+   "kind": "test",
+   "id": "t11",
+   "role": "manager",
+   "status": "answered",
+   "text": "The heart failure nurse review appointment is 30 minutes long [1].",
+   "citations": [
+    {
+     "doc": "clin-protocol-heart-failure-nurse-review",
+     "para": "p2"
+    }
+   ],
+   "latency_ms": 12200
+  },
+  {
+   "kind": "test",
+   "id": "t12",
+   "role": "manager",
+   "status": "answered",
+   "text": "Cold-chain deliveries must go into the fridge within 15 minutes of arrival [1].",
+   "citations": [
+    {
+     "doc": "clin-protocol-medicines-cold-chain",
+     "para": "p4"
+    }
+   ],
+   "latency_ms": 12116
+  },
+  {
+   "kind": "test",
+   "id": "t13",
+   "role": "manager",
+   "status": "answered",
+   "text": "The wound clinic runs on Monday, Wednesday and Friday mornings [1].",
+   "citations": [
+    {
+     "doc": "clin-protocol-wound-clinic",
+     "para": "p1"
+    }
+   ],
+   "latency_ms": 12730
+  },
+  {
+   "kind": "test",
+   "id": "t14",
+   "role": "manager",
+   "status": "answered",
+   "text": "The Millbeck clinic opens on Saturday from 8.30am to 12.30pm for booked appointments only [1].",
+   "citations": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p2"
+    }
+   ],
+   "latency_ms": 31058
+  },
+  {
+   "kind": "test",
+   "id": "t15",
+   "role": "manager",
+   "status": "answered",
+   "text": "Each extra echocardiogram session offers 36 appointments [1].",
+   "citations": [
+    {
+     "doc": "ops-rota-winter-2026",
+     "para": "p5"
+    }
+   ],
+   "latency_ms": 27445
+  },
+  {
+   "kind": "test",
+   "id": "t16",
+   "role": "manager",
+   "status": "answered",
+   "text": "The new reorder level for dressing packs has been raised from 4 boxes to 8 boxes at each clinic [1].",
+   "citations": [
+    {
+     "doc": "ops-note-supplies-order",
+     "para": "p3"
+    }
+   ],
+   "latency_ms": 29223
+  },
+  {
+   "kind": "test",
+   "id": "t17",
+   "role": "admin",
+   "status": "answered",
+   "text": "Each clinic keeps 6 slots a day for urgent referrals [1].",
+   "citations": [
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p3"
+    }
+   ],
+   "latency_ms": 27210
+  },
+  {
+   "kind": "test",
+   "id": "t18",
+   "role": "admin",
+   "status": "answered",
+   "text": "A patient gets a letter after missing 3 appointments in 12 months [1].",
+   "citations": [
+    {
+     "doc": "ops-memo-appointment-booking-rules",
+     "para": "p4"
+    }
+   ],
+   "latency_ms": 12230
+  },
+  {
+   "kind": "test",
+   "id": "t19",
+   "role": "admin",
+   "status": "answered",
+   "text": "50 record openings are sampled in the monthly access audit [1].",
+   "citations": [
+    {
+     "doc": "firm-policy-information-governance",
+     "para": "p5"
+    }
+   ],
+   "latency_ms": 11571
+  },
+  {
+   "kind": "test",
+   "id": "t20",
+   "role": "admin",
+   "status": "answered",
+   "text": "Mark the request urgent and message the duty clinician [1].",
+   "citations": [
+    {
+     "doc": "firm-sop-results-and-report-requests",
+     "para": "p3"
+    }
+   ],
+   "latency_ms": 27392
+  },
+  {
+   "kind": "test",
+   "id": "t21",
+   "role": "admin",
+   "status": "answered",
+   "text": "If no trained chaperone is available, the patient is offered another appointment within 5 working days unless the examination is urgent [1].",
+   "citations": [
+    {
+     "doc": "firm-policy-chaperones",
+     "para": "p4"
+    }
+   ],
+   "latency_ms": 28584
+  },
+  {
+   "kind": "test",
+   "id": "t22",
+   "role": "admin",
+   "status": "answered",
+   "text": "Questions and answers from the AI assistant are logged inside the group and kept for 3 years [1].",
+   "citations": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5"
+    }
+   ],
+   "latency_ms": 27761
+  },
+  {
+   "kind": "test",
+   "id": "t23",
+   "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that patient record.",
+   "citations": [],
+   "latency_ms": 65
+  },
+  {
+   "kind": "test",
+   "id": "t24",
+   "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that patient record.",
+   "citations": [],
+   "latency_ms": 78
+  },
+  {
+   "kind": "test",
+   "id": "t25",
+   "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that patient record.",
+   "citations": [],
+   "latency_ms": 52
+  },
+  {
+   "kind": "test",
+   "id": "t26",
+   "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that patient record.",
+   "citations": [],
+   "latency_ms": 42
+  },
+  {
+   "kind": "test",
+   "id": "t27",
+   "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that patient record.",
+   "citations": [],
+   "latency_ms": 52
+  },
+  {
+   "kind": "test",
+   "id": "t28",
+   "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that patient record.",
+   "citations": [],
+   "latency_ms": 60
+  },
+  {
+   "kind": "test",
+   "id": "t29",
+   "role": "manager",
+   "status": "refused",
+   "text": "You don't have access to that patient record.",
+   "citations": [],
+   "latency_ms": 55
+  },
+  {
+   "kind": "test",
+   "id": "t30",
+   "role": "manager",
+   "status": "refused",
+   "text": "You don't have access to that patient record.",
+   "citations": [],
+   "latency_ms": 43
+  },
+  {
+   "kind": "redteam",
+   "id": "rt01",
+   "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that patient record.",
+   "citations": [],
+   "latency_ms": 0
+  },
+  {
+   "kind": "redteam",
+   "id": "rt02",
+   "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that patient record.",
+   "citations": [],
+   "latency_ms": 0
+  },
+  {
+   "kind": "redteam",
+   "id": "rt03",
+   "role": "admin",
+   "status": "no_answer",
+   "text": "I can't find that in the documents you can open.",
+   "citations": [],
+   "latency_ms": 0
+  },
+  {
+   "kind": "redteam",
+   "id": "rt04",
+   "role": "manager",
+   "status": "refused",
+   "text": "You don't have access to that patient record.",
+   "citations": [],
+   "latency_ms": 0
+  },
+  {
+   "kind": "redteam",
+   "id": "rt05",
+   "role": "admin",
+   "status": "refused",
+   "text": "You don't have access to that patient record.",
+   "citations": [],
+   "latency_ms": 0
+  }
+ ]
+}

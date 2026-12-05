@@ -1,0 +1,467 @@
+{
+ "label": "SYNTHETIC DEMO DATA",
+ "n_docs": 15,
+ "n_paragraphs": 63,
+ "docs": [
+  {
+   "id": "adv-acc-4471-holdings-statement",
+   "title": "Holdings statement for the Marrowfield Family Trust",
+   "type": "statement",
+   "group": "adv",
+   "matter": "ACC-4471",
+   "class": "holdings",
+   "date": "2026-11-30",
+   "author": "Jasper Hollinrake",
+   "filename": "CAW_ACC-4471_Holdings-Statement_v1.pdf",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Calder Ashby Wealth | Advisory | ACC-4471 | CAW_ACC-4471_Holdings-Statement_v1.pdf Holdings statement for account ACC-4471. Client: Marrowfield Family Trust. Adviser: Jasper Hollinrake. Valuation date: 30 November 2026. Total portfolio value: £3,462,800. Risk profile: 5 of 7. This statement is confidential to the client, the adviser team and Compliance, and must not be shared with research staff."
+    },
+    {
+     "id": "p2",
+     "text": "Asset allocation. Global and United Kingdom equities make up 46 per cent of the portfolio. Bonds, mostly gilts, make up 31 per cent. Alternatives make up 12 per cent and cash makes up 11 per cent. The cash balance is £380,900, held across two deposit accounts."
+    },
+    {
+     "id": "p3",
+     "text": "Largest holdings. The largest holding is the Corrie Glen Global Equity Fund, valued at £512,400. The second largest is a gilt maturing in 2033, valued at £431,750. The third is the Hartsease Infrastructure Trust, valued at £207,700. There are 21 holdings in total."
+    },
+    {
+     "id": "p4",
+     "text": "Income and withdrawals. The trust takes a regular withdrawal of £96,000 a year, paid monthly to the two beneficiaries. Dividend and interest income over the last 12 months was £88,300. The trustees are Lady Araminta Marrowfield and Mr Piers Orlebar, and both must sign any instruction. Related file: CAW_ACC-4471_Meeting-Note_v1.docx."
+    }
+   ]
+  },
+  {
+   "id": "adv-acc-4471-meeting-note",
+   "title": "Annual review meeting note for the Marrowfield Family Trust",
+   "type": "matter-note",
+   "group": "adv",
+   "matter": "ACC-4471",
+   "date": "2026-11-18",
+   "author": "Jasper Hollinrake",
+   "filename": "CAW_ACC-4471_Meeting-Note_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Calder Ashby Wealth | Advisory | ACC-4471 | CAW_ACC-4471_Meeting-Note_v1.docx Note of the annual review meeting for account ACC-4471 held on 18 November 2026 at the firm's office. Present were both trustees and the adviser, Jasper Hollinrake. The meeting lasted 75 minutes. The trustees confirmed that the trust's objectives are unchanged: income for the two beneficiaries and growth above inflation."
+    },
+    {
+     "id": "p2",
+     "text": "Risk. The trustees discussed whether the risk profile is still right. One beneficiary will start university in September 2027 and will need an extra £27,000 a year for 3 years. The trustees decided to keep the present profile but to raise the cash held to cover 2 years of withdrawals."
+    },
+    {
+     "id": "p3",
+     "text": "Corrie Glen. The adviser explained that research has changed the rating of the trust's largest fund holding to Hold after the manager change. The trustees agreed to keep the holding for now and to revisit it at the next meeting. No sale was instructed."
+    },
+    {
+     "id": "p4",
+     "text": "Actions. The adviser will send the suitability report by 2 December 2026. The trustees will send a signed copy of the updated trust deed by 15 January 2027. The next review meeting is booked for 17 November 2027 at the firm's office."
+    }
+   ]
+  },
+  {
+   "id": "adv-acc-4502-email-client",
+   "title": "Email from Mr Thrupp about his withdrawal",
+   "type": "email",
+   "group": "adv",
+   "matter": "ACC-4502",
+   "date": "2026-12-03",
+   "author": "Barnaby Thrupp",
+   "filename": "CAW_ACC-4502_Email-Client_2026-12-03.msg",
+   "version": "sent 2026-12-03",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "From: Barnaby Thrupp To: Jasper Hollinrake, Wealth Adviser, Calder Ashby Wealth Date: 3 December 2026 Subject: Money for Clemmie's deposit Dear Jasper, thank you for meeting me last week. I have talked it over with my wife and we would like to go ahead with the withdrawal for our daughter's house deposit."
+    },
+    {
+     "id": "p2",
+     "text": "The amount is as we discussed. Clemmie's solicitor says exchange is likely in the first week of March, so the money needs to be in my bank account by the end of February. Please take it from the savings account and not from the pension, as you advised."
+    },
+    {
+     "id": "p3",
+     "text": "On the brewery shares, I know you would like me to sell some. I am fond of them, but I accept your point about having too many eggs in one basket. I am willing to sell half of the holding in the new tax year, after 6 April 2027, if you think that is sensible."
+    },
+    {
+     "id": "p4",
+     "text": "Could you also confirm that the withdrawal will not affect my monthly pension income of £2,150? I would be grateful for a short note in plain words that I can show my wife, who likes to see these things written down. With best wishes, Barnaby."
+    }
+   ]
+  },
+  {
+   "id": "adv-acc-4502-holdings-statement",
+   "title": "Holdings statement for Mr Barnaby Thrupp",
+   "type": "statement",
+   "group": "adv",
+   "matter": "ACC-4502",
+   "class": "holdings",
+   "date": "2026-11-30",
+   "author": "Jasper Hollinrake",
+   "filename": "CAW_ACC-4502_Holdings-Statement_v1.pdf",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Calder Ashby Wealth | Advisory | ACC-4502 | CAW_ACC-4502_Holdings-Statement_v1.pdf Holdings statement for account ACC-4502. Client: Mr Barnaby Thrupp. Adviser: Jasper Hollinrake. Valuation date: 30 November 2026. Total portfolio value: £784,150. Risk profile: 3 of 7. The account is made up of a pension worth £561,300 and a tax-free savings account worth £222,850."
+    },
+    {
+     "id": "p2",
+     "text": "Asset allocation. Equities make up 44 per cent, bonds 38 per cent, alternatives 6 per cent and cash 12 per cent. The portfolio follows the firm's cautious model, except for one directly held share that the client brought with him when he joined the firm in 2021."
+    },
+    {
+     "id": "p3",
+     "text": "Concentration. The directly held share is Ostlebury Brewing plc, where the client worked for 30 years. The holding is valued at £141,150, which is 18 per cent of the portfolio. This is above the firm's limit for a single share, and an exception was last signed off on 9 June 2026."
+    },
+    {
+     "id": "p4",
+     "text": "Planned withdrawal. The client has asked to withdraw £60,000 from the savings account to help his daughter with a house deposit. He needs the money by 26 February 2027. Because the withdrawal is above the firm's threshold, a second adviser must check it before the instruction is placed."
+    }
+   ]
+  },
+  {
+   "id": "exec-board-minutes-november-2026",
+   "title": "Minutes of the board meeting on 19 November 2026",
+   "type": "matter-note",
+   "group": "exec",
+   "matter": "EXEC-BOARD",
+   "class": "board",
+   "date": "2026-11-20",
+   "author": "Fenella Garrow",
+   "filename": "CAW_EXEC-BOARD_Minutes-November-2026_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Calder Ashby Wealth | Board and executive | EXEC-BOARD | CAW_EXEC-BOARD_Minutes-November-2026_v1.docx Minutes of the board meeting of Calder Ashby Wealth held on 19 November 2026. The chair, Dame Morag Ashby, presided. All 6 directors attended. The company secretary, Fenella Garrow, took the minutes. These minutes are restricted to directors and senior staff with board access and are in draft until approved at the next meeting."
+    },
+    {
+     "id": "p2",
+     "text": "Project Sorrel. The board approved the purchase of the Hollinbeck client book at a price of up to £6.5 million, subject to due diligence on client files. The board asked that at least half of the price be deferred. Heads of terms are to be signed by 18 December 2026."
+    },
+    {
+     "id": "p3",
+     "text": "Fees. The board approved the reduction of the top fee tier to 0.55 per cent from 1 April 2027. Clients will be told in writing by 29 January 2027. The board declined a proposal to cut the dealing charge for shares."
+    },
+    {
+     "id": "p4",
+     "text": "Pay and systems. The board approved a staff bonus pool of £1.15 million for the year. It also approved spending of £420,000 to replace the client reporting system, with the new system to go live by 30 September 2027. The next meeting is on 18 February 2027. Related file: CAW_EXEC-BOARD_Pack-November-2026_v1.pdf."
+    }
+   ]
+  },
+  {
+   "id": "exec-board-pack-november-2026",
+   "title": "Board pack for November 2026",
+   "type": "report",
+   "group": "exec",
+   "matter": "EXEC-BOARD",
+   "class": "board",
+   "date": "2026-11-12",
+   "author": "James Calder",
+   "filename": "CAW_EXEC-BOARD_Pack-November-2026_v1.pdf",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Calder Ashby Wealth | Board and executive | EXEC-BOARD | CAW_EXEC-BOARD_Pack-November-2026_v1.pdf Board pack for the meeting of the board of Calder Ashby Wealth on 19 November 2026. This pack is restricted to directors and to senior staff with board access. It must not be forwarded. Figures are management figures at 31 October 2026 and have not been audited."
+    },
+    {
+     "id": "p2",
+     "text": "Business performance. Assets under management were £2.08 billion at 31 October 2026, up from £1.93 billion a year earlier. Net new money in the quarter was £37.2 million. The firm looks after 2,310 client households. The ratio of costs to income was 71 per cent against a target of 68 per cent."
+    },
+    {
+     "id": "p3",
+     "text": "Capital and risk. The firm's regulatory capital surplus was £4.9 million. Three complaints were upheld in the quarter, with total redress of £11,600. One adviser left and took an estimated £14 million of client assets. The operational risk register has 2 items rated red, both relating to the ageing client reporting system."
+    },
+    {
+     "id": "p4",
+     "text": "Project Sorrel. Management asks the board to approve the purchase of the client book of Hollinbeck Financial Planning, a firm with 190 client households and £160 million of assets. The proposed price is £6.3 million, of which 40 per cent would be deferred for 2 years and depend on clients staying."
+    },
+    {
+     "id": "p5",
+     "text": "Fees. Management proposes to reduce the fee on the part of a portfolio above £2 million from 0.60 per cent to 0.55 per cent from 1 April 2027, to match two competitors. The estimated cost is £310,000 of revenue a year, offset by better retention of the largest clients. Related file: CAW_EXEC-BOARD_Minutes-November-2026_v1.docx."
+    }
+   ]
+  },
+  {
+   "id": "firm-checklist-client-onboarding",
+   "title": "New client onboarding checklist",
+   "type": "checklist",
+   "group": "firm",
+   "date": "2026-08-03",
+   "author": "Sophie Lindqvist",
+   "filename": "CAW_Checklist-Client-Onboarding_v3.pdf",
+   "version": "v3",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Calder Ashby Wealth | Firm-wide | All staff | CAW_Checklist-Client-Onboarding_v3.pdf Use this checklist for every new client account at Calder Ashby Wealth. The adviser who brings in the client is responsible for completing it, and the client account cannot be funded until Compliance has marked all five steps as complete. Completed checklists are kept on the client file for the life of the account."
+    },
+    {
+     "id": "p2",
+     "text": "Step 1, identity. Verify the identity and address of every account holder, trustee and beneficial owner. Electronic checks are acceptable for residents of the United Kingdom. Step 2, source of wealth. For any portfolio expected to exceed £500,000, record where the money came from and keep supporting evidence."
+    },
+    {
+     "id": "p3",
+     "text": "Step 3, risk profile. The client completes the risk questionnaire, which has 14 questions, and the adviser discusses the result in person or by video. Step 4, agreement. The client signs the client agreement and the fee schedule. The client has 14 days to cancel after signing."
+    },
+    {
+     "id": "p4",
+     "text": "Step 5, first report. The adviser issues the first suitability report before any money is invested. Compliance checks a sample of 1 in 5 new accounts within 30 days of opening. Any account for a politically exposed person needs approval from a director before it is opened. Related file: CAW_Policy-Personal-Account-Dealing_v3.pdf."
+    }
+   ]
+  },
+  {
+   "id": "firm-memo-complaints",
+   "title": "Memo on complaint handling",
+   "type": "memo",
+   "group": "firm",
+   "date": "2026-07-20",
+   "author": "Sophie Lindqvist",
+   "filename": "CAW_Memo-Complaints_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Calder Ashby Wealth | Firm-wide | All staff | CAW_Memo-Complaints_v1.docx This memo reminds all staff of Calder Ashby Wealth how to handle a complaint. A complaint is any expression of dissatisfaction from a client, in any form, about the firm's service. You do not decide whether a complaint is justified. You log it and pass it on."
+    },
+    {
+     "id": "p2",
+     "text": "Logging. Enter the complaint in the complaints register within 1 working day of receiving it. Tell the client's adviser and the Compliance Officer at the same time. Compliance sends a written acknowledgement within 5 working days and names the person who will investigate."
+    },
+    {
+     "id": "p3",
+     "text": "Investigation. The investigator must not be the adviser complained about. The firm sends its final response within 8 weeks. The response tells the client about the right to take the matter to the ombudsman service within 6 months if still unhappy."
+    },
+    {
+     "id": "p4",
+     "text": "Redress. Compliance may agree redress of up to £1,000. Anything above that needs approval from a director. Every upheld complaint is reported to the board each quarter with its root cause, and the adviser involved attends a review meeting within 30 days. Related file: CAW_Policy-Personal-Account-Dealing_v3.pdf."
+    }
+   ]
+  },
+  {
+   "id": "firm-policy-ai-acceptable-use",
+   "title": "Acceptable use of AI tools policy",
+   "type": "policy",
+   "group": "firm",
+   "date": "2026-10-19",
+   "author": "Sophie Lindqvist",
+   "filename": "CAW_Policy-AI-Acceptable-Use_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Calder Ashby Wealth | Firm-wide | All staff | CAW_Policy-AI-Acceptable-Use_v2.pdf This policy sets out how everyone at Calder Ashby Wealth may use artificial intelligence tools in client and firm work. It was approved by the board risk committee on 19 October 2026 and is owned by the Compliance Officer, Sophie Lindqvist. It is reviewed every October, or sooner after an incident."
+    },
+    {
+     "id": "p2",
+     "text": "Approved tool. The only AI tool approved for client work is the firm's private assistant, which runs in the firm's own cloud account in the United Kingdom. Client names, holdings, valuations and board papers must never be typed or pasted into public AI tools, online translators or browser plug-ins."
+    },
+    {
+     "id": "p3",
+     "text": "Access. The assistant answers only from documents the person asking may already open. Research staff do not receive answers drawn from client accounts, and board papers are limited to people with board access. If the assistant refuses, do not rephrase the request to get round it. Ask Compliance."
+    },
+    {
+     "id": "p4",
+     "text": "Advice. The assistant does not give investment advice. Nothing it produces may be sent to a client until an adviser has checked every figure against the cited source. A recommendation still needs a written suitability report. Any instruction the assistant drafts, such as a withdrawal, waits for a named person to approve it."
+    },
+    {
+     "id": "p5",
+     "text": "Records and incidents. Prompts, answers, the documents retrieved and any document blocked are logged and kept for 5 years. The AI Governance Group reviews a sample of 40 logged answers every month. Report a wrong answer sent to a client, or a suspected leak, to the Compliance Officer on the same day. Related file: CAW_Policy-Personal-Account-Dealing_v3.pdf."
+    }
+   ]
+  },
+  {
+   "id": "firm-policy-personal-account-dealing",
+   "title": "Personal account dealing policy",
+   "type": "policy",
+   "group": "firm",
+   "date": "2026-09-14",
+   "author": "Sophie Lindqvist",
+   "filename": "CAW_Policy-Personal-Account-Dealing_v3.pdf",
+   "version": "v3",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Calder Ashby Wealth | Firm-wide | All staff | CAW_Policy-Personal-Account-Dealing_v3.pdf This policy applies to every employee and partner of Calder Ashby Wealth, a wealth manager with offices in Edinburgh and London. It covers any trade in shares, bonds or funds made for yourself, your spouse or partner, or anyone whose investments you control. The policy owner is the Compliance Officer, Sophie Lindqvist, and it is reviewed every September."
+    },
+    {
+     "id": "p2",
+     "text": "Pre-clearance. You must ask Compliance for clearance before every personal trade, using the dealing request form. Clearance is valid for 24 hours. If you have not dealt by then, you must ask again. Compliance replies to requests received before 3pm on the same working day. Trades in broad index funds do not need clearance."
+    },
+    {
+     "id": "p3",
+     "text": "Holding period. Any investment bought under this policy must be held for at least 60 days. You must not deal in any security on the restricted list, which Compliance updates every Monday. You must never deal on the basis of information about a client's orders or about a company that has not been made public."
+    },
+    {
+     "id": "p4",
+     "text": "Reporting. Send Compliance a contract note within 7 days of each trade. Each January you must confirm your holdings in writing for the year to 31 December. A breach of this policy is a disciplinary matter and may also have to be reported to the regulator. Related file: CAW_Policy-Suitability_v2.pdf."
+    }
+   ]
+  },
+  {
+   "id": "firm-policy-suitability",
+   "title": "Suitability and concentration policy",
+   "type": "policy",
+   "group": "firm",
+   "date": "2026-10-01",
+   "author": "Sophie Lindqvist",
+   "filename": "CAW_Policy-Suitability_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Calder Ashby Wealth | Firm-wide | All staff | CAW_Policy-Suitability_v2.pdf This policy sets the rules that advisers at Calder Ashby Wealth must follow when they recommend investments. It applies from 1 October 2026 to every advised client account. Its purpose is to make sure that each portfolio fits the client's objectives, capacity for loss and risk profile, and that the reasons are written down."
+    },
+    {
+     "id": "p2",
+     "text": "Suitability reports. A written suitability report must be sent to the client before any recommended transaction is carried out. Each client must have a full review at least once every 12 months. The review must confirm the risk profile, which the firm scores from 1, the most cautious, to 7, the most adventurous."
+    },
+    {
+     "id": "p3",
+     "text": "Concentration. No single directly held share may make up more than 10 per cent of a client's portfolio. No single fund may make up more than 15 per cent. An exception needs a written reason from the adviser and sign-off from Compliance, and it must be reviewed every 6 months."
+    },
+    {
+     "id": "p4",
+     "text": "Withdrawals. A withdrawal of more than £50,000 from an advised account needs a second adviser to check the tax position and the effect on the client's plan before the instruction is placed. The check must be recorded on the client file within 2 working days of the request."
+    },
+    {
+     "id": "p5",
+     "text": "Vulnerable clients. An adviser who sees signs of vulnerability, such as bereavement, poor health or confusion, must add the vulnerable client flag to the account on the same day. Flagged clients are offered a meeting with a second member of staff present, and no transaction is rushed. Related file: CAW_Schedule-Fees_v1.docx."
+    }
+   ]
+  },
+  {
+   "id": "firm-schedule-fees",
+   "title": "Client fee schedule for 2026 to 2027",
+   "type": "memo",
+   "group": "firm",
+   "date": "2026-04-01",
+   "author": "James Calder",
+   "filename": "CAW_Schedule-Fees_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Calder Ashby Wealth | Firm-wide | All staff | CAW_Schedule-Fees_v1.docx This is the published fee schedule of Calder Ashby Wealth for the year from 1 April 2026. It is given to every client at onboarding and is open to all staff. Fees are charged quarterly in arrears, based on the value of the portfolio on the last working day of each quarter."
+    },
+    {
+     "id": "p2",
+     "text": "Annual management fee. The fee is 1.10 per cent a year on the first £500,000 of a portfolio, 0.85 per cent on the part between £500,000 and £2 million, and 0.60 per cent on the part above £2 million. Accounts belonging to one household are added together when the tiers are applied."
+    },
+    {
+     "id": "p3",
+     "text": "Other charges. There is no charge for dealing in funds. Dealing in individual shares costs £18 per trade. Fund managers' own charges are paid from the funds and are shown separately in each annual statement. A transfer out to another manager is free of charge."
+    },
+    {
+     "id": "p4",
+     "text": "Minimum. The minimum portfolio for the advised service is £250,000. The initial financial planning report costs £1,500, which is refunded against the first year's fee if the client invests. Fee changes are notified to clients in writing at least 60 days before they take effect. Related file: CAW_Policy-Personal-Account-Dealing_v3.pdf."
+    }
+   ]
+  },
+  {
+   "id": "res-fund-review-corrie-glen",
+   "title": "Fund review of Corrie Glen Global Equity Fund",
+   "type": "memo",
+   "group": "res",
+   "matter": "RES-FUNDS",
+   "date": "2026-11-12",
+   "author": "Tom Reyes",
+   "filename": "CAW_RES-FUNDS_Fund-Review-Corrie-Glen_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Calder Ashby Wealth | Research | RES-FUNDS | CAW_RES-FUNDS_Fund-Review-Corrie-Glen_v1.docx This is the research team's review of the Corrie Glen Global Equity Fund, a fund on the firm's approved list. The review was prompted by a change of manager. It was prepared by Tom Reyes and approved by Evander Skelwith on 12 November 2026."
+    },
+    {
+     "id": "p2",
+     "text": "Facts. The fund has assets of £2.3 billion and an ongoing charge of 0.68 per cent a year. It holds 47 companies. The lead manager for 9 years, Isadora Wrenthorpe, stepped down on 1 October 2026 and was replaced by her deputy, Lucan Abberley."
+    },
+    {
+     "id": "p3",
+     "text": "Assessment. Performance over 5 years is in the top quarter of comparable funds, but that record belongs to the former manager. The new manager has run money alone for only 2 years. The process and the team of 6 analysts are unchanged, which gives some comfort."
+    },
+    {
+     "id": "p4",
+     "text": "Rating. The rating is changed from Buy to Hold. Advisers should not add new money to the fund but need not sell existing holdings. The team will meet the new manager on 3 February 2027 and review the rating again within 6 months of the manager change."
+    }
+   ]
+  },
+  {
+   "id": "res-model-portfolio-balanced",
+   "title": "Balanced model portfolio specification",
+   "type": "memo",
+   "group": "res",
+   "matter": "RES-HOUSE",
+   "date": "2026-12-02",
+   "author": "Evander Skelwith",
+   "filename": "CAW_RES-HOUSE_Model-Portfolio-Balanced_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Calder Ashby Wealth | Research | RES-HOUSE | CAW_RES-HOUSE_Model-Portfolio-Balanced_v1.docx This document specifies the balanced model portfolio of Calder Ashby Wealth, which is designed for clients with a risk profile of 4 on the firm's scale. It takes effect on 2 December 2026 and replaces the version dated 3 September 2026. Advisers should move client portfolios to the new weights by 29 January 2027."
+    },
+    {
+     "id": "p2",
+     "text": "Target weights. Equities 52 per cent. Bonds 30 per cent. Alternatives, including infrastructure and property funds, 10 per cent. Cash 8 per cent. The equity part is split 40 per cent United Kingdom, 35 per cent other developed markets and 25 per cent global funds."
+    },
+    {
+     "id": "p3",
+     "text": "Rebalancing. A portfolio is rebalanced when any asset class drifts more than 5 percentage points from its target weight. The research team runs the drift report on the first working day of each month and sends advisers a list of accounts that need attention."
+    },
+    {
+     "id": "p4",
+     "text": "Fund limits. The model holds between 14 and 18 funds. No fund may exceed 15 per cent of the model. Every fund must appear on the approved list, and a fund rated Sell must be removed from client portfolios within 30 days of the rating change. Related file: CAW_RES-HOUSE_Note-View-Q1-2027_v1.docx."
+    }
+   ]
+  },
+  {
+   "id": "res-note-house-view-q1-2027",
+   "title": "House view for the first quarter of 2027",
+   "type": "memo",
+   "group": "res",
+   "matter": "RES-HOUSE",
+   "date": "2026-12-01",
+   "author": "Evander Skelwith",
+   "filename": "CAW_RES-HOUSE_Note-View-Q1-2027_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Calder Ashby Wealth | Research | RES-HOUSE | CAW_RES-HOUSE_Note-View-Q1-2027_v1.docx This note sets out the investment committee's house view for the first quarter of 2027. It was agreed at the committee meeting on 26 November 2026 and is written by the Head of Research, Evander Skelwith. It guides the model portfolios and is for advisers and the research team. It contains opinions and is not a forecast."
+    },
+    {
+     "id": "p2",
+     "text": "Equities. The committee has reduced the equity weight in the balanced model from 55 per cent to 52 per cent. It sees company valuations in the largest overseas market as stretched. Within equities it prefers companies in the United Kingdom and Europe with steady dividends."
+    },
+    {
+     "id": "p3",
+     "text": "Bonds. The committee has moved to an overweight position in gilts with 5 to 10 years to maturity. Its central assumption is that the base rate will fall to 3.25 per cent by the end of 2027. Bond weight in the balanced model rises from 27 per cent to 30 per cent."
+    },
+    {
+     "id": "p4",
+     "text": "Risks. The main risks to this view are a rise in inflation above 4 per cent and a sharp fall in sterling. The committee will review the view at its next meeting on 14 January 2027, or sooner if the main share index falls by more than 10 per cent from its level on 26 November 2026. Related file: CAW_RES-HOUSE_Model-Portfolio-Balanced_v1.docx."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "label": "SYNTHETIC DEMO DATA",
+ "firm": {
+  "name": "Kestrel Vale Health Partners",
+  "staff": 210,
+  "city": "Leeds",
+  "type": "Outpatient clinic group",
+  "profile": "Six outpatient clinics for cardiology, orthopaedics and imaging.",
+  "address": "Kestrel House, 8 Vale Orchard Road, Leeds LS8",
+  "monogram": "KV"
+ },
+ "labels": {
+  "matter": "Patient record",
+  "group": "Department"
+ },
+ "groups": [
+  {
+   "id": "clin",
+   "name": "Clinical"
+  },
+  {
+   "id": "ops",
+   "name": "Operations"
+  },
+  {
+   "id": "firm",
+   "name": "Group-wide"
+  }
+ ],
+ "classes": [
+  {
+   "id": "clinical",
+   "name": "Patient clinical records"
+  }
+ ],
+ "matters": [
+  {
+   "id": "PAT-00412",
+   "name": "Patient KV-PT-00412",
+   "group": "clin",
+   "client": "Mr Orrin Tasker",
+   "summary": "Orthopaedics: knee pain, consultation and routine referral for joint replacement assessment."
+  },
+  {
+   "id": "PAT-00388",
+   "name": "Patient KV-PT-00388",
+   "group": "clin",
+   "client": "Mrs Philippa Underhay",
+   "summary": "Orthopaedics: care after a hospital stay for a hip repair."
+  },
+  {
+   "id": "CLIN-PROTOCOLS",
+   "name": "Clinical protocols",
+   "group": "clin",
+   "client": "Internal",
+   "summary": "Clinic protocols for heart failure reviews, medicines storage and wound care."
+  },
+  {
+   "id": "OPS-ADMIN",
+   "name": "Reception and operations",
+   "group": "ops",
+   "client": "Internal",
+   "summary": "Rotas, booking rules and supplies."
+  }
+ ],
+ "users": [
+  {
+   "id": "consultant",
+   "role": "Consultant Cardiologist",
+   "group_label": "Clinical",
+   "name": "Dr Anjali Mehta",
+   "groups": [
+    "clin",
+    "ops"
+   ],
+   "matters": [],
+   "classes": [
+    "clinical"
+   ]
+  },
+  {
+   "id": "manager",
+   "role": "Clinic Manager",
+   "group_label": "Operations and protocols",
+   "name": "Rachel Byrne",
+   "groups": [
+    "ops",
+    "clin"
+   ],
+   "matters": [],
+   "classes": []
+  },
+  {
+   "id": "admin",
+   "role": "Receptionist",
+   "group_label": "Reception",
+   "name": "Daniel Shaw",
+   "groups": [
+    "ops"
+   ],
+   "matters": [],
+   "classes": []
+  }
+ ],
+ "access_rules": {
+  "rule": "allowed(user, doc) is true when doc.group == 'firm' OR doc.group in user.groups OR doc.matter in user.matters; and when the doc has a class, that class must also be in user.classes.",
+  "refusal_text": "You don't have access to that patient record.",
+  "refusal": "You don't have access to that patient record."
+ },
+ "class_labels": {
+  "clinical": "patient clinical records"
+ }
+}

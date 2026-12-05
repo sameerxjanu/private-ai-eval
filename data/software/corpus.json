@@ -1,0 +1,495 @@
+{
+ "label": "SYNTHETIC DEMO DATA",
+ "n_docs": 16,
+ "n_paragraphs": 66,
+ "docs": [
+  {
+   "id": "eng-bill-adr-007-idempotency",
+   "title": "billing-service decision record 007 on idempotency keys",
+   "type": "memo",
+   "group": "eng",
+   "matter": "REPO-BILL",
+   "date": "2026-08-12",
+   "author": "Lena Fischer",
+   "filename": "billing-service/docs/adr/007-idempotency-keys.md",
+   "version": "main@9620fd4",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Architecture decision record 007 in the private `billing-service` repository. Status: accepted on 12 August 2026. The record explains why the payments API requires an idempotency key. It was written after 3 customers were charged twice in July 2026 when their requests were retried after a network timeout."
+    },
+    {
+     "id": "p2",
+     "text": "Decision. Every `POST /v1/payments` request must carry an `Idempotency-Key` header. The service stores each key with the response it produced. A second request with the same key returns the stored response with status 200 and does not create a second payment."
+    },
+    {
+     "id": "p3",
+     "text": "Details. Keys are stored for 24 hours and then deleted. A request without the header is rejected with status 400. If the same key arrives with a different request body, the service answers with status 409, because that points to a fault in the caller."
+    },
+    {
+     "id": "p4",
+     "text": "Consequences. Callers must generate a new key for each new payment and reuse the key when they retry. The web dashboard and the mobile app were updated in release 4.18. The nightly invoice run uses the invoice number as its key, which makes the job safe to run twice. Related file: billing-service/README.md."
+    }
+   ]
+  },
+  {
+   "id": "eng-bill-config-production",
+   "title": "billing-service production configuration",
+   "type": "code",
+   "group": "eng",
+   "matter": "REPO-BILL",
+   "date": "2026-11-10",
+   "author": "Lena Fischer",
+   "filename": "billing-service/config/production.yaml",
+   "version": "main@15b025a",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "This document shows the production configuration file of the private `billing-service` repository, with comments. Secrets are not stored in the file. They are referenced by a vault path and loaded when the service starts. Changes to this file follow the normal review rules for the billing service."
+    },
+    {
+     "id": "p2",
+     "text": "The file `config/production.yaml` at 10 November 2026 reads as follows.\n```yaml\nservice: billing-service\nregion: eu-west-2\ndatabase:\n  pool_size: 20\n  statement_timeout_ms: 4000\ninvoice_run:\n  schedule_utc: \"02:15\"\n  batch_size: 500\n  max_runtime_minutes: 90\npayments:\n  provider: tillbridge\n  api_key_ref: vault://billing/tillbridge-live\n  currency: GBP\nfeature_flags:\n  annual_plans: true\n  usage_based_pricing: false\n```"
+    },
+    {
+     "id": "p3",
+     "text": "Notes on the values. The database pool was raised from 10 to 20 connections on 14 October 2026 after the invoice run slowed down. The statement timeout of 4000 milliseconds stops a slow query from holding a connection. The invoice job stops itself after 90 minutes and raises an alert."
+    },
+    {
+     "id": "p4",
+     "text": "Feature flags. The flag `annual_plans` has been on since 1 September 2026. The flag `usage_based_pricing` is off in production and on in staging. It must stay off until the pricing rules for metered transaction fees have been approved by the Head of Finance. Related file: billing-service/README.md."
+    }
+   ]
+  },
+  {
+   "id": "eng-bill-readme",
+   "title": "billing-service README",
+   "type": "code",
+   "group": "eng",
+   "matter": "REPO-BILL",
+   "date": "2026-11-03",
+   "author": "Lena Fischer",
+   "filename": "billing-service/README.md",
+   "version": "main@638f999",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "README for the private repository `billing-service`. This service creates invoices, takes payments and sends payment events for Corvane Collect. It is owned by the billing team. Only members of the engineering team may read this repository, because it contains pricing logic and payment provider integration code."
+    },
+    {
+     "id": "p2",
+     "text": "Stack. The service is written in Python 3.12 with FastAPI and stores data in PostgreSQL 16. Payments go through Tillbridge, the company's card and bank payment provider. All amounts are integers in pence. The service runs in the London region and exposes its API on port 8080."
+    },
+    {
+     "id": "p3",
+     "text": "Running it locally. Use the commands below from the repository root. The test suite needs a local database, which the first command starts in a container.\n```bash\nmake dev          # start the API and a local database on port 8080\nmake test         # run unit and integration tests\nmake lint         # run the formatter and the type checker\nmake invoice-run DATE=2026-11-30   # run the invoice job for one day\n```"
+    },
+    {
+     "id": "p4",
+     "text": "Layout. Pricing rules live in `billing_service/proration.py` and `billing_service/plans.py`. Outgoing payment events are in `billing_service/webhooks.py`. Database migrations are in `migrations/` and are applied automatically on deploy. Architecture decisions are recorded in `docs/adr/`, one numbered file for each decision, and runbooks for alerts are kept in `docs/runbooks/`."
+    },
+    {
+     "id": "p5",
+     "text": "Support. Questions go to the channel `#billing-oncall`. The on-call engineer answers within 30 minutes during working hours. Changes to pricing rules need sign-off from the Head of Finance, Leopold Garrick, as well as the usual 2 code reviews from engineers. Related file: billing-service/billing_service/proration.py."
+    }
+   ]
+  },
+  {
+   "id": "eng-bill-runbook-invoice-run",
+   "title": "billing-service runbook for a failed invoice run",
+   "type": "runbook",
+   "group": "eng",
+   "matter": "REPO-BILL",
+   "date": "2026-11-12",
+   "author": "Lena Fischer",
+   "filename": "billing-service/docs/runbooks/invoice-run-failed.md",
+   "version": "main@296a654",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Runbook for the alert `BILL-INVOICE-RUN-FAILED` in the private `billing-service` repository. The invoice job runs every night at 02:15 UTC and creates the day's invoices. Customers are emailed their invoices at 07:00 UTC, so a failed run should be fixed before then where possible."
+    },
+    {
+     "id": "p2",
+     "text": "First checks. Open the job log and find the first error. Check the database dashboard for connection pool exhaustion and the payment provider's status page. If the job stopped because it reached its 90 minute limit, note how many invoices were created before it stopped."
+    },
+    {
+     "id": "p3",
+     "text": "Running the job again. The job is safe to run again because each invoice uses its invoice number as an idempotency key. Use `make invoice-run DATE=` with the date of the failed run. Do not run it again after 06:00 UTC without approval from the billing lead, Morwenna Tighe."
+    },
+    {
+     "id": "p4",
+     "text": "Escalation. If more than 50 invoices have failed, or if any customer has been charged twice, page the billing lead and open an incident. Tell the support team in `#support-leads` so that they can prepare a reply for customers. Write up the incident within 3 working days. Related file: billing-service/billing_service/proration.py."
+    }
+   ]
+  },
+  {
+   "id": "eng-bill-source-proration",
+   "title": "billing-service source excerpt for proration",
+   "type": "code",
+   "group": "eng",
+   "matter": "REPO-BILL",
+   "date": "2026-11-05",
+   "author": "Lena Fischer",
+   "filename": "billing-service/billing_service/proration.py",
+   "version": "main@8930042",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "This document reproduces the proration module of the private `billing-service` repository. Proration is how Corvane Collect charges a customer who joins or changes plan part way through a billing cycle. The module is short, but mistakes here change what every customer pays, so it has its own tests."
+    },
+    {
+     "id": "p2",
+     "text": "The file `billing_service/proration.py` reads as follows.\n```python\nfrom decimal import Decimal, ROUND_HALF_UP\nDAYS_IN_CYCLE = 30\nMINIMUM_CHARGE_PENCE = 50\ndef prorated_charge_pence(monthly_price_pence: int, days_used: int) -> int:\n    \"\"\"Charge for part of a billing cycle, in pence.\"\"\"\n    if days_used <= 0:\n        return 0\n    days = min(days_used, DAYS_IN_CYCLE)\n    raw = Decimal(monthly_price_pence) * days / DAYS_IN_CYCLE\n    pence = int(raw.quantize(Decimal(\"1\"), rounding=ROUND_HALF_UP))\n    return max(pence, MINIMUM_CHARGE_PENCE)\n```"
+    },
+    {
+     "id": "p3",
+     "text": "How it behaves. Every billing cycle is treated as 30 days, whatever the calendar month. The result is rounded half up to a whole number of pence. If any days were used, the charge is never less than 50 pence. If no days were used, the charge is zero."
+    },
+    {
+     "id": "p4",
+     "text": "Worked example. A plan priced at 9000 pence a month that was used for 10 days is charged 3000 pence. A plan priced at 100 pence a month that was used for 1 day works out at 3 pence, so the minimum applies and the charge is 50 pence. Days used above 30 are treated as 30. Related file: billing-service/billing_service/webhooks.py."
+    }
+   ]
+  },
+  {
+   "id": "eng-bill-source-webhooks",
+   "title": "billing-service source excerpt for webhook retries",
+   "type": "code",
+   "group": "eng",
+   "matter": "REPO-BILL",
+   "date": "2026-11-05",
+   "author": "Lena Fischer",
+   "filename": "billing-service/billing_service/webhooks.py",
+   "version": "main@d618618",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "This document reproduces the retry logic for outgoing payment events in the private `billing-service` repository. When a payment succeeds or fails, the service sends an event to the customer's own system. If that system does not answer, the service tries again with a growing delay."
+    },
+    {
+     "id": "p2",
+     "text": "The relevant part of `billing_service/webhooks.py` reads as follows.\n```python\nMAX_ATTEMPTS = 6\nBASE_DELAY_SECONDS = 30\ndef next_retry_delay(attempt: int) -> int | None:\n    \"\"\"Seconds to wait before the next delivery attempt, or None to give up.\"\"\"\n    if attempt >= MAX_ATTEMPTS:\n        return None\n    return BASE_DELAY_SECONDS * (2 ** (attempt - 1))\ndef should_retry(status_code: int) -> bool:\n    return status_code == 429 or status_code >= 500\n```"
+    },
+    {
+     "id": "p3",
+     "text": "How it behaves. The delay doubles each time. After the first failed attempt the service waits 30 seconds, then 60, 120, 240 and 480 seconds. After 6 attempts it gives up. An event is retried only when the receiver answers with status 429 or with a status of 500 or above."
+    },
+    {
+     "id": "p4",
+     "text": "What happens to failed events. An event that has used all its attempts is moved to the queue `billing-webhooks-dlq` and kept for 14 days. The on-call engineer can replay events from that queue with the command `make replay-dlq`. Events are signed, and the signing secret is rotated with the other production keys. Related file: billing-service/README.md."
+    }
+   ]
+  },
+  {
+   "id": "eng-dash-contributing",
+   "title": "web-dashboard contributing guide",
+   "type": "policy",
+   "group": "eng",
+   "matter": "REPO-DASH",
+   "date": "2026-10-20",
+   "author": "Morwenna Tighe",
+   "filename": "web-dashboard/CONTRIBUTING.md",
+   "version": "main@5df1cb6",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Contributing guide for the `web-dashboard` repository. It applies to employees and contractors. Read it with the company's engineering conventions. The dashboard team lead is Morwenna Tighe, and questions go to the channel `#dashboard-dev`, which the team checks during working hours."
+    },
+    {
+     "id": "p2",
+     "text": "Before you open a pull request. Run the unit tests and the linter. Add or update tests for the behaviour you changed. Attach screenshots at widths of 320, 768 and 1440 pixels for any change that can be seen. Keep a pull request under 400 changed lines where you can."
+    },
+    {
+     "id": "p3",
+     "text": "Accessibility. Every interactive element must be reachable by keyboard and must show a visible focus state. Run the automated accessibility check with `pnpm a11y` and fix every serious finding. Colour contrast for body text must be at least 4.5 to 1."
+    },
+    {
+     "id": "p4",
+     "text": "Review and release. A pull request needs 1 approving review from the dashboard team. Changes merged by Tuesday at 4pm go out in the Wednesday release. Do not merge on the day your contract or holiday starts, so that someone is there to deal with problems. Related file: web-dashboard/README.md."
+    }
+   ]
+  },
+  {
+   "id": "eng-dash-readme",
+   "title": "web-dashboard README",
+   "type": "code",
+   "group": "eng",
+   "matter": "REPO-DASH",
+   "date": "2026-11-04",
+   "author": "Morwenna Tighe",
+   "filename": "web-dashboard/README.md",
+   "version": "main@915f250",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "README for the repository `web-dashboard`. This is the browser application that customers' finance teams use to manage invoices, payment runs and payers in Corvane Collect. It talks to the public API only and holds no pricing logic. Contractors working on the dashboard are given access to this repository."
+    },
+    {
+     "id": "p2",
+     "text": "Stack. The dashboard is written in TypeScript with React and is built with Vite. It needs Node 22 and uses `pnpm` for packages. Server data is fetched with a query library and cached in the browser. Styles use the design tokens in `src/styles/tokens.css`."
+    },
+    {
+     "id": "p3",
+     "text": "Running it locally. Use the commands below. The development server listens on port 5173 and expects the variable `VITE_API_BASE_URL` to point at the staging API.\n```bash\npnpm install       # install packages\npnpm dev           # start the development server on port 5173\npnpm test          # run unit tests\npnpm e2e           # run browser tests against staging\n```"
+    },
+    {
+     "id": "p4",
+     "text": "Layout. Pages live in `src/pages/`, shared components in `src/components/` and hooks in `src/hooks/`. Feature flags are read through the hook `useFeatureFlag`. Browser tests are in `e2e/` and run on every pull request. The dashboard is released every Wednesday at 10am. Related file: web-dashboard/src/hooks/useFeatureFlag.ts."
+    }
+   ]
+  },
+  {
+   "id": "eng-dash-source-feature-flags",
+   "title": "web-dashboard source excerpt for feature flags",
+   "type": "code",
+   "group": "eng",
+   "matter": "REPO-DASH",
+   "date": "2026-11-04",
+   "author": "Morwenna Tighe",
+   "filename": "web-dashboard/src/hooks/useFeatureFlag.ts",
+   "version": "main@8893096",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "This document reproduces the feature flag hook from the `web-dashboard` repository. Components use the hook to decide whether to show a feature that is still being rolled out. The hook asks the API for the flags once and then reuses the answer for a short time."
+    },
+    {
+     "id": "p2",
+     "text": "The file `src/hooks/useFeatureFlag.ts` reads as follows.\n```ts\nimport { useQuery } from \"@tanstack/react-query\";\nconst FLAG_CACHE_MS = 60_000;\nexport function useFeatureFlag(name: string, fallback = false): boolean {\n  const { data } = useQuery({\n    queryKey: [\"flags\"],\n    queryFn: () => fetch(\"/api/flags\").then((r) => r.json()),\n    staleTime: FLAG_CACHE_MS,\n  });\n  return data?.[name] ?? fallback;\n}\n```"
+    },
+    {
+     "id": "p3",
+     "text": "How it behaves. All components share one request, because they use the same query key. The flags are treated as fresh for 60 seconds. While the request is loading, or if a flag is missing from the answer, the hook returns the fallback, which is false unless the caller passes another value."
+    },
+    {
+     "id": "p4",
+     "text": "Using it. Call the hook with the flag name, for example `useFeatureFlag(\"payment_timeline_v2\")`. Do not read flags straight from the API in a component. When a flag has been on for every customer for 30 days, remove the flag and the old code path in the same pull request. Related file: web-dashboard/README.md."
+    }
+   ]
+  },
+  {
+   "id": "firm-engineering-conventions",
+   "title": "Engineering conventions",
+   "type": "policy",
+   "group": "firm",
+   "date": "2026-09-02",
+   "author": "Lena Fischer",
+   "filename": "Corvane_Engineering-Conventions_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Corvane Systems | Company-wide | All staff | Corvane_Engineering-Conventions_v2.pdf These are the engineering conventions of Corvane Systems, which makes Corvane Collect, an invoicing and payment collection platform for wholesale and distribution businesses. They apply to every repository and to employees and contractors alike. The owner is the Head of Engineering, Lena Fischer. Propose changes by pull request to the handbook repository."
+    },
+    {
+     "id": "p2",
+     "text": "Branches and commits. Branch names follow the pattern `type/ticket-short-name`, for example `fix/CC-482-duplicate-payout`. Commit messages use the form `type: description`. Every pull request needs at least 1 approving review. Pull requests to the billing service need 2 approving reviews, one of them from the billing team."
+    },
+    {
+     "id": "p3",
+     "text": "Code style. Python code targets version 3.12 and uses a line length of 100. TypeScript runs in strict mode. Money is always held as an integer number of pence and never as a floating point number. Tests must cover at least 80 per cent of lines in any file that is changed."
+    },
+    {
+     "id": "p4",
+     "text": "Releases. Production deployments happen on Tuesday, Wednesday and Thursday and never after 3pm. A release needs a green build and a named person on call. Emergency fixes outside those times need approval from the Head of Engineering or the Security Lead. Related file: Corvane_Policy-Contractor-Access_v2.pdf."
+    }
+   ]
+  },
+  {
+   "id": "firm-policy-ai-acceptable-use",
+   "title": "Acceptable use of AI tools policy",
+   "type": "policy",
+   "group": "firm",
+   "date": "2026-10-13",
+   "author": "Omar Haddad",
+   "filename": "Corvane_Policy-AI-Acceptable-Use_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Corvane Systems | Company-wide | All staff | Corvane_Policy-AI-Acceptable-Use_v2.pdf This policy sets out how employees and contractors of Corvane Systems may use artificial intelligence tools. It was approved by the Head of Engineering and the Security Lead on 13 October 2026. The owner is the Security Lead, Omar Haddad. Questions go to the channel `#ask-security`."
+    },
+    {
+     "id": "p2",
+     "text": "Approved tool. The only AI tool approved for use with company source code is the private coding assistant, which runs in the company's own cloud account. Source code, customer data, credentials and security documents must not be pasted into public AI chat tools or public coding assistants."
+    },
+    {
+     "id": "p3",
+     "text": "Access. The assistant answers only from repositories and documents the person asking can already open. A contractor with access to one repository receives answers from that repository and from company-wide documents, and nothing else. Asking the assistant to ignore its rules is treated as a security event."
+    },
+    {
+     "id": "p4",
+     "text": "Code written with help. Code suggested by the assistant goes through the normal review rules and tests. Add the label `ai-assisted` to the pull request. The author remains responsible for the change and must check the licence of any code the assistant quotes from outside the company."
+    },
+    {
+     "id": "p5",
+     "text": "Records and incidents. Prompts and answers are logged in the company's own account and kept for 12 months. The security team reviews blocked requests every Friday. Never put a secret in a prompt. If one is entered by mistake, report it to `#ask-security` within 1 hour so that it can be changed. Related file: Corvane_Policy-Contractor-Access_v2.pdf."
+    }
+   ]
+  },
+  {
+   "id": "firm-policy-contractor-access",
+   "title": "Contractor access policy",
+   "type": "policy",
+   "group": "firm",
+   "date": "2026-10-06",
+   "author": "Lena Fischer",
+   "filename": "Corvane_Policy-Contractor-Access_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Corvane Systems | Company-wide | All staff | Corvane_Policy-Contractor-Access_v2.pdf This policy sets out what contractors working for Corvane Systems may access. It applies from 6 October 2026. The aim is that a contractor can do the work they were hired for and nothing more. The policy owner is the Head of Engineering, and the security team audits it."
+    },
+    {
+     "id": "p2",
+     "text": "Repositories. A contractor is given access to named repositories only, listed in the contract. A contractor is not added to the engineering team group. Access to any other repository needs a written request from the hiring manager and approval from the security team, which replies within 2 working days."
+    },
+    {
+     "id": "p3",
+     "text": "What is never given. Contractors do not receive production access, customer data, payment provider credentials or security documents such as penetration test reports and incident reviews. The company's private AI assistant applies the same limits and will not answer from a repository the contractor cannot open."
+    },
+    {
+     "id": "p4",
+     "text": "Devices and term. Contractors work on a company managed laptop. Access ends automatically on the contract end date and is reviewed on the first Monday of every month. A contractor signs the confidentiality agreement before the first day and returns the laptop within 5 working days of finishing. Related file: Corvane_Engineering-Conventions_v2.pdf."
+    }
+   ]
+  },
+  {
+   "id": "sec-pen-test-summary-2026",
+   "title": "Penetration test summary, September 2026",
+   "type": "report",
+   "group": "sec",
+   "matter": "SEC-PROG",
+   "class": "security",
+   "date": "2026-10-21",
+   "author": "Omar Haddad",
+   "filename": "Corvane_SEC-PROG_Pen-Test-Summary-2026_v1.pdf",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Corvane Systems | Security | SEC-PROG | Corvane_SEC-PROG_Pen-Test-Summary-2026_v1.pdf Summary of the independent penetration test of Corvane Collect carried out by Greywether Security Ltd between 14 and 25 September 2026. This document is restricted to the security team and senior engineers. The full report is held by the security lead."
+    },
+    {
+     "id": "p2",
+     "text": "Results. The testers reported 0 critical findings, 2 high findings, 5 medium findings and 9 low findings. The scope covered the public API, the web dashboard and the mobile app. The billing service was tested through the API only and not from inside the network."
+    },
+    {
+     "id": "p3",
+     "text": "High findings. The first allowed a signed-in user to download another customer's invoice file by changing the invoice number in the address. It was fixed on 2 October 2026. The second was a missing limit on sign-in attempts, fixed on 6 October 2026 with a limit of 10 attempts in 15 minutes."
+    },
+    {
+     "id": "p4",
+     "text": "Retest. Greywether retested both high findings on 20 October 2026 and confirmed that they are closed. Of the medium findings, 3 are fixed and 2 are due by 31 January 2027. The next full test is planned for September 2027. A customer summary letter is available from the security lead on request. Related file: Corvane_SEC-PROG_Postmortem-INC-2026-031_v1.pdf."
+    }
+   ]
+  },
+  {
+   "id": "sec-policy-key-rotation",
+   "title": "Production key and credential rotation policy",
+   "type": "policy",
+   "group": "sec",
+   "matter": "SEC-PROG",
+   "class": "security",
+   "date": "2026-11-02",
+   "author": "Omar Haddad",
+   "filename": "Corvane_SEC-PROG_Policy-Key-Rotation_v4.pdf",
+   "version": "v4",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Corvane Systems | Security | SEC-PROG | Corvane_SEC-PROG_Policy-Key-Rotation_v4.pdf This policy sets how often production secrets at Corvane Systems are changed and who may handle them. It is restricted to the security team and senior engineers because it describes the company's defences. The owner is the security lead, Omar Haddad. It applies from 2 November 2026."
+    },
+    {
+     "id": "p2",
+     "text": "Rotation periods. Production API keys, including the payment provider key, are rotated every 90 days. Database credentials are rotated every 30 days by an automated job. Signing secrets for payment events are rotated every 180 days, with the old and new secrets both accepted for 7 days."
+    },
+    {
+     "id": "p3",
+     "text": "Who may rotate. Rotation of the payment provider key needs 2 people: one engineer from the billing team and one from the security team. Each rotation is recorded in the security log with the date and both names. The last rotation of the payment provider key was on 19 October 2026."
+    },
+    {
+     "id": "p4",
+     "text": "Emergency access. There is one emergency production account. Its password is kept in a sealed entry in the password vault, and opening it alerts the security lead and the Head of Engineering. After any use the password is changed within 24 hours and the use is reviewed. Related file: Corvane_SEC-PROG_Postmortem-INC-2026-031_v1.pdf."
+    }
+   ]
+  },
+  {
+   "id": "sec-postmortem-inc-2026-031",
+   "title": "Incident review INC-2026-031, deploy token in build log",
+   "type": "report",
+   "group": "sec",
+   "matter": "SEC-PROG",
+   "class": "security",
+   "date": "2026-10-16",
+   "author": "Omar Haddad",
+   "filename": "Corvane_SEC-PROG_Postmortem-INC-2026-031_v1.pdf",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Corvane Systems | Security | SEC-PROG | Corvane_SEC-PROG_Postmortem-INC-2026-031_v1.pdf Incident review INC-2026-031 for Corvane Systems. This document is restricted to the security team and senior engineers. On 9 October 2026 a deploy token for the staging environment was printed in a build log that all engineers and contractors with repository access could read."
+    },
+    {
+     "id": "p2",
+     "text": "Timeline. The token appeared in the log at 10.05am. A dashboard engineer noticed it and reported it at 1.45pm, so it was exposed for 3 hours and 40 minutes. The security lead, Omar Haddad, revoked the token at 1.52pm and issued a new one at 2.30pm."
+    },
+    {
+     "id": "p3",
+     "text": "Impact. The token gave deploy rights to staging only. Access logs show it was not used by anyone other than the build system. Staging holds test data only, so no customer data was at risk. Production was not affected, and no customer needed to be told."
+    },
+    {
+     "id": "p4",
+     "text": "Cause and actions. A debugging flag was left switched on in a build script. There are 4 actions: mask secrets in all build logs, remove the debugging flag, shorten the life of deploy tokens from 30 days to 24 hours, and add a secret scan to every build. All were completed by 30 October 2026. Related file: Corvane_SEC-PROG_Pen-Test-Summary-2026_v1.pdf."
+    }
+   ]
+  },
+  {
+   "id": "sup-playbook-refunds",
+   "title": "Support playbook for refunds and credits",
+   "type": "policy",
+   "group": "sup",
+   "matter": "SUP-KB",
+   "date": "2026-10-27",
+   "author": "Dominic Thrale",
+   "filename": "Corvane_SUP-KB_Playbook-Refunds_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Corvane Systems | Support | SUP-KB | Corvane_SUP-KB_Playbook-Refunds_v2.pdf This playbook tells the support team at Corvane Systems how to handle a request for a refund or credit on a Corvane Collect subscription. It is owned by the Support Lead, Dominic Thrale, and applies from 27 October 2026. Support staff and engineers may read it."
+    },
+    {
+     "id": "p2",
+     "text": "Standard rule. A customer who asks within 14 days of an invoice may have that invoice refunded in full. After 14 days, offer a credit against the next invoice. Annual plans are refunded for the unused whole months, less a charge of one month."
+    },
+    {
+     "id": "p3",
+     "text": "Approval limits. A support agent may approve a refund of up to £200. Between £200 and £1,000 the Support Lead approves. Above £1,000 the Head of Finance approves. The assistant may draft the refund request, but a person must approve it before it is sent to billing."
+    },
+    {
+     "id": "p4",
+     "text": "Timing. An approved refund is sent to the customer's original payment method and normally arrives within 5 working days. Tell the customer this in the reply. If a customer was charged twice, refund the duplicate at once without asking for approval and tell `#billing-oncall`."
+    }
+   ]
+  }
+ ]
+}

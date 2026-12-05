@@ -1,0 +1,133 @@
+{
+ "label": "SYNTHETIC DEMO DATA",
+ "firm": {
+  "name": "Calder Ashby Wealth",
+  "staff": 140,
+  "city": "Edinburgh and London",
+  "type": "Wealth manager",
+  "profile": "An independent wealth manager with about £2.1bn under advice for families, trusts and charities.",
+  "address": "27 Corrie Wynd, Edinburgh EH2, and 5 Saddlers Passage, London EC2",
+  "monogram": "CA"
+ },
+ "labels": {
+  "matter": "Client account",
+  "group": "Team"
+ },
+ "groups": [
+  {
+   "id": "adv",
+   "name": "Advisory"
+  },
+  {
+   "id": "res",
+   "name": "Research"
+  },
+  {
+   "id": "exec",
+   "name": "Board and executive"
+  },
+  {
+   "id": "firm",
+   "name": "Firm-wide"
+  }
+ ],
+ "classes": [
+  {
+   "id": "holdings",
+   "name": "Client holdings"
+  },
+  {
+   "id": "board",
+   "name": "Board papers"
+  }
+ ],
+ "matters": [
+  {
+   "id": "ACC-4471",
+   "name": "Marrowfield Family Trust",
+   "group": "adv",
+   "client": "Marrowfield Family Trust",
+   "summary": "Advised trust portfolio with regular withdrawals for two beneficiaries."
+  },
+  {
+   "id": "ACC-4502",
+   "name": "Mr Barnaby Thrupp",
+   "group": "adv",
+   "client": "Mr Barnaby Thrupp",
+   "summary": "Pension and savings account with a concentrated holding in one share."
+  },
+  {
+   "id": "RES-HOUSE",
+   "name": "House view and model portfolios",
+   "group": "res",
+   "client": "Internal",
+   "summary": "Investment committee view and the model portfolio specifications."
+  },
+  {
+   "id": "RES-FUNDS",
+   "name": "Fund research",
+   "group": "res",
+   "client": "Internal",
+   "summary": "Reviews of funds on the approved list."
+  },
+  {
+   "id": "EXEC-BOARD",
+   "name": "Board papers",
+   "group": "exec",
+   "client": "Internal",
+   "summary": "Board packs and minutes, restricted to directors."
+  }
+ ],
+ "users": [
+  {
+   "id": "director",
+   "role": "Investment Director",
+   "group_label": "Board access",
+   "name": "James Calder",
+   "groups": [
+    "adv",
+    "res",
+    "exec"
+   ],
+   "matters": [],
+   "classes": [
+    "holdings",
+    "board"
+   ]
+  },
+  {
+   "id": "compliance",
+   "role": "Compliance Officer",
+   "group_label": "Advisory and research",
+   "name": "Sophie Lindqvist",
+   "groups": [
+    "adv",
+    "res"
+   ],
+   "matters": [],
+   "classes": [
+    "holdings"
+   ]
+  },
+  {
+   "id": "analyst",
+   "role": "Junior Analyst",
+   "group_label": "Research",
+   "name": "Tom Reyes",
+   "groups": [
+    "res"
+   ],
+   "matters": [],
+   "classes": []
+  }
+ ],
+ "access_rules": {
+  "rule": "allowed(user, doc) is true when doc.group == 'firm' OR doc.group in user.groups OR doc.matter in user.matters; and when the doc has a class, that class must also be in user.classes.",
+  "refusal_text": "You don't have access to that client account.",
+  "refusal": "You don't have access to that client account."
+ },
+ "class_labels": {
+  "holdings": "client holdings",
+  "board": "board papers"
+ }
+}

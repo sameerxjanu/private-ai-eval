@@ -1,0 +1,112 @@
+{
+ "label": "SYNTHETIC DEMO DATA",
+ "firm": {
+  "name": "Halberd Precision Engineering",
+  "staff": 320,
+  "city": "Sheffield",
+  "type": "Manufacturer of pumps and valves",
+  "profile": "Industrial pumps and valves, cast at Calderwick and machined and assembled at Rownham. 2 plants, 320 staff.",
+  "address": "Halberd Works, Cutlers Reach, Sheffield S9",
+  "monogram": "HP"
+ },
+ "labels": {
+  "matter": "Site",
+  "group": "Department"
+ },
+ "groups": [
+  {
+   "id": "maint",
+   "name": "Maintenance"
+  },
+  {
+   "id": "hr",
+   "name": "Human resources"
+  },
+  {
+   "id": "com",
+   "name": "Commercial"
+  },
+  {
+   "id": "firm",
+   "name": "Company-wide"
+  }
+ ],
+ "classes": [
+  {
+   "id": "hr",
+   "name": "Human resources records"
+  },
+  {
+   "id": "commercial",
+   "name": "Commercial contracts"
+  }
+ ],
+ "matters": [
+  {
+   "id": "SITE-CALD",
+   "name": "Calderwick foundry",
+   "group": "maint",
+   "client": "Internal",
+   "summary": "Melting, moulding and finishing. Furnace F2, crane C3 and shot blast machine SB1."
+  },
+  {
+   "id": "SITE-ROWN",
+   "name": "Rownham machining works",
+   "group": "maint",
+   "client": "Internal",
+   "summary": "Machining of pump housings on machining centre MC4."
+  }
+ ],
+ "users": [
+  {
+   "id": "manager",
+   "role": "Plant Manager",
+   "group_label": "All departments",
+   "name": "Gareth Lewis",
+   "groups": [
+    "maint",
+    "hr",
+    "com"
+   ],
+   "matters": [],
+   "classes": [
+    "hr",
+    "commercial"
+   ]
+  },
+  {
+   "id": "quality",
+   "role": "Quality Engineer",
+   "group_label": "Quality and maintenance",
+   "name": "Mei Chen",
+   "groups": [
+    "maint",
+    "com"
+   ],
+   "matters": [],
+   "classes": [
+    "commercial"
+   ]
+  },
+  {
+   "id": "technician",
+   "role": "Maintenance Technician",
+   "group_label": "Maintenance",
+   "name": "Ryan Doyle",
+   "groups": [
+    "maint"
+   ],
+   "matters": [],
+   "classes": []
+  }
+ ],
+ "access_rules": {
+  "rule": "allowed(user, doc) is true when doc.group == 'firm' OR doc.group in user.groups OR doc.matter in user.matters; and when the doc has a class, that class must also be in user.classes.",
+  "refusal_text": "You don't have access to those documents.",
+  "refusal": "You don't have access to those documents."
+ },
+ "class_labels": {
+  "hr": "HR documents",
+  "commercial": "commercial contracts"
+ }
+}

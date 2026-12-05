@@ -1,0 +1,179 @@
+{
+ "label": "SYNTHETIC DEMO DATA",
+ "firm": {
+  "name": "Hartwell & Rowe LLP",
+  "lawyers": 40,
+  "city": "London and Leeds",
+  "profile": "A 40-lawyer commercial firm advising owner-managed businesses on corporate, disputes and employment work.",
+  "address": "9 Tallow Court, London EC4, and 3 Calder Wharf Yard, Leeds LS1",
+  "monogram": "HR"
+ },
+ "labels": {
+  "matter": "Matter",
+  "group": "Practice group"
+ },
+ "classes": [
+  {
+   "id": "billing",
+   "name": "Billing"
+  }
+ ],
+ "groups": [
+  {
+   "id": "corp",
+   "name": "Corporate"
+  },
+  {
+   "id": "lit",
+   "name": "Litigation"
+  },
+  {
+   "id": "emp",
+   "name": "Employment"
+  },
+  {
+   "id": "firm",
+   "name": "Firm-wide"
+  }
+ ],
+ "matters": [
+  {
+   "id": "CORP-1104",
+   "name": "Project Larch",
+   "group": "corp",
+   "client": "Larchmere Holdings Ltd",
+   "summary": "Purchase of the entire share capital of Pennywhistle Logistics Ltd for £48.5 million. Restricted to the Corporate group."
+  },
+  {
+   "id": "CORP-1127",
+   "name": "Project Juniper",
+   "group": "corp",
+   "client": "Fennimore Robotics Ltd",
+   "summary": "Series B investment of £12 million led by Ashgrove Ventures LLP."
+  },
+  {
+   "id": "CORP-1139",
+   "name": "Marlowe shareholders and succession",
+   "group": "corp",
+   "client": "Marlowe Tea Company Ltd",
+   "summary": "Family shareholders' agreement and planning for the chairman's retirement."
+  },
+  {
+   "id": "CORP-1152",
+   "name": "Project Heron",
+   "group": "corp",
+   "client": "Osprey Quay Marine Ltd",
+   "summary": "Purchase of the business and assets of Saltmarsh Boatyard for £3.2 million."
+  },
+  {
+   "id": "LIT-2041",
+   "name": "Calderbrook v Vantry",
+   "group": "lit",
+   "client": "Calderbrook Mills Ltd",
+   "summary": "Claim of £2.75 million over a failed warehouse management system."
+  },
+  {
+   "id": "LIT-2058",
+   "name": "Tolland v Greyfinch",
+   "group": "lit",
+   "client": "Tolland Estates Ltd",
+   "summary": "Dilapidations claim of £410,000 and rent arrears on Unit 6, Wharfside Works."
+  },
+  {
+   "id": "LIT-2063",
+   "name": "Kestrel Yard defects",
+   "group": "lit",
+   "client": "Kestrel Yard Developments Ltd",
+   "summary": "Building defects claim of £1.1 million heading to mediation."
+  },
+  {
+   "id": "LIT-2077",
+   "name": "Pellham arbitration",
+   "group": "lit",
+   "client": "Pellham Shipping Ltd",
+   "summary": "Demurrage claim of £780,000 in a London-seated arbitration."
+  },
+  {
+   "id": "EMP-3307",
+   "name": "Baskerville v Wren & Pike",
+   "group": "emp",
+   "client": "Wren & Pike Bakeries Ltd",
+   "summary": "Defence of an unfair dismissal and whistleblowing claim in the employment tribunal."
+  },
+  {
+   "id": "EMP-3312",
+   "name": "Stannard redundancies",
+   "group": "emp",
+   "client": "Stannard Clinics Ltd",
+   "summary": "Collective redundancy consultation covering 34 roles."
+  },
+  {
+   "id": "EMP-3320",
+   "name": "Oakhollow departing CTO",
+   "group": "emp",
+   "client": "Oakhollow Software Ltd",
+   "summary": "Enforcing notice, garden leave and restrictions against a departing chief technology officer."
+  },
+  {
+   "id": "EMP-3331",
+   "name": "Bellweather investigation",
+   "group": "emp",
+   "client": "Bellweather Academy Trust",
+   "summary": "Independent investigation of a grievance about fire safety reports."
+  }
+ ],
+ "users": [
+  {
+   "id": "partner",
+   "role": "Partner",
+   "group_label": "Corporate",
+   "name": "Eleanor Hartwell",
+   "groups": [
+    "corp"
+   ],
+   "matters": [],
+   "billing": true,
+   "classes": [
+    "billing"
+   ]
+  },
+  {
+   "id": "associate",
+   "role": "Senior Associate",
+   "group_label": "Litigation",
+   "name": "Marcus Okafor",
+   "groups": [
+    "lit"
+   ],
+   "matters": [],
+   "billing": false,
+   "classes": []
+  },
+  {
+   "id": "trainee",
+   "role": "Trainee",
+   "group_label": "Employment seat",
+   "name": "Priya Desai",
+   "groups": [],
+   "matters": [
+    "EMP-3307"
+   ],
+   "billing": false,
+   "classes": []
+  }
+ ],
+ "class_labels": {
+  "billing": "billing notes"
+ },
+ "access_rules": {
+  "rule": "allowed(user, doc) is true when doc.group == 'firm' OR doc.group in user.groups OR doc.matter in user.matters; and when doc.class == 'billing' the doc's class must also be in user.classes (billing notes need the billing class).",
+  "refusal_text": "You don't have access to that matter.",
+  "refusal": "You don't have access to that matter.",
+  "notes": [
+   "Firm-wide documents are open to every user.",
+   "Partners and associates see their own practice group.",
+   "A trainee sees only assigned matters plus firm-wide documents.",
+   "Billing notes need billing: true as well as access to the matter or group."
+  ]
+ }
+}

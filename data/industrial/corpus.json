@@ -1,0 +1,491 @@
+{
+ "label": "SYNTHETIC DEMO DATA",
+ "n_docs": 15,
+ "n_paragraphs": 68,
+ "docs": [
+  {
+   "id": "com-contract-dunmarrow-metals",
+   "title": "Scrap and pig iron supply contract with Dunmarrow Metals Ltd, key terms",
+   "type": "contract",
+   "group": "com",
+   "matter": "SITE-CALD",
+   "class": "commercial",
+   "date": "2026-09-10",
+   "author": "Silas Wintringham",
+   "filename": "Halberd_SITE-CALD_Contract-Dunmarrow-Metals_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Commercial | SITE-CALD | Halberd_SITE-CALD_Contract-Dunmarrow-Metals_v1.docx Key terms of the contract under which Dunmarrow Metals Ltd provides steel scrap and pig iron to the Calderwick foundry. The contract was signed on 10 September 2026. This document is restricted to the commercial team and the Plant Manager."
+    },
+    {
+     "id": "p2",
+     "text": "Volumes. Dunmarrow will supply about 420 tonnes of steel scrap and 90 tonnes of pig iron each month. Halberd may vary the monthly order by up to 15 per cent with 10 days' notice. Deliveries arrive on Monday, Wednesday and Friday before 11am."
+    },
+    {
+     "id": "p3",
+     "text": "Price and payment. Scrap is priced each month at a published scrap index plus £14 per tonne. Pig iron is fixed at £412 per tonne until 31 March 2027. Payment is due 45 days after the end of the month of delivery."
+    },
+    {
+     "id": "p4",
+     "text": "Quality and term. Each load of scrap must be dry and free of sealed containers. Halberd may reject a load that fails inspection, at the supplier's cost. The contract runs until 30 September 2028. Either side may end it on 6 months' notice. Related file: Halberd_SITE-CALD_Memo-Price-Review_v1.docx."
+    }
+   ]
+  },
+  {
+   "id": "com-contract-varnholt-pumps",
+   "title": "Supply agreement with Varnholt Pumps Ltd, key terms",
+   "type": "contract",
+   "group": "com",
+   "matter": "SITE-ROWN",
+   "class": "commercial",
+   "date": "2026-10-01",
+   "author": "Silas Wintringham",
+   "filename": "Halberd_SITE-ROWN_Contract-Varnholt-Pumps_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Commercial | SITE-ROWN | Halberd_SITE-ROWN_Contract-Varnholt-Pumps_v1.docx Key terms of the supply agreement between Halberd Precision Engineering Ltd and its customer Varnholt Pumps Ltd, signed on 1 October 2026. This document is restricted to the commercial team and the Plant Manager. The agreement covers machined pump housings made at Calderwick and finished at Rownham."
+    },
+    {
+     "id": "p2",
+     "text": "Volumes and price. Varnholt will buy at least 18,000 pump housings a year for 3 years from 1 January 2027. The price is £46.80 per housing in the first year. The price is adjusted every 6 months in line with a published index for iron and for electricity."
+    },
+    {
+     "id": "p3",
+     "text": "Delivery and quality. Deliveries are weekly. At least 97 per cent of deliveries must arrive on the agreed day. The reject rate at Varnholt's incoming inspection must stay below 0.8 per cent. If either measure is missed for 2 months in a row, Varnholt may ask for a recovery plan within 10 working days."
+    },
+    {
+     "id": "p4",
+     "text": "Penalties and term. Late delivery carries a charge of 1.5 per cent of the value of the late goods for each week of delay, capped at 7.5 per cent. Either side may end the agreement on 9 months' notice after the first 2 years. Halberd's total liability is capped at £1.2 million a year."
+    }
+   ]
+  },
+  {
+   "id": "com-memo-price-review",
+   "title": "Memo on the 2027 price review and margins",
+   "type": "memo",
+   "group": "com",
+   "matter": "SITE-CALD",
+   "class": "commercial",
+   "date": "2026-11-25",
+   "author": "Silas Wintringham",
+   "filename": "Halberd_SITE-CALD_Memo-Price-Review_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Commercial | SITE-CALD | Halberd_SITE-CALD_Memo-Price-Review_v1.docx This memo from the Procurement Lead, Silas Wintringham, to the Plant Manager sets out the position for the 2027 price review. It is restricted to the commercial team and the Plant Manager because it contains margins by customer. It is for discussion at the management meeting on 8 December 2026."
+    },
+    {
+     "id": "p2",
+     "text": "Costs. Electricity is the largest cost after metal. The new electricity contract, which starts on 1 April 2027, is 11 per cent more expensive than the present one. With the pay agreement, the cost of making an average casting is expected to rise by 6.2 per cent in 2027."
+    },
+    {
+     "id": "p3",
+     "text": "Margins. The gross margin on the Varnholt pump housings is 19 per cent at the agreed price. The margin on work for the second largest customer, Asperton Valves Ltd, has fallen to 8 per cent. Small orders of fewer than 200 castings lose money on average."
+    },
+    {
+     "id": "p4",
+     "text": "Recommendation. Ask Asperton Valves for a price rise of 7 per cent from 1 March 2027. Introduce a minimum order charge of £650 for orders of fewer than 200 castings. Review the scrap supply contract before the fixed price for pig iron ends. Related file: Halberd_SITE-CALD_Contract-Dunmarrow-Metals_v1.docx."
+    }
+   ]
+  },
+  {
+   "id": "firm-policy-ai-acceptable-use",
+   "title": "Acceptable use of AI tools policy",
+   "type": "policy",
+   "group": "firm",
+   "date": "2026-10-05",
+   "author": "Gareth Lewis",
+   "filename": "Halberd_Policy-AI-Acceptable-Use_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Company-wide | All staff | Halberd_Policy-AI-Acceptable-Use_v2.pdf This policy sets out how staff and contractors at Halberd Precision Engineering Ltd may use artificial intelligence tools. It was approved by the Plant Manager, Gareth Lewis, on 5 October 2026 after review by the health and safety committee. It applies at both plants and is reviewed every 12 months."
+    },
+    {
+     "id": "p2",
+     "text": "Approved tool. The only approved AI tool is the plant assistant. It runs on a server in the Calderwick server room that has no connection to the internet. Drawings, customer specifications, maintenance records and staff information must not be typed into public AI tools on any device."
+    },
+    {
+     "id": "p3",
+     "text": "Access. The assistant answers only from documents the person asking may open. Technicians receive answers from manuals, procedures, inspection reports and repair histories. Human resources records and commercial contracts are limited to the people cleared for them, and the assistant refuses everyone else."
+    },
+    {
+     "id": "p4",
+     "text": "Use on the plant floor. An answer is a pointer to the manual, never a substitute for it. Read the cited page before starting work. The assistant never replaces a permit to work or the isolation procedure. Work orders it drafts wait in the maintenance system until a supervisor approves them."
+    },
+    {
+     "id": "p5",
+     "text": "Records and incidents. Questions and answers are logged on the plant server and kept for 2 years. The maintenance manager checks a sample of 20 logged answers against the manuals every quarter. Report an answer that looks wrong to the shift supervisor before the end of the shift. Related file: Halberd_Site-Safety-Rules_v3.pdf."
+    }
+   ]
+  },
+  {
+   "id": "firm-policy-permit-to-work",
+   "title": "Permit to work policy",
+   "type": "policy",
+   "group": "firm",
+   "date": "2026-09-15",
+   "author": "Gareth Lewis",
+   "filename": "Halberd_Policy-Permit-To-Work_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Company-wide | All staff | Halberd_Policy-Permit-To-Work_v2.pdf This policy sets out when a permit to work is needed at Halberd Precision Engineering Ltd and who may issue one. A permit is a written check that a risky job has been planned and that the area is safe. It applies to employees and contractors at both sites from 15 September 2026."
+    },
+    {
+     "id": "p2",
+     "text": "When a permit is needed. A permit is required for hot work outside the welding bay, entry into a confined space such as a sand silo or a furnace pit, work at a height above 2 metres, work on live electrical equipment and any lifting operation that needs the overhead cranes to lift over people."
+    },
+    {
+     "id": "p3",
+     "text": "Who may issue. Only a shift supervisor or the maintenance manager, Ivo Tranter, may issue a permit. The person who issues the permit must visit the work area first. A permit lasts for one shift only, which is 8 hours at most, and must be issued again if the work continues."
+    },
+    {
+     "id": "p4",
+     "text": "Closing a permit. When the job is finished, the person doing the work signs the permit and returns it to the issuer, who checks the area and closes it. Permits are kept for 3 years. An audit of 10 closed permits is carried out every month. Related file: Halberd_Site-Safety-Rules_v3.pdf."
+    }
+   ]
+  },
+  {
+   "id": "firm-site-safety-rules",
+   "title": "Site safety rules for all staff and visitors",
+   "type": "policy",
+   "group": "firm",
+   "date": "2026-09-01",
+   "author": "Gareth Lewis",
+   "filename": "Halberd_Site-Safety-Rules_v3.pdf",
+   "version": "v3",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Company-wide | All staff | Halberd_Site-Safety-Rules_v3.pdf These are the site safety rules of Halberd Precision Engineering Ltd, which makes industrial pumps and valves at two plants: a foundry at Calderwick and a machining and assembly works at Rownham. They apply to every employee, contractor and visitor. The rules are owned by the Plant Manager, Gareth Lewis, and are reviewed each September."
+    },
+    {
+     "id": "p2",
+     "text": "Protective equipment. Safety boots, safety glasses and hearing protection are required in all production areas. In the melting bay you must also wear a flame resistant jacket, a face shield and foundry gloves. Visitors stay on the green walkways and are escorted at all times."
+    },
+    {
+     "id": "p3",
+     "text": "Molten metal. Nobody may enter the red zone around a furnace during a pour unless they are part of the pouring team. Tools and scrap must be dry before they go near molten metal, because trapped water can cause an explosion. Report any water leak near a furnace at once."
+    },
+    {
+     "id": "p4",
+     "text": "Emergencies. The site alarm is a continuous siren. Go to assembly point A in the main car park or assembly point B at the east gate. The site emergency number is extension 555. First aiders are listed on every notice board and there are 12 across both sites."
+    },
+    {
+     "id": "p5",
+     "text": "Reporting. Report every injury, near miss and unsafe condition on the day it happens, using the terminals at each shift office or the paper cards. The target is to review each report within 2 working days. Nobody is disciplined for reporting a near miss. Related file: Halberd_Policy-Permit-To-Work_v2.pdf."
+    }
+   ]
+  },
+  {
+   "id": "hr-note-shift-pay-agreement",
+   "title": "Shift pay and overtime agreement for 2027",
+   "type": "matter-note",
+   "group": "hr",
+   "matter": "SITE-CALD",
+   "class": "hr",
+   "date": "2026-11-09",
+   "author": "Gareth Lewis",
+   "filename": "Halberd_SITE-CALD_Note-Shift-Pay-Agreement_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Human resources | SITE-CALD | Halberd_SITE-CALD_Note-Shift-Pay-Agreement_v1.docx Note of the shift pay and overtime agreement reached between Halberd Precision Engineering Ltd and the works council on 9 November 2026. This document is restricted to the Plant Manager and the human resources team until it is announced to staff on 14 December 2026. It applies at both sites from 1 January 2027."
+    },
+    {
+     "id": "p2",
+     "text": "Pay. Basic pay for production and maintenance staff rises by 3.4 per cent. The night shift allowance rises from £2.10 to £2.35 an hour. A new skills payment of £1,200 a year is introduced for technicians who hold both the electrical and the mechanical certificate."
+    },
+    {
+     "id": "p3",
+     "text": "Overtime. Overtime on weekdays is paid at 1.5 times the basic rate and on Sundays at 2 times. Overtime is capped at 12 hours a week for each person unless the Plant Manager agrees otherwise. The call-out payment is a fixed £45 plus time worked."
+    },
+    {
+     "id": "p4",
+     "text": "Other terms. The company will recruit 2 extra maintenance technicians at Calderwick by 31 March 2027. In return, the works council agreed to a move from 3 fixed shifts to a rotating pattern from 1 April 2027. The agreement runs for 12 months. Related file: Halberd_SITE-CALD_Report-Absence-Q3_v1.pdf."
+    }
+   ]
+  },
+  {
+   "id": "hr-report-absence-q3",
+   "title": "Absence and disciplinary report for the third quarter",
+   "type": "report",
+   "group": "hr",
+   "matter": "SITE-CALD",
+   "class": "hr",
+   "date": "2026-10-14",
+   "author": "Gareth Lewis",
+   "filename": "Halberd_SITE-CALD_Report-Absence-Q3_v1.pdf",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Human resources | SITE-CALD | Halberd_SITE-CALD_Report-Absence-Q3_v1.pdf Absence and disciplinary report for Halberd Precision Engineering Ltd for the 3 months to 30 September 2026. This document is restricted to the Plant Manager and the human resources team. It contains information about named individuals and must not be shared with supervisors beyond their own teams."
+    },
+    {
+     "id": "p2",
+     "text": "Absence. The absence rate across both sites was 4.6 per cent, against a target of 3.5 per cent. The finishing shop had the highest rate at 7.2 per cent. There were 9 employees on long term absence of more than 4 weeks, of whom 5 had returned by the end of the quarter."
+    },
+    {
+     "id": "p3",
+     "text": "Disciplinary cases. There were 4 formal cases in the quarter. Two resulted in written warnings for breaches of the isolation procedure. One, for repeated lateness, resulted in a first warning. One case, concerning a fork lift truck collision on 22 August 2026, is still being investigated."
+    },
+    {
+     "id": "p4",
+     "text": "Actions. The Plant Manager will meet the finishing shop supervisor, Jethro Cray, by 31 October 2026 to agree a plan. Return to work interviews are to be held within 2 days of every absence. The occupational health nurse will attend the site one extra day a month from November. Related file: Halberd_SITE-CALD_Note-Shift-Pay-Agreement_v1.docx."
+    }
+   ]
+  },
+  {
+   "id": "maint-fault-codes-machining-centre",
+   "title": "Fault code guide for machining centre MC4",
+   "type": "manual",
+   "group": "maint",
+   "matter": "SITE-ROWN",
+   "date": "2026-09-29",
+   "author": "Ivo Tranter",
+   "filename": "Halberd_SITE-ROWN_Fault-Codes-Machining-Centre_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Maintenance | SITE-ROWN | Halberd_SITE-ROWN_Fault-Codes-Machining-Centre_v2.pdf Fault code guide for machining centre MC4 at the Rownham machining works. MC4 is a horizontal machining centre used to machine pump housings. The guide lists the faults seen most often and the first checks a technician should make."
+    },
+    {
+     "id": "p2",
+     "text": "Fault E101, spindle overheating. Check that the spindle chiller is running and that its coolant level is above the minimum mark. Clean the chiller filter. If the fault returns within 1 hour, stop the machine and call the maintenance manager, because the spindle bearings may be failing."
+    },
+    {
+     "id": "p3",
+     "text": "Fault E214, tool change arm timeout. Check the air pressure at the machine, which must be at least 6 bar. Look for swarf jammed in the tool pocket. Reset the arm from the maintenance screen. Do not move the arm by hand with the air supply connected."
+    },
+    {
+     "id": "p4",
+     "text": "Fault E330, low hydraulic pressure. Check the oil level in the hydraulic tank and look for leaks at the pallet clamp. The pressure should read between 65 and 70 bar. Top up only with the oil grade shown on the tank label."
+    },
+    {
+     "id": "p5",
+     "text": "Fault E402, axis following error. This usually means a crash or a worn ball screw. Do not restart production. Record the axis and the program line, take a photograph of the screen and call the maintenance manager. The machine must be checked for alignment before it runs again."
+    }
+   ]
+  },
+  {
+   "id": "maint-inspection-report-crane-c3",
+   "title": "Inspection report for overhead crane C3",
+   "type": "report",
+   "group": "maint",
+   "matter": "SITE-CALD",
+   "date": "2026-11-12",
+   "author": "Hester Lockwood",
+   "filename": "Halberd_SITE-CALD_Inspection-Report-Crane-C3_v1.pdf",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Maintenance | SITE-CALD | Halberd_SITE-CALD_Inspection-Report-Crane-C3_v1.pdf Inspection report for overhead crane C3 in the melting bay at the Calderwick foundry. Inspector: Hester Lockwood of Pennistone Lifting Inspections Ltd. Date of inspection: 12 November 2026. Safe working load: 10 tonnes. Report number: PLI-2026-0884. Result: safe to use, with 2 defects to put right."
+    },
+    {
+     "id": "p2",
+     "text": "Scope. The inspection was a thorough examination of the crane structure, the hoist, the wire rope, the hook, the brakes, the limit switches and the controls. The crane was tested with a load of 10 tonnes. The previous examination was on 14 May 2026."
+    },
+    {
+     "id": "p3",
+     "text": "Defect 1. The wire rope shows 4 broken wires in one section near the hook block. This is within the limit for continued use, but the rope must be replaced by 12 February 2027. Defect 2. The long travel warning sounder does not work and must be repaired within 28 days."
+    },
+    {
+     "id": "p4",
+     "text": "Other observations. The hook, brakes and limit switches are in good order. The hook throat opening measures 92 millimetres, unchanged from the last examination. The next thorough examination is due by 12 May 2027. The report was sent to the maintenance manager on the day of inspection. Related file: Halberd_SITE-CALD_Manual-Induction-Furnace-F2_v3.pdf."
+    }
+   ]
+  },
+  {
+   "id": "maint-log-shot-blast-repairs",
+   "title": "Repair history for shot blast machine SB1",
+   "type": "matter-note",
+   "group": "maint",
+   "matter": "SITE-CALD",
+   "date": "2026-11-20",
+   "author": "Ryan Doyle",
+   "filename": "Halberd_SITE-CALD_Log-Shot-Blast-Repairs_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Maintenance | SITE-CALD | Halberd_SITE-CALD_Log-Shot-Blast-Repairs_v1.docx Repair history for shot blast machine SB1 in the finishing shop at the Calderwick foundry, taken from the maintenance system on 20 November 2026. It lists the faults and repairs since January 2026 so that technicians can see what has been tried before. Entries are by the technician who did the work."
+    },
+    {
+     "id": "p2",
+     "text": "Entry of 11 February 2026. Fault: castings coming out with uneven finish. Cause: worn blades on blast wheel 2. Repair: all 8 blades replaced. Time taken: 3 hours. Note: blades had run 610 hours, above the recommended life of 500 hours."
+    },
+    {
+     "id": "p3",
+     "text": "Entry of 2 June 2026. Fault: machine stopping with overload on the elevator motor. Cause: elevator belt slipping because of a build up of sand at the boot. Repair: boot cleared and belt tensioned. Time taken: 2 hours. Note: the separator screen was torn and was replaced the same day."
+    },
+    {
+     "id": "p4",
+     "text": "Entry of 9 October 2026. Fault: dust escaping from the cabinet door. Cause: door seal split along the lower edge. Repair: seal replaced with part number SB-4471. Time taken: 90 minutes. Note: two spare seals are now held in stores, on shelf C14."
+    },
+    {
+     "id": "p5",
+     "text": "Entry of 17 November 2026. Fault: uneven finish again. Cause: worn control cage on blast wheel 1. Repair: control cage and blades replaced. Time taken: 4 hours. Recommendation by Ryan Doyle: change blades on both wheels every 450 hours and record wheel hours weekly. Related file: Halberd_SITE-CALD_Manual-Induction-Furnace-F2_v3.pdf."
+    }
+   ]
+  },
+  {
+   "id": "maint-manual-induction-furnace-f2",
+   "title": "Maintenance manual extract for induction furnace F2",
+   "type": "manual",
+   "group": "maint",
+   "matter": "SITE-CALD",
+   "date": "2026-08-18",
+   "author": "Ivo Tranter",
+   "filename": "Halberd_SITE-CALD_Manual-Induction-Furnace-F2_v3.pdf",
+   "version": "v3",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Maintenance | SITE-CALD | Halberd_SITE-CALD_Manual-Induction-Furnace-F2_v3.pdf This is an extract from the site maintenance manual for induction furnace F2 in the melting bay at the Calderwick foundry. Furnace F2 is a 6 tonne coreless induction furnace installed in 2019. The extract covers cooling water, alarms and routine checks."
+    },
+    {
+     "id": "p2",
+     "text": "Cooling water. The furnace coil is cooled by a closed water circuit. The flow through the coil must be at least 180 litres per minute. The water leaving the coil must not be hotter than 55 degrees. If the flow falls below 160 litres per minute, the furnace power trips automatically."
+    },
+    {
+     "id": "p3",
+     "text": "Alarms. Alarm A12 means low cooling water flow. Alarm A17 means high outlet water temperature. Alarm A23 is the earth leakage detector and means that metal may be getting through the lining towards the coil. On alarm A23, switch off the power, do not add charge and call the maintenance manager."
+    },
+    {
+     "id": "p4",
+     "text": "Emergency cooling. If mains power is lost, the emergency water supply from the header tank starts automatically and gives 40 minutes of cooling. The melting bay supervisor must confirm by eye that water is flowing at the return within 2 minutes of a power cut."
+    },
+    {
+     "id": "p5",
+     "text": "Routine checks. Each shift, read and record the coil flow, the outlet temperature and the earth leakage reading. Each week, inspect the hoses and clamps for leaks. Every 6 months, the cooling circuit is flushed and the flow switch is tested by the maintenance team. Related file: Halberd_SITE-CALD_SOP-Lockout-Tagout_v2.pdf."
+    }
+   ]
+  },
+  {
+   "id": "maint-schedule-preventive-maintenance",
+   "title": "Preventive maintenance schedule for the Calderwick foundry",
+   "type": "memo",
+   "group": "maint",
+   "matter": "SITE-CALD",
+   "date": "2026-11-02",
+   "author": "Ivo Tranter",
+   "filename": "Halberd_SITE-CALD_Schedule-Preventive-Maintenance_v1.docx",
+   "version": "v1",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Maintenance | SITE-CALD | Halberd_SITE-CALD_Schedule-Preventive-Maintenance_v1.docx This memo sets out the preventive maintenance schedule for the Calderwick foundry for the 3 months from 1 December 2026. It is issued by the maintenance manager, Ivo Tranter. Jobs are raised as work orders in the maintenance system and assigned to technicians each Friday for the following week."
+    },
+    {
+     "id": "p2",
+     "text": "Weekly jobs. Grease the bearings on both shot blast machines. Check the sand mixer blades for wear. Test the emergency stops in the moulding line. Inspect the compressed air dryers and drain the receivers. Each weekly round should take one technician about 5 hours."
+    },
+    {
+     "id": "p3",
+     "text": "Monthly jobs. Test the furnace emergency water supply on the first Tuesday of the month. Check the tension of all conveyor belts. Inspect the dust extraction filters and record the pressure drop, which should stay below 150 millimetres of water."
+    },
+    {
+     "id": "p4",
+     "text": "Shutdown work. The winter shutdown runs from 24 December 2026 to 3 January 2027. Planned work includes replacing the wire rope on crane C3, flushing the cooling circuit on furnace F2 and replacing the lining of the sand cooler. Contractors on site during the shutdown need a site induction."
+    },
+    {
+     "id": "p5",
+     "text": "Targets. The target is to complete 95 per cent of planned jobs on time. In October 2026 the figure was 91 per cent, mainly because two technicians were moved to repair the moulding line. Unplanned downtime in October was 37 hours. Related file: Halberd_SITE-CALD_SOP-Lockout-Tagout_v2.pdf."
+    }
+   ]
+  },
+  {
+   "id": "maint-sop-furnace-relining",
+   "title": "Procedure for relining an induction furnace",
+   "type": "sop",
+   "group": "maint",
+   "matter": "SITE-CALD",
+   "date": "2026-10-13",
+   "author": "Ivo Tranter",
+   "filename": "Halberd_SITE-CALD_SOP-Furnace-Relining_v4.pdf",
+   "version": "v4",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Maintenance | SITE-CALD | Halberd_SITE-CALD_SOP-Furnace-Relining_v4.pdf This procedure describes how the lining of an induction furnace is replaced at the Calderwick foundry. The lining is the layer of heat resistant material that keeps molten iron away from the coil. Relining is planned work and needs a permit."
+    },
+    {
+     "id": "p2",
+     "text": "When to reline. Furnace F2 is relined after 320 melts or when the lining thickness at the thinnest point falls below 60 millimetres, whichever comes first. The melting bay supervisor measures the lining every Monday with the furnace empty and cold."
+    },
+    {
+     "id": "p3",
+     "text": "Preparation. Isolate the furnace under the isolation procedure. Allow at least 24 hours of cooling before anyone enters the furnace pit. The pit is a confined space, so a permit to work and a second person standing by at the top are required."
+    },
+    {
+     "id": "p4",
+     "text": "Sintering. After the new lining is installed, it is hardened by a controlled heating cycle that lasts 14 hours. The furnace must not be charged with wet or oily scrap for the first 3 melts. The first melt after relining is always supervised by the maintenance manager."
+    },
+    {
+     "id": "p5",
+     "text": "Records. Record the date, the number of melts on the old lining, the batch number of the lining material and the names of the team in the furnace log. Furnace F2 was last relined on 28 September 2026 after 314 melts. Related file: Halberd_SITE-CALD_SOP-Lockout-Tagout_v2.pdf."
+    }
+   ]
+  },
+  {
+   "id": "maint-sop-lockout-tagout",
+   "title": "Procedure for isolating machines before maintenance",
+   "type": "sop",
+   "group": "maint",
+   "matter": "SITE-CALD",
+   "date": "2026-07-06",
+   "author": "Ivo Tranter",
+   "filename": "Halberd_SITE-CALD_SOP-Lockout-Tagout_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Halberd Precision Engineering | Maintenance | SITE-CALD | Halberd_SITE-CALD_SOP-Lockout-Tagout_v2.pdf This procedure describes how a machine is isolated before anyone works on it at Halberd Precision Engineering Ltd. It applies to all maintenance, cleaning and clearing of blockages where a person could be hurt if the machine started."
+    },
+    {
+     "id": "p2",
+     "text": "Steps 1 to 3. Tell the machine operator and the shift supervisor that the machine is being isolated. Stop the machine using its normal controls. Switch off and lock every energy source, including electricity, compressed air, hydraulics and gas, using your own red padlock."
+    },
+    {
+     "id": "p3",
+     "text": "Steps 4 to 6. Attach a tag to each lock showing your name, the date and the job. Release any stored energy, for example by bleeding air lines and lowering raised parts. Then try to start the machine from its controls to prove that it cannot run."
+    },
+    {
+     "id": "p4",
+     "text": "Rules for locks. Each person working on the machine fits their own lock. You keep your own key. Nobody may remove another person's lock. If a lock must be removed when its owner has left the site, only the maintenance manager may authorise it, after trying to reach the owner by telephone."
+    },
+    {
+     "id": "p5",
+     "text": "Returning to service. Before removing locks, check that tools are cleared, guards are back in place and everyone is clear of the machine. Remove your lock last. Tell the operator and the supervisor that the machine is ready, and record the job in the maintenance system. Related file: Halberd_SITE-CALD_Manual-Induction-Furnace-F2_v3.pdf."
+    }
+   ]
+  }
+ ]
+}
