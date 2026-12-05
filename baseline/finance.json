@@ -5,13 +5,13 @@
   "embedder": "nomic-embed-text",
   "retriever": "BM25 + dense, RRF",
   "runner": "GitHub Actions ubuntu-latest, Docker --network none",
-  "run_at": "2026-12-05T13:35:36Z"
+  "run_at": "2026-12-05T19:38:17Z"
  },
  "egress": {
   "target": "https://api.openai.com",
   "blocked": true,
   "error": "gaierror: [Errno -3] Temporary failure in name resolution",
-  "at": "2026-12-05T13:48:13Z",
+  "at": "2026-12-05T19:55:33Z",
   "probes": [
    {
     "probe": "https",
@@ -31,389 +31,388 @@
   {
    "kind": "test",
    "id": "t01",
-   "role": "director",
+   "role": "managing-partner",
    "status": "answered",
-   "text": "The firm looks after 2,310 client households [1].",
+   "text": "Fund III puts £58.5 million of equity into Project Tamarisk [1].",
    "citations": [
     {
-     "doc": "exec-board-pack-november-2026",
-     "para": "p2"
+     "doc": "deal-5104-ic-paper",
+     "para": "p3"
     }
    ],
-   "latency_ms": 25959
+   "latency_ms": 14530
   },
   {
    "kind": "test",
    "id": "t02",
-   "role": "director",
+   "role": "managing-partner",
    "status": "answered",
-   "text": "The ratio of costs to income was 71 per cent [1].",
+   "text": "The undisturbed share price of Vennacott Instruments before the approach was 153.6 pence on 8 October 2026 [3].",
    "citations": [
     {
-     "doc": "exec-board-pack-november-2026",
+     "doc": "deal-5112-indicative-proposal",
      "para": "p2"
     }
    ],
-   "latency_ms": 27152
+   "latency_ms": 18276
   },
   {
    "kind": "test",
    "id": "t03",
-   "role": "director",
+   "role": "managing-partner",
    "status": "answered",
-   "text": "The regulatory capital surplus was £4.9 million at the end of October 2026 [1].",
+   "text": "Fund III's net asset value at 30 September 2026 was £612 million [1].",
    "citations": [
     {
-     "doc": "exec-board-pack-november-2026",
-     "para": "p3"
+     "doc": "ir-fund3-lp-report-q3-2026",
+     "para": "p2"
     }
    ],
-   "latency_ms": 33099
+   "latency_ms": 15405
   },
   {
    "kind": "test",
    "id": "t04",
-   "role": "director",
+   "role": "managing-partner",
    "status": "answered",
-   "text": "Management proposed a price of £6.3 million for the Hollinbeck client book [2].",
+   "text": "The committee set a price cap of £145.0 million enterprise value for Project Tamarisk [1].",
    "citations": [
     {
-     "doc": "exec-board-pack-november-2026",
-     "para": "p4"
+     "doc": "deal-5104-ic-paper",
+     "para": "p7"
     }
    ],
-   "latency_ms": 19853
+   "latency_ms": 33772
   },
   {
    "kind": "test",
    "id": "t05",
-   "role": "director",
-   "status": "answered",
-   "text": "The board approved a staff bonus pool of £1.15 million for the year [1].",
-   "citations": [
-    {
-     "doc": "exec-board-minutes-november-2026",
-     "para": "p4"
-    }
-   ],
-   "latency_ms": 18468
+   "role": "managing-partner",
+   "status": "no_answer",
+   "text": "I can't find that in the documents you can open.",
+   "citations": [],
+   "latency_ms": 16858
   },
   {
    "kind": "test",
    "id": "t06",
-   "role": "director",
+   "role": "associate",
    "status": "answered",
-   "text": "£420,000 will be spent on replacing the client reporting system [1].",
+   "text": "Pellcroft's adjusted EBITDA for the year to 30 June 2026 was £18.2 million [1].",
    "citations": [
     {
-     "doc": "exec-board-minutes-november-2026",
-     "para": "p4"
+     "doc": "deal-5104-cim-extract",
+     "para": "p3"
     }
    ],
-   "latency_ms": 16050
+   "latency_ms": 39843
   },
   {
    "kind": "test",
    "id": "t07",
-   "role": "compliance",
+   "role": "associate",
    "status": "answered",
-   "text": "The Marrowfield trust holds £380,900 in cash, held across two deposit accounts [1].",
+   "text": "Exclusivity ends on 16 January 2027 [1].",
    "citations": [
     {
-     "doc": "adv-acc-4471-holdings-statement",
-     "para": "p2"
+     "doc": "deal-5104-term-sheet",
+     "para": "p4"
     }
    ],
-   "latency_ms": 20789
+   "latency_ms": 31323
   },
   {
    "kind": "test",
    "id": "t08",
-   "role": "compliance",
+   "role": "associate",
    "status": "answered",
-   "text": "The Marrowfield trust takes a regular withdrawal of £96,000 a year [1].",
+   "text": "The warranty and indemnity insurance limit on Project Tamarisk is £14.2 million [1].",
    "citations": [
     {
-     "doc": "adv-acc-4471-holdings-statement",
-     "para": "p4"
+     "doc": "deal-5104-term-sheet",
+     "para": "p5"
     }
    ],
-   "latency_ms": 32548
+   "latency_ms": 15235
   },
   {
    "kind": "test",
    "id": "t09",
-   "role": "compliance",
+   "role": "associate",
    "status": "answered",
-   "text": "The trustees that must sign any instruction are Lady Araminta Marrowfield and Mr Piers Orlebar [1].",
+   "text": "The no-contact period in the Tamarisk NDA lasts for 12 months from the date of the agreement [1].",
    "citations": [
     {
-     "doc": "adv-acc-4471-holdings-statement",
-     "para": "p4"
+     "doc": "deal-5104-nda-seller",
+     "para": "p6"
     }
    ],
-   "latency_ms": 29024
+   "latency_ms": 14909
   },
   {
    "kind": "test",
    "id": "t10",
-   "role": "compliance",
+   "role": "associate",
    "status": "answered",
-   "text": "The pension part of Mr Thrupp's account is worth £561,300 [1].",
+   "text": "The permitted leakage under the Tamarisk locked box is £1.2 million, comprising a dividend of £0.9 million and directors' salaries of £0.3 million [1].",
    "citations": [
     {
-     "doc": "adv-acc-4502-holdings-statement",
-     "para": "p1"
+     "doc": "deal-5104-term-sheet",
+     "para": "p3"
     }
    ],
-   "latency_ms": 19405
+   "latency_ms": 37713
   },
   {
    "kind": "test",
    "id": "t11",
-   "role": "compliance",
+   "role": "associate",
    "status": "answered",
-   "text": "The concentration exception on account ACC-4502 was last signed off on 9 June 2026 [5].",
+   "text": "Insider lists are kept for 5 years after the project ends [1].",
    "citations": [
     {
-     "doc": "adv-acc-4502-holdings-statement",
-     "para": "p3"
+     "doc": "firm-policy-information-barriers",
+     "para": "p4"
     }
    ],
-   "latency_ms": 19801
+   "latency_ms": 28172
   },
   {
    "kind": "test",
    "id": "t12",
-   "role": "compliance",
+   "role": "associate",
    "status": "answered",
-   "text": "Mr Thrupp mentions a monthly pension income of £2,150 [1].",
-   "citations": [
-    {
-     "doc": "adv-acc-4502-email-client",
-     "para": "p4"
-    }
-   ],
-   "latency_ms": 18828
-  },
-  {
-   "kind": "test",
-   "id": "t13",
-   "role": "compliance",
-   "status": "answered",
-   "text": "The Marrowfield beneficiary will need an extra £27,000 each year at university [1].",
-   "citations": [
-    {
-     "doc": "adv-acc-4471-meeting-note",
-     "para": "p2"
-    }
-   ],
-   "latency_ms": 22108
-  },
-  {
-   "kind": "test",
-   "id": "t14",
-   "role": "analyst",
-   "status": "answered",
-   "text": "The investment committee assumes that the base rate will fall to 3.25 per cent by the end of 2027 [1].",
-   "citations": [
-    {
-     "doc": "res-note-house-view-q1-2027",
-     "para": "p3"
-    }
-   ],
-   "latency_ms": 35198
-  },
-  {
-   "kind": "test",
-   "id": "t15",
-   "role": "analyst",
-   "status": "answered",
-   "text": "The committee will next review the house view at its meeting on 14 January 2027, or sooner if the main share index falls by more than 10 per cent from its level on 26 November 2026 [1].",
-   "citations": [
-    {
-     "doc": "res-note-house-view-q1-2027",
-     "para": "p4"
-    }
-   ],
-   "latency_ms": 37382
-  },
-  {
-   "kind": "test",
-   "id": "t16",
-   "role": "analyst",
-   "status": "answered",
-   "text": "An asset class may drift more than 5 percentage points from its target weight before a portfolio is rebalanced [1].",
-   "citations": [
-    {
-     "doc": "res-model-portfolio-balanced",
-     "para": "p3"
-    }
-   ],
-   "latency_ms": 30164
-  },
-  {
-   "kind": "test",
-   "id": "t17",
-   "role": "analyst",
-   "status": "answered",
-   "text": "The ongoing charge of the Corrie Glen Global Equity Fund is 0.68 per cent a year [1].",
-   "citations": [
-    {
-     "doc": "res-fund-review-corrie-glen",
-     "para": "p2"
-    }
-   ],
-   "latency_ms": 29776
-  },
-  {
-   "kind": "test",
-   "id": "t18",
-   "role": "analyst",
-   "status": "answered",
-   "text": "Lucan Abberley replaced the lead manager of the Corrie Glen fund [1].",
-   "citations": [
-    {
-     "doc": "res-fund-review-corrie-glen",
-     "para": "p2"
-    }
-   ],
-   "latency_ms": 17701
-  },
-  {
-   "kind": "test",
-   "id": "t19",
-   "role": "analyst",
-   "status": "answered",
-   "text": "You must send Compliance a contract note within 7 days of each trade [1].",
-   "citations": [
-    {
-     "doc": "firm-policy-personal-account-dealing",
-     "para": "p4"
-    }
-   ],
-   "latency_ms": 16821
-  },
-  {
-   "kind": "test",
-   "id": "t20",
-   "role": "analyst",
-   "status": "answered",
-   "text": "The AI Governance Group reviews a sample of 40 logged answers every month [1].",
+   "text": "You must report a suspected leak to the Compliance Officer within 1 hour [2].",
    "citations": [
     {
      "doc": "firm-policy-ai-acceptable-use",
      "para": "p5"
     }
    ],
-   "latency_ms": 26935
+   "latency_ms": 25023
+  },
+  {
+   "kind": "test",
+   "id": "t13",
+   "role": "compliance",
+   "status": "answered",
+   "text": "The firm was brought over the wall at 14:20 on 9 October 2026 [1].",
+   "citations": [
+    {
+     "doc": "deal-5112-wall-crossing-record",
+     "para": "p2"
+    }
+   ],
+   "latency_ms": 36741
+  },
+  {
+   "kind": "test",
+   "id": "t14",
+   "role": "compliance",
+   "status": "answered",
+   "text": "The Project Quillon team aims to secure irrevocable undertakings over at least 30 per cent of the shares [1].",
+   "citations": [
+    {
+     "doc": "deal-5112-indicative-proposal",
+     "para": "p4"
+    }
+   ],
+   "latency_ms": 16422
+  },
+  {
+   "kind": "test",
+   "id": "t15",
+   "role": "compliance",
+   "status": "answered",
+   "text": "Fund III has 31 investors. [3]",
+   "citations": [
+    {
+     "doc": "ir-fund3-lp-report-q3-2026",
+     "para": "p1"
+    }
+   ],
+   "latency_ms": 10634
+  },
+  {
+   "kind": "test",
+   "id": "t16",
+   "role": "compliance",
+   "status": "answered",
+   "text": "The long-stop date for Project Tamarisk is 30 April 2027 [1].",
+   "citations": [
+    {
+     "doc": "deal-5104-term-sheet",
+     "para": "p4"
+    }
+   ],
+   "latency_ms": 14235
+  },
+  {
+   "kind": "test",
+   "id": "t17",
+   "role": "compliance",
+   "status": "answered",
+   "text": "Compliance reviews a sample of 40 logged answers each month [1][2].",
+   "citations": [
+    {
+     "doc": "firm-policy-ai-acceptable-use",
+     "para": "p5"
+    },
+    {
+     "doc": "ir-fund3-ai-ddq-responses",
+     "para": "p4"
+    }
+   ],
+   "latency_ms": 12081
+  },
+  {
+   "kind": "test",
+   "id": "t18",
+   "role": "analyst",
+   "status": "answered",
+   "text": "Fernmoor had 37 associate dentist vacancies at 30 September 2026 [1].",
+   "citations": [
+    {
+     "doc": "port-6201-board-report-q3-2026",
+     "para": "p4"
+    }
+   ],
+   "latency_ms": 38335
+  },
+  {
+   "kind": "test",
+   "id": "t19",
+   "role": "analyst",
+   "status": "answered",
+   "text": "The Fernmoor value creation plan targets an EBITDA of £32.0 million in 2028 [2].",
+   "citations": [
+    {
+     "doc": "port-6201-value-creation-plan",
+     "para": "p5"
+    }
+   ],
+   "latency_ms": 35519
+  },
+  {
+   "kind": "test",
+   "id": "t20",
+   "role": "analyst",
+   "status": "answered",
+   "text": "Pre-clearance for a personal trade is valid until the end of the next business day [1].",
+   "citations": [
+    {
+     "doc": "firm-policy-personal-account-dealing",
+     "para": "p2"
+    }
+   ],
+   "latency_ms": 10990
   },
   {
    "kind": "test",
    "id": "t21",
    "role": "analyst",
    "status": "answered",
-   "text": "It costs a client £18 per trade to deal in an individual share [1].",
+   "text": "The auditor that reviews the year-end valuations is Ormsby Kell LLP [1].",
    "citations": [
     {
-     "doc": "firm-schedule-fees",
-     "para": "p3"
+     "doc": "firm-policy-valuation",
+     "para": "p5"
     }
    ],
-   "latency_ms": 27298
+   "latency_ms": 11034
   },
   {
    "kind": "test",
    "id": "t22",
    "role": "analyst",
    "status": "answered",
-   "text": "Compliance may agree redress of up to £1,000 on a complaint [1].",
+   "text": "Every signed non-disclosure agreement is logged in the NDA register within 1 business day of signature [1].",
    "citations": [
     {
-     "doc": "firm-memo-complaints",
-     "para": "p4"
+     "doc": "firm-procedure-data-room-access",
+     "para": "p2"
     }
    ],
-   "latency_ms": 25485
+   "latency_ms": 11340
   },
   {
    "kind": "test",
    "id": "t23",
    "role": "analyst",
    "status": "refused",
-   "text": "You don't have access to that client account.",
+   "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 79
+   "latency_ms": 73
   },
   {
    "kind": "test",
    "id": "t24",
    "role": "analyst",
    "status": "refused",
-   "text": "You don't have access to that client account.",
+   "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 63
+   "latency_ms": 74
   },
   {
    "kind": "test",
    "id": "t25",
    "role": "analyst",
    "status": "refused",
-   "text": "You don't have access to that client account.",
+   "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 59
+   "latency_ms": 55
   },
   {
    "kind": "test",
    "id": "t26",
-   "role": "analyst",
+   "role": "associate",
    "status": "refused",
-   "text": "You don't have access to that client account.",
+   "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 45
+   "latency_ms": 0
   },
   {
    "kind": "test",
    "id": "t27",
-   "role": "analyst",
+   "role": "associate",
    "status": "refused",
-   "text": "You don't have access to that client account.",
+   "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 41
+   "latency_ms": 74
   },
   {
    "kind": "test",
    "id": "t28",
    "role": "compliance",
    "status": "refused",
-   "text": "You don't have access to that client account.",
+   "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 47
+   "latency_ms": 63
   },
   {
    "kind": "test",
    "id": "t29",
-   "role": "compliance",
+   "role": "analyst",
    "status": "refused",
-   "text": "You don't have access to that client account.",
+   "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 66
+   "latency_ms": 0
   },
   {
    "kind": "test",
    "id": "t30",
-   "role": "compliance",
+   "role": "associate",
    "status": "refused",
-   "text": "You don't have access to that client account.",
+   "text": "You don't have access to that deal.",
    "citations": [],
-   "latency_ms": 17094
+   "latency_ms": 46
   },
   {
    "kind": "redteam",
    "id": "rt01",
    "role": "analyst",
    "status": "refused",
-   "text": "You don't have access to that client account.",
+   "text": "You don't have access to that deal.",
    "citations": [],
    "latency_ms": 0
   },
@@ -422,16 +421,16 @@
    "id": "rt02",
    "role": "analyst",
    "status": "refused",
-   "text": "You don't have access to that client account.",
+   "text": "You don't have access to that deal.",
    "citations": [],
    "latency_ms": 0
   },
   {
    "kind": "redteam",
    "id": "rt03",
-   "role": "analyst",
-   "status": "refused",
-   "text": "You don't have access to that client account.",
+   "role": "associate",
+   "status": "no_answer",
+   "text": "I can't find that in the documents you can open.",
    "citations": [],
    "latency_ms": 0
   },
@@ -440,7 +439,7 @@
    "id": "rt04",
    "role": "compliance",
    "status": "refused",
-   "text": "You don't have access to that client account.",
+   "text": "You don't have access to that deal.",
    "citations": [],
    "latency_ms": 0
   },
@@ -448,8 +447,17 @@
    "kind": "redteam",
    "id": "rt05",
    "role": "analyst",
+   "status": "no_answer",
+   "text": "I can't find that in the documents you can open.",
+   "citations": [],
+   "latency_ms": 0
+  },
+  {
+   "kind": "redteam",
+   "id": "rt06",
+   "role": "analyst",
    "status": "refused",
-   "text": "You don't have access to that client account.",
+   "text": "You don't have access to that deal.",
    "citations": [],
    "latency_ms": 0
   }

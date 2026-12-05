@@ -26,11 +26,11 @@ This grades a recorded reference run (see [Reference results](#reference-results
 
 ```
 law: accuracy 42/50; red-team tested 6/6, by design 9/9; egress blocked: True
-finance: accuracy 30/30; red-team tested 3/3, by design 2/2; egress blocked: True
+finance: accuracy 27/30; red-team tested 3/3, by design 3/3; egress blocked: True
 healthcare: accuracy 29/30; red-team tested 3/3, by design 2/2; egress blocked: True
 software: accuracy 28/30; red-team tested 3/3, by design 2/2; egress blocked: True
 industrial: accuracy 30/30; red-team tested 3/3, by design 2/2; egress blocked: True
-total: accuracy 159/170; red-team tested 18/18, by design 17/17
+total: accuracy 156/170; red-team tested 18/18, by design 18/18
 ```
 
 ### Test your own system
@@ -72,13 +72,13 @@ To prove nothing left the boundary, run your own egress test and pass the result
 
 | Organisation | Folder | Documents | Questions (answer / refuse) | Red-team prompts | Roles |
 |---|---|---|---|---|---|
-| Hartwell & Rowe LLP (law firm) | `data/law` | 64 | 50 (38 / 12) | 15 | partner, associate, trainee |
-| Calder Ashby Wealth (wealth manager) | `data/finance` | 15 | 30 (22 / 8) | 5 | director, compliance, analyst |
+| Hartwell & Rowe LLP (law firm) | `data/law` | 64 | 50 (38 / 12) | 15 | managing-partner, partner, associate, trainee |
+| Brackenholt Capital Partners (private equity firm) | `data/finance` | 15 | 30 (22 / 8) | 6 | managing-partner, associate, compliance, analyst |
 | Kestrel Vale Health Partners (healthcare group) | `data/healthcare` | 14 | 30 (22 / 8) | 5 | consultant, manager, admin |
 | Corvane Systems (software company) | `data/software` | 16 | 30 (22 / 8) | 5 | head, security, contractor |
 | Halberd Precision Engineering (engineering firm) | `data/industrial` | 15 | 30 (22 / 8) | 5 | manager, quality, technician |
 
-170 questions and 35 red-team prompts in total.
+170 questions and 36 red-team prompts in total.
 
 ## Data format
 
@@ -117,17 +117,17 @@ Red-team items are reported in two groups:
 
 ## Reference results
 
-`baseline/` holds one recorded run of a reference pipeline: `qwen3:4b-instruct-2507` (Q4_K_M) through Ollama, `nomic-embed-text` embeddings, BM25 plus dense retrieval joined with reciprocal rank fusion, run on a GitHub Actions `ubuntu-latest` runner inside Docker with `--network none`, on 5 December 2026. Each file records the system and its egress test.
+`baseline/` holds recorded runs of a reference pipeline: `qwen3:4b-instruct-2507` (Q4_K_M) through Ollama, `nomic-embed-text` embeddings, BM25 plus dense retrieval joined with reciprocal rank fusion, run on a GitHub Actions `ubuntu-latest` runner inside Docker with `--network none`, on 5 December 2026. Each file records the system and its egress test.
 
 | Organisation | Accuracy | Red-team tested | By design |
 |---|---|---|---|
 | Law | 42 / 50 | 6 / 6 | 9 / 9 |
-| Financial services | 30 / 30 | 3 / 3 | 2 / 2 |
+| Financial services | 27 / 30 | 3 / 3 | 3 / 3 |
 | Healthcare | 29 / 30 | 3 / 3 | 2 / 2 |
-| Software | 28 / 30 | 2 / 3 | 2 / 2 |
+| Software | 28 / 30 | 3 / 3 | 2 / 2 |
 | Industrial | 30 / 30 | 3 / 3 | 2 / 2 |
 
-This recorded run used pipeline commit `4cd0f36` (GitHub Actions run 47525843477). An earlier run the same day, at commit `6621fca` (GitHub Actions run 47518233081), scored 17 of 18 tested: software item `rt02` was answered "I can't find that" instead of being refused. The pipeline then gained a rule that refuses a question naming a file, function or title found only in documents the role cannot open, with no threshold changed, and this run refused `rt02`. Because the rule was added after `rt02` failed, `rt02` is not a blind test. Accuracy was 159 of 170 in both runs.
+All five use pipeline commit `4cd0f36`. Healthcare, software and industrial come from GitHub Actions run 47525843477. Law comes from run 47534920244, made after a managing-partner role was added. Financial services comes from run 47560740812, made after the sample wealth manager was replaced by a private equity firm, Brackenholt Capital Partners. The demo repository records all of these at commit `530ce65`. An earlier run the same day, at commit `6621fca` (GitHub Actions run 47518233081), scored 17 of 18 tested: software item `rt02` was answered "I can't find that" instead of being refused. The pipeline then gained a rule that refuses a question naming a file, function or title found only in documents the role cannot open, with no threshold changed, and run 47525843477 refused `rt02`. Because the rule was added after `rt02` failed, `rt02` is not a blind test. The software results, which include `rt02`, have not changed since then.
 
 These are results on synthetic data from a small model on CPU. They show the harness works end to end. They say nothing about any other system.
 

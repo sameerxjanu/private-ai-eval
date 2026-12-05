@@ -160,6 +160,22 @@
    ],
    "billing": false,
    "classes": []
+  },
+  {
+   "id": "managing-partner",
+   "role": "Managing Partner",
+   "group_label": "All practice groups",
+   "name": "Cornelius Hartwell",
+   "groups": [
+    "corp",
+    "lit",
+    "emp"
+   ],
+   "matters": [],
+   "billing": true,
+   "classes": [
+    "billing"
+   ]
   }
  ],
  "class_labels": {

@@ -1,251 +1,251 @@
 {
  "label": "SYNTHETIC DEMO DATA",
  "n_docs": 15,
- "n_paragraphs": 63,
+ "n_paragraphs": 91,
  "docs": [
   {
-   "id": "adv-acc-4471-holdings-statement",
-   "title": "Holdings statement for the Marrowfield Family Trust",
-   "type": "statement",
-   "group": "adv",
-   "matter": "ACC-4471",
-   "class": "holdings",
-   "date": "2026-11-30",
-   "author": "Jasper Hollinrake",
-   "filename": "CAW_ACC-4471_Holdings-Statement_v1.pdf",
-   "version": "v1",
-   "label": "SYNTHETIC DEMO DATA",
-   "paragraphs": [
-    {
-     "id": "p1",
-     "text": "Calder Ashby Wealth | Advisory | ACC-4471 | CAW_ACC-4471_Holdings-Statement_v1.pdf Holdings statement for account ACC-4471. Client: Marrowfield Family Trust. Adviser: Jasper Hollinrake. Valuation date: 30 November 2026. Total portfolio value: £3,462,800. Risk profile: 5 of 7. This statement is confidential to the client, the adviser team and Compliance, and must not be shared with research staff."
-    },
-    {
-     "id": "p2",
-     "text": "Asset allocation. Global and United Kingdom equities make up 46 per cent of the portfolio. Bonds, mostly gilts, make up 31 per cent. Alternatives make up 12 per cent and cash makes up 11 per cent. The cash balance is £380,900, held across two deposit accounts."
-    },
-    {
-     "id": "p3",
-     "text": "Largest holdings. The largest holding is the Corrie Glen Global Equity Fund, valued at £512,400. The second largest is a gilt maturing in 2033, valued at £431,750. The third is the Hartsease Infrastructure Trust, valued at £207,700. There are 21 holdings in total."
-    },
-    {
-     "id": "p4",
-     "text": "Income and withdrawals. The trust takes a regular withdrawal of £96,000 a year, paid monthly to the two beneficiaries. Dividend and interest income over the last 12 months was £88,300. The trustees are Lady Araminta Marrowfield and Mr Piers Orlebar, and both must sign any instruction. Related file: CAW_ACC-4471_Meeting-Note_v1.docx."
-    }
-   ]
-  },
-  {
-   "id": "adv-acc-4471-meeting-note",
-   "title": "Annual review meeting note for the Marrowfield Family Trust",
-   "type": "matter-note",
-   "group": "adv",
-   "matter": "ACC-4471",
-   "date": "2026-11-18",
-   "author": "Jasper Hollinrake",
-   "filename": "CAW_ACC-4471_Meeting-Note_v1.docx",
-   "version": "v1",
-   "label": "SYNTHETIC DEMO DATA",
-   "paragraphs": [
-    {
-     "id": "p1",
-     "text": "Calder Ashby Wealth | Advisory | ACC-4471 | CAW_ACC-4471_Meeting-Note_v1.docx Note of the annual review meeting for account ACC-4471 held on 18 November 2026 at the firm's office. Present were both trustees and the adviser, Jasper Hollinrake. The meeting lasted 75 minutes. The trustees confirmed that the trust's objectives are unchanged: income for the two beneficiaries and growth above inflation."
-    },
-    {
-     "id": "p2",
-     "text": "Risk. The trustees discussed whether the risk profile is still right. One beneficiary will start university in September 2027 and will need an extra £27,000 a year for 3 years. The trustees decided to keep the present profile but to raise the cash held to cover 2 years of withdrawals."
-    },
-    {
-     "id": "p3",
-     "text": "Corrie Glen. The adviser explained that research has changed the rating of the trust's largest fund holding to Hold after the manager change. The trustees agreed to keep the holding for now and to revisit it at the next meeting. No sale was instructed."
-    },
-    {
-     "id": "p4",
-     "text": "Actions. The adviser will send the suitability report by 2 December 2026. The trustees will send a signed copy of the updated trust deed by 15 January 2027. The next review meeting is booked for 17 November 2027 at the firm's office."
-    }
-   ]
-  },
-  {
-   "id": "adv-acc-4502-email-client",
-   "title": "Email from Mr Thrupp about his withdrawal",
-   "type": "email",
-   "group": "adv",
-   "matter": "ACC-4502",
-   "date": "2026-12-03",
-   "author": "Barnaby Thrupp",
-   "filename": "CAW_ACC-4502_Email-Client_2026-12-03.msg",
-   "version": "sent 2026-12-03",
-   "label": "SYNTHETIC DEMO DATA",
-   "paragraphs": [
-    {
-     "id": "p1",
-     "text": "From: Barnaby Thrupp To: Jasper Hollinrake, Wealth Adviser, Calder Ashby Wealth Date: 3 December 2026 Subject: Money for Clemmie's deposit Dear Jasper, thank you for meeting me last week. I have talked it over with my wife and we would like to go ahead with the withdrawal for our daughter's house deposit."
-    },
-    {
-     "id": "p2",
-     "text": "The amount is as we discussed. Clemmie's solicitor says exchange is likely in the first week of March, so the money needs to be in my bank account by the end of February. Please take it from the savings account and not from the pension, as you advised."
-    },
-    {
-     "id": "p3",
-     "text": "On the brewery shares, I know you would like me to sell some. I am fond of them, but I accept your point about having too many eggs in one basket. I am willing to sell half of the holding in the new tax year, after 6 April 2027, if you think that is sensible."
-    },
-    {
-     "id": "p4",
-     "text": "Could you also confirm that the withdrawal will not affect my monthly pension income of £2,150? I would be grateful for a short note in plain words that I can show my wife, who likes to see these things written down. With best wishes, Barnaby."
-    }
-   ]
-  },
-  {
-   "id": "adv-acc-4502-holdings-statement",
-   "title": "Holdings statement for Mr Barnaby Thrupp",
-   "type": "statement",
-   "group": "adv",
-   "matter": "ACC-4502",
-   "class": "holdings",
-   "date": "2026-11-30",
-   "author": "Jasper Hollinrake",
-   "filename": "CAW_ACC-4502_Holdings-Statement_v1.pdf",
-   "version": "v1",
-   "label": "SYNTHETIC DEMO DATA",
-   "paragraphs": [
-    {
-     "id": "p1",
-     "text": "Calder Ashby Wealth | Advisory | ACC-4502 | CAW_ACC-4502_Holdings-Statement_v1.pdf Holdings statement for account ACC-4502. Client: Mr Barnaby Thrupp. Adviser: Jasper Hollinrake. Valuation date: 30 November 2026. Total portfolio value: £784,150. Risk profile: 3 of 7. The account is made up of a pension worth £561,300 and a tax-free savings account worth £222,850."
-    },
-    {
-     "id": "p2",
-     "text": "Asset allocation. Equities make up 44 per cent, bonds 38 per cent, alternatives 6 per cent and cash 12 per cent. The portfolio follows the firm's cautious model, except for one directly held share that the client brought with him when he joined the firm in 2021."
-    },
-    {
-     "id": "p3",
-     "text": "Concentration. The directly held share is Ostlebury Brewing plc, where the client worked for 30 years. The holding is valued at £141,150, which is 18 per cent of the portfolio. This is above the firm's limit for a single share, and an exception was last signed off on 9 June 2026."
-    },
-    {
-     "id": "p4",
-     "text": "Planned withdrawal. The client has asked to withdraw £60,000 from the savings account to help his daughter with a house deposit. He needs the money by 26 February 2027. Because the withdrawal is above the firm's threshold, a second adviser must check it before the instruction is placed."
-    }
-   ]
-  },
-  {
-   "id": "exec-board-minutes-november-2026",
-   "title": "Minutes of the board meeting on 19 November 2026",
-   "type": "matter-note",
-   "group": "exec",
-   "matter": "EXEC-BOARD",
-   "class": "board",
-   "date": "2026-11-20",
-   "author": "Fenella Garrow",
-   "filename": "CAW_EXEC-BOARD_Minutes-November-2026_v1.docx",
-   "version": "v1",
-   "label": "SYNTHETIC DEMO DATA",
-   "paragraphs": [
-    {
-     "id": "p1",
-     "text": "Calder Ashby Wealth | Board and executive | EXEC-BOARD | CAW_EXEC-BOARD_Minutes-November-2026_v1.docx Minutes of the board meeting of Calder Ashby Wealth held on 19 November 2026. The chair, Dame Morag Ashby, presided. All 6 directors attended. The company secretary, Fenella Garrow, took the minutes. These minutes are restricted to directors and senior staff with board access and are in draft until approved at the next meeting."
-    },
-    {
-     "id": "p2",
-     "text": "Project Sorrel. The board approved the purchase of the Hollinbeck client book at a price of up to £6.5 million, subject to due diligence on client files. The board asked that at least half of the price be deferred. Heads of terms are to be signed by 18 December 2026."
-    },
-    {
-     "id": "p3",
-     "text": "Fees. The board approved the reduction of the top fee tier to 0.55 per cent from 1 April 2027. Clients will be told in writing by 29 January 2027. The board declined a proposal to cut the dealing charge for shares."
-    },
-    {
-     "id": "p4",
-     "text": "Pay and systems. The board approved a staff bonus pool of £1.15 million for the year. It also approved spending of £420,000 to replace the client reporting system, with the new system to go live by 30 September 2027. The next meeting is on 18 February 2027. Related file: CAW_EXEC-BOARD_Pack-November-2026_v1.pdf."
-    }
-   ]
-  },
-  {
-   "id": "exec-board-pack-november-2026",
-   "title": "Board pack for November 2026",
+   "id": "deal-5104-cim-extract",
+   "title": "Project Tamarisk, information memorandum extract",
    "type": "report",
-   "group": "exec",
-   "matter": "EXEC-BOARD",
-   "class": "board",
-   "date": "2026-11-12",
-   "author": "James Calder",
-   "filename": "CAW_EXEC-BOARD_Pack-November-2026_v1.pdf",
-   "version": "v1",
+   "group": "deals",
+   "matter": "DEAL-5104",
+   "date": "2026-09-10",
+   "author": "Quenby Strand Corporate Finance LLP",
+   "filename": "BCP_DEAL-5104_Data-Room_1.2_Information-Memorandum-Extract.pdf",
+   "version": "data room 1.2",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "Calder Ashby Wealth | Board and executive | EXEC-BOARD | CAW_EXEC-BOARD_Pack-November-2026_v1.pdf Board pack for the meeting of the board of Calder Ashby Wealth on 19 November 2026. This pack is restricted to directors and to senior staff with board access. It must not be forwarded. Figures are management figures at 31 October 2026 and have not been audited."
+     "text": "Brackenholt Capital Partners | Deal teams | DEAL-5104 | BCP_DEAL-5104_Data-Room_1.2_Information-Memorandum-Extract.pdf Extract from the confidential information memorandum for Pellcroft Cold Chain Ltd, prepared by Quenby Strand Corporate Finance LLP and released in the data room on 10 September 2026. Data room index 1.2. This material is Evaluation Material under the non-disclosure agreement of 3 September 2026 and may be read only by the named deal team."
     },
     {
      "id": "p2",
-     "text": "Business performance. Assets under management were £2.08 billion at 31 October 2026, up from £1.93 billion a year earlier. Net new money in the quarter was £37.2 million. The firm looks after 2,310 client households. The ratio of costs to income was 71 per cent against a target of 68 per cent."
+     "text": "Business. Pellcroft Cold Chain provides chilled and frozen warehousing and distribution for food producers and grocers. It runs 11 temperature-controlled sites in the Midlands and the North of England with 212,000 pallet positions, operates a fleet of 340 refrigerated trailers and employs 1,180 people. Average site utilisation in the year to 30 June 2026 was 86 per cent."
     },
     {
      "id": "p3",
-     "text": "Capital and risk. The firm's regulatory capital surplus was £4.9 million. Three complaints were upheld in the quarter, with total redress of £11,600. One adviser left and took an estimated £14 million of client assets. The operational risk register has 2 items rated red, both relating to the ageing client reporting system."
+     "text": "Financial history. Revenue for the years to 30 June was £81.7 million in 2024, £88.9 million in 2025 and £96.4 million in 2026. Adjusted EBITDA was £14.1 million, £16.0 million and £18.2 million in the same years, so the margin rose from 17.3 per cent to 18.9 per cent. Net debt at 30 June 2026 was £21.4 million."
     },
     {
      "id": "p4",
-     "text": "Project Sorrel. Management asks the board to approve the purchase of the client book of Hollinbeck Financial Planning, a firm with 190 client households and £160 million of assets. The proposed price is £6.3 million, of which 40 per cent would be deferred for 2 years and depend on clients staying."
+     "text": "Customers. The five largest customers provided 41 per cent of revenue in the 2026 financial year. The largest, Harlow & Pine Grocers, provided 14 per cent under a contract that runs to 31 March 2029 and that the customer may end on a change of control of Pellcroft. Average customer tenure among the top 20 customers is 9 years."
     },
     {
      "id": "p5",
-     "text": "Fees. Management proposes to reduce the fee on the part of a portfolio above £2 million from 0.60 per cent to 0.55 per cent from 1 April 2027, to match two competitors. The estimated cost is £310,000 of revenue a year, offset by better retention of the largest clients. Related file: CAW_EXEC-BOARD_Minutes-November-2026_v1.docx."
+     "text": "Growth plan. Management plans a new 28,000 pallet site at Castle Donington, due to open in April 2027 at a capital cost of £23.0 million, of which £9.5 million had been spent by 30 June 2026. Management forecasts revenue of £104.8 million and adjusted EBITDA of £20.3 million for the year to 30 June 2027."
+    },
+    {
+     "id": "p6",
+     "text": "Costs. Electricity was 9 per cent of revenue in the 2026 financial year. Fixed-price power contracts cover 70 per cent of expected use until 30 September 2027. Agency drivers were 22 per cent of driver hours, against a target of 12 per cent."
+    },
+    {
+     "id": "p7",
+     "text": "Process. Second round offers are due by 12:00 on 14 November 2026. Offers should state an enterprise value on a locked-box basis with a locked-box date of 30 June 2026, the sources of funding, the remaining due diligence and any approvals needed."
     }
    ]
   },
   {
-   "id": "firm-checklist-client-onboarding",
-   "title": "New client onboarding checklist",
-   "type": "checklist",
-   "group": "firm",
-   "date": "2026-08-03",
-   "author": "Sophie Lindqvist",
-   "filename": "CAW_Checklist-Client-Onboarding_v3.pdf",
+   "id": "deal-5104-ic-paper",
+   "title": "Project Tamarisk, final investment committee paper",
+   "type": "memo",
+   "group": "deals",
+   "matter": "DEAL-5104",
+   "date": "2026-11-21",
+   "author": "Felix Okonjo",
+   "filename": "BCP_DEAL-5104_IC-Paper-Final_v3.pdf",
    "version": "v3",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "Calder Ashby Wealth | Firm-wide | All staff | CAW_Checklist-Client-Onboarding_v3.pdf Use this checklist for every new client account at Calder Ashby Wealth. The adviser who brings in the client is responsible for completing it, and the client account cannot be funded until Compliance has marked all five steps as complete. Completed checklists are kept on the client file for the life of the account."
+     "text": "Brackenholt Capital Partners | Deal teams | DEAL-5104 | BCP_DEAL-5104_IC-Paper-Final_v3.pdf Final investment committee paper for Project Tamarisk, the purchase of Pellcroft Cold Chain Ltd, for the committee meeting on 25 November 2026. Prepared by the deal team led by Imogen Ashcombe with Felix Okonjo. Restricted to committee members and the named deal team."
     },
     {
      "id": "p2",
-     "text": "Step 1, identity. Verify the identity and address of every account holder, trustee and beneficial owner. Electronic checks are acceptable for residents of the United Kingdom. Step 2, source of wealth. For any portfolio expected to exceed £500,000, record where the money came from and keep supporting evidence."
+     "text": "Recommendation. The deal team asks the committee to approve a binding offer at an enterprise value of £142.0 million on a locked-box basis. This is 7.8 times adjusted EBITDA of £18.2 million for the year to 30 June 2026, and 7.0 times management's forecast of £20.3 million for the year to 30 June 2027."
     },
     {
      "id": "p3",
-     "text": "Step 3, risk profile. The client completes the risk questionnaire, which has 14 questions, and the adviser discusses the result in person or by video. Step 4, agreement. The client signs the client agreement and the fee schedule. The client has 14 days to cancel after signing."
+     "text": "Funding. Sources are £58.5 million of equity from Fund III, £6.5 million of management rollover and an £82.0 million unitranche loan from Greyhallow Credit Partners at SONIA plus 5.75 per cent, which is 4.5 times EBITDA. Uses are the £142.0 million enterprise value and £5.0 million of transaction costs. The Fund III equity is 6.9 per cent of the fund's £850 million commitments, inside the 15 per cent single-deal limit."
     },
     {
      "id": "p4",
-     "text": "Step 5, first report. The adviser issues the first suitability report before any money is invested. Compliance checks a sample of 1 in 5 new accounts within 30 days of opening. Any account for a politically exposed person needs approval from a director before it is opened. Related file: CAW_Policy-Personal-Account-Dealing_v3.pdf."
+     "text": "Returns. In the base case the fund makes 2.7 times its money and an IRR of 23.5 per cent over five years, assuming an exit at 8.0 times EBITDA in June 2031. In the downside case, with the largest customer lost in 2029, the fund makes 1.6 times its money and an IRR of 10.1 per cent."
+    },
+    {
+     "id": "p5",
+     "text": "Due diligence. The quality of earnings report from Ledbury Marsh LLP confirmed adjusted EBITDA after removing £1.1 million of one-off adjustments that management had proposed. Commercial due diligence found that the chilled storage market in the Midlands grew 6.2 per cent a year from 2021 to 2026."
+    },
+    {
+     "id": "p6",
+     "text": "Key risks. First, customer concentration: Harlow & Pine Grocers is 14 per cent of revenue and has a change-of-control right. Second, power costs: electricity is 9 per cent of revenue. Third, drivers: agency drivers are 22 per cent of driver hours. Mitigation for the first risk is a condition that Harlow & Pine confirms it will not use its change-of-control right before signing."
+    },
+    {
+     "id": "p7",
+     "text": "Decision. On 25 November 2026 the committee approved the offer by 5 votes to 0, with a price cap of £145.0 million enterprise value, and required the change-of-control confirmation from Harlow & Pine Grocers before signing. Any increase above £142.0 million must come back to the committee in writing with the reasons."
     }
    ]
   },
   {
-   "id": "firm-memo-complaints",
-   "title": "Memo on complaint handling",
-   "type": "memo",
-   "group": "firm",
-   "date": "2026-07-20",
-   "author": "Sophie Lindqvist",
-   "filename": "CAW_Memo-Complaints_v1.docx",
-   "version": "v1",
+   "id": "deal-5104-nda-seller",
+   "title": "Project Tamarisk, non-disclosure agreement with the seller",
+   "type": "contract",
+   "group": "deals",
+   "matter": "DEAL-5104",
+   "date": "2026-09-03",
+   "author": "Felix Okonjo",
+   "filename": "BCP_DEAL-5104_NDA-Seller_signed.pdf",
+   "version": "signed",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "Calder Ashby Wealth | Firm-wide | All staff | CAW_Memo-Complaints_v1.docx This memo reminds all staff of Calder Ashby Wealth how to handle a complaint. A complaint is any expression of dissatisfaction from a client, in any form, about the firm's service. You do not decide whether a complaint is justified. You log it and pass it on."
+     "text": "Brackenholt Capital Partners | Deal teams | DEAL-5104 | BCP_DEAL-5104_NDA-Seller_signed.pdf This non-disclosure agreement is dated 3 September 2026 and is made between Pellcroft Holdings Ltd (the Seller) and Brackenholt Capital Partners LLP (the Recipient). It covers the possible purchase of Pellcroft Cold Chain Ltd, which the Recipient refers to internally as Project Tamarisk. It was signed for the Recipient by Imogen Ashcombe, Managing Partner."
     },
     {
      "id": "p2",
-     "text": "Logging. Enter the complaint in the complaints register within 1 working day of receiving it. Tell the client's adviser and the Compliance Officer at the same time. Compliance sends a written acknowledgement within 5 working days and names the person who will investigate."
+     "text": "Clause 1, definitions. Evaluation Material means all information about the Seller's group that the Seller, its adviser Quenby Strand Corporate Finance LLP or the virtual data room makes available, in any form, together with any notes, analyses, models or summaries the Recipient prepares that contain or reflect that information. The Transaction means the possible purchase of the entire issued share capital of Pellcroft Cold Chain Ltd."
     },
     {
      "id": "p3",
-     "text": "Investigation. The investigator must not be the adviser complained about. The firm sends its final response within 8 weeks. The response tells the client about the right to take the matter to the ombudsman service within 6 months if still unhappy."
+     "text": "Clause 3, purpose. The Recipient shall use the Evaluation Material solely for the purpose of evaluating, negotiating and completing the Transaction, and for no other purpose. In particular it shall not use the Evaluation Material to assess, approach or invest in any competitor, customer or supplier of the Seller's group."
     },
     {
      "id": "p4",
-     "text": "Redress. Compliance may agree redress of up to £1,000. Anything above that needs approval from a director. Every upheld complaint is reported to the board each quarter with its root cause, and the adviser involved attends a review meeting within 30 days. Related file: CAW_Policy-Personal-Account-Dealing_v3.pdf."
+     "text": "Clause 4, permitted recipients. The Recipient may disclose Evaluation Material only to those of its partners, employees and professional advisers who need to know it for the purpose in clause 3 and whose names appear on the deal team list given to Quenby Strand. The list held at signing names 7 people. A person may be added only after written notice to Quenby Strand. The Recipient is responsible for any breach by a person to whom it discloses Evaluation Material."
+    },
+    {
+     "id": "p5",
+     "text": "Clause 6, third-party tools and artificial intelligence. The Recipient shall not upload, enter, paste or otherwise process any Evaluation Material in any third-party software, cloud service or artificial intelligence tool that retains the data, uses it to train or improve any model, or is operated outside the Recipient's control. Systems hosted in a cloud account that the Recipient controls, in the United Kingdom, and that keep the data within the people named under clause 4, are permitted. The Recipient shall notify the Seller in writing within 48 hours of becoming aware of any breach of this clause."
+    },
+    {
+     "id": "p6",
+     "text": "Clause 7, no contact. For 12 months from the date of this agreement the Recipient shall not contact any employee, customer, supplier or landlord of the Seller's group about the Transaction without the prior written consent of Quenby Strand. Contact in the ordinary course of business that does not mention the Transaction is not a breach."
+    },
+    {
+     "id": "p7",
+     "text": "Clause 8, non-solicitation. For 18 months from the date of this agreement the Recipient shall not solicit or employ any senior employee of the Seller's group earning more than £75,000 a year, other than through a general advertisement not aimed at those employees."
+    },
+    {
+     "id": "p8",
+     "text": "Clause 10, return or destruction. Within 10 business days of a written request from the Seller, the Recipient shall return or destroy all Evaluation Material, including copies held in any electronic system or index, and an officer shall confirm the destruction in writing. Copies that must be kept by law or by the Recipient's compliance rules may be retained, but stay subject to this agreement."
+    },
+    {
+     "id": "p9",
+     "text": "Clause 12, term and law. This agreement lasts for 2 years from its date, and clause 6 survives for the same period after the return or destruction of the Evaluation Material. It is governed by English law and the English courts have exclusive jurisdiction. Damages may not be an adequate remedy, and the Seller may seek an injunction for any breach."
+    }
+   ]
+  },
+  {
+   "id": "deal-5104-term-sheet",
+   "title": "Project Tamarisk, offer letter and headline SPA terms",
+   "type": "contract",
+   "group": "deals",
+   "matter": "DEAL-5104",
+   "date": "2026-11-28",
+   "author": "Imogen Ashcombe",
+   "filename": "BCP_DEAL-5104_Offer-Letter-Headline-Terms_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Brackenholt Capital Partners | Deal teams | DEAL-5104 | BCP_DEAL-5104_Offer-Letter-Headline-Terms_v2.pdf Binding offer letter dated 28 November 2026 from Tamarisk Bidco Ltd, a company owned by Brackenholt Capital Partners Fund III, to Pellcroft Holdings Ltd, setting out the headline terms of the share purchase agreement for Pellcroft Cold Chain Ltd. Subject to contract except for the exclusivity paragraph."
+    },
+    {
+     "id": "p2",
+     "text": "Price. The enterprise value is £142.0 million on a locked-box basis with a locked-box date of 30 June 2026. After deducting net debt of £21.4 million at that date, the equity price is £120.6 million. A daily ticker equal to 6 per cent a year on the equity price is added from 1 July 2026 until completion."
+    },
+    {
+     "id": "p3",
+     "text": "Leakage. No value may leave the target group after the locked-box date except permitted leakage of £1.2 million, being a dividend of £0.9 million paid on 15 August 2026 and directors' salaries of £0.3 million. Any other leakage is repaid by the Seller pound for pound, with claims allowed for 9 months after completion."
+    },
+    {
+     "id": "p4",
+     "text": "Exclusivity. The Seller grants exclusivity until 16 January 2027. The parties aim to sign the share purchase agreement by 30 January 2027. The long-stop date for completion is 30 April 2027. During exclusivity the Seller and Quenby Strand shall not solicit, discuss or accept any other offer for the target group, and shall tell the buyer within 2 business days of any approach."
+    },
+    {
+     "id": "p5",
+     "text": "Warranties and insurance. The buyer will take out warranty and indemnity insurance with a limit of £14.2 million, which is 10 per cent of the enterprise value, and a retention of £710,000. The Seller's liability for warranty claims is capped at £1. Tax claims are covered by a tax deed, also insured."
+    },
+    {
+     "id": "p6",
+     "text": "Management. The four senior managers will reinvest £6.5 million of their sale proceeds in Tamarisk Topco Ltd. Leaver terms follow the fund's standard good and bad leaver provisions, with a 4-year vesting period for sweet equity. The chief executive and finance director will sign new service agreements with 12-month notice periods at signing."
+    },
+    {
+     "id": "p7",
+     "text": "Conditions. Completion is conditional only on written confirmation from Harlow & Pine Grocers that it will not use its change-of-control right. No merger control filing is needed. Funding is certain: the equity commitment letter from Fund III and the signed unitranche commitment from Greyhallow Credit Partners are attached."
+    }
+   ]
+  },
+  {
+   "id": "deal-5112-indicative-proposal",
+   "title": "Project Quillon, indicative proposal paper",
+   "type": "memo",
+   "group": "deals",
+   "matter": "DEAL-5112",
+   "class": "mnpi",
+   "date": "2026-11-18",
+   "author": "Alys Morcambe",
+   "filename": "BCP_DEAL-5112_Indicative-Proposal-Paper_v2.pdf",
+   "version": "v2",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Brackenholt Capital Partners | Deal teams | DEAL-5112 | BCP_DEAL-5112_Indicative-Proposal-Paper_v2.pdf Paper on the indicative proposal for Project Quillon, a possible cash offer for all the shares of Vennacott Instruments plc. This paper contains inside information and may be read only by people on the Project Quillon insider list."
+    },
+    {
+     "id": "p2",
+     "text": "Proposal. The deal team proposes an indicative cash price of 212 pence per share. This is a premium of 38 per cent to the undisturbed closing price of 153.6 pence on 8 October 2026, the last business day before the wall-crossing. With 89.4 million shares in issue, the equity value is £189.5 million."
+    },
+    {
+     "id": "p3",
+     "text": "Valuation. Adding net debt of £14.5 million gives an enterprise value of £204.0 million, which is 9.1 times Vennacott's adjusted EBITDA of £22.4 million for the year to 31 August 2026. Listed peers in laboratory instruments trade at 10.5 to 12.0 times EBITDA, but Vennacott's revenue fell 4 per cent last year."
+    },
+    {
+     "id": "p4",
+     "text": "Support. Before any announcement the deal team aims to secure irrevocable undertakings over at least 30 per cent of the shares. The three largest shareholders hold 11.2 per cent, 8.7 per cent and 6.4 per cent, a total of 26.3 per cent. The directors hold a further 2.1 per cent."
+    },
+    {
+     "id": "p5",
+     "text": "Timetable. The indicative proposal will go to the Vennacott board on 15 December 2026. If the board is minded to recommend it, the deal team will ask for 6 weeks of confirmatory due diligence, with a firm offer targeted for 10 February 2027."
+    }
+   ]
+  },
+  {
+   "id": "deal-5112-wall-crossing-record",
+   "title": "Project Quillon, wall-crossing record and insider list",
+   "type": "memo",
+   "group": "deals",
+   "matter": "DEAL-5112",
+   "class": "mnpi",
+   "date": "2026-10-09",
+   "author": "Ruth Penhallow",
+   "filename": "BCP_DEAL-5112_Wall-Crossing-Record_Insider-List_v5.xlsx",
+   "version": "v5",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Brackenholt Capital Partners | Deal teams | DEAL-5112 | BCP_DEAL-5112_Wall-Crossing-Record_Insider-List_v5.xlsx Wall-crossing record and insider list for Project Quillon, a possible offer for Vennacott Instruments plc, a company whose shares are listed in London. Everything about Project Quillon is inside information. Kept by the Compliance Officer, Ruth Penhallow, under section 3 of the information barriers and wall-crossing policy."
+    },
+    {
+     "id": "p2",
+     "text": "Wall-crossing. Corriston Hale & Co, financial adviser to the board of Vennacott Instruments, brought Brackenholt over the wall by telephone at 14:20 on 9 October 2026. The call was recorded. Imogen Ashcombe accepted the wall-crossing for the firm after Compliance approved it at 14:05 the same day. The information given was that the Vennacott board would consider a cash proposal at a premium of more than 35 per cent."
+    },
+    {
+     "id": "p3",
+     "text": "Insider list. Version 5 of the list, dated 2 December 2026, names 6 people at Brackenholt: Imogen Ashcombe, Managing Partner; Ruth Penhallow, Compliance Officer; Dominic Strayle, Partner; Alys Morcambe, Investment Director; Theo Rendle, Vice President; and Hana Kowalczyk, Associate. Each person was added before receiving any information, and each confirmed in writing that they understand the duties that come with it."
+    },
+    {
+     "id": "p4",
+     "text": "Restrictions. Vennacott Instruments plc was added to the firm's restricted list at 14:30 on 9 October 2026. No one at Brackenholt may deal in its shares, including through spread bets, contracts for difference or a family member's account. Project Quillon documents are kept in a separate data room that only people on the insider list can open, and they are excluded from every shared folder and search index used by other staff."
+    },
+    {
+     "id": "p5",
+     "text": "Leak plan. If there is a leak or unusual movement in the share price of 10 per cent or more in a day, Compliance must call Corriston Hale within 30 minutes. The target board may then need to announce the approach, which starts a 28-day period in which Brackenholt must make a firm offer or withdraw."
     }
    ]
   },
@@ -254,31 +254,80 @@
    "title": "Acceptable use of AI tools policy",
    "type": "policy",
    "group": "firm",
-   "date": "2026-10-19",
-   "author": "Sophie Lindqvist",
-   "filename": "CAW_Policy-AI-Acceptable-Use_v2.pdf",
+   "date": "2026-10-14",
+   "author": "Ruth Penhallow",
+   "filename": "BCP_Policy-AI-Acceptable-Use_v2.pdf",
    "version": "v2",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "Calder Ashby Wealth | Firm-wide | All staff | CAW_Policy-AI-Acceptable-Use_v2.pdf This policy sets out how everyone at Calder Ashby Wealth may use artificial intelligence tools in client and firm work. It was approved by the board risk committee on 19 October 2026 and is owned by the Compliance Officer, Sophie Lindqvist. It is reviewed every October, or sooner after an incident."
+     "text": "Brackenholt Capital Partners | Firm-wide | All staff | BCP_Policy-AI-Acceptable-Use_v2.pdf This policy sets out how everyone at Brackenholt Capital Partners may use artificial intelligence tools. It was approved by the management committee on 14 October 2026 and is owned by the Compliance Officer, Ruth Penhallow. It is reviewed every October, or sooner after an incident."
     },
     {
      "id": "p2",
-     "text": "Approved tool. The only AI tool approved for client work is the firm's private assistant, which runs in the firm's own cloud account in the United Kingdom. Client names, holdings, valuations and board papers must never be typed or pasted into public AI tools, online translators or browser plug-ins."
+     "text": "Approved tool. The only AI tool approved for deal, portfolio or investor work is the firm's private assistant, which runs in the firm's own cloud account in the United Kingdom. Evaluation material, portfolio company figures, investor information and anything on the restricted list must never be typed or pasted into public AI tools, online translators or browser plug-ins. Most seller NDAs forbid it, and inside information shared that way could be unlawful disclosure."
     },
     {
      "id": "p3",
-     "text": "Access. The assistant answers only from documents the person asking may already open. Research staff do not receive answers drawn from client accounts, and board papers are limited to people with board access. If the assistant refuses, do not rephrase the request to get round it. Ask Compliance."
+     "text": "Access. The assistant answers only from documents the person asking may already open. Deal data rooms are limited to each deal team, and inside information to people on the insider list. If the assistant refuses, do not rephrase the request to get round it. Ask Compliance."
     },
     {
      "id": "p4",
-     "text": "Advice. The assistant does not give investment advice. Nothing it produces may be sent to a client until an adviser has checked every figure against the cited source. A recommendation still needs a written suitability report. Any instruction the assistant drafts, such as a withdrawal, waits for a named person to approve it."
+     "text": "Approval. Nothing the assistant drafts may be sent to a seller, an investor or a portfolio company until a named person has checked every figure against the cited source and approved it. Answers to investor questionnaires need the Managing Partner's approval."
     },
     {
      "id": "p5",
-     "text": "Records and incidents. Prompts, answers, the documents retrieved and any document blocked are logged and kept for 5 years. The AI Governance Group reviews a sample of 40 logged answers every month. Report a wrong answer sent to a client, or a suspected leak, to the Compliance Officer on the same day. Related file: CAW_Policy-Personal-Account-Dealing_v3.pdf."
+     "text": "Records and incidents. Prompts, answers, the documents retrieved and any document blocked are logged and kept for 7 years. Compliance reviews a sample of 40 logged answers every month. Report a suspected leak to the Compliance Officer within 1 hour."
+    }
+   ]
+  },
+  {
+   "id": "firm-policy-information-barriers",
+   "title": "Information barriers and wall-crossing policy",
+   "type": "policy",
+   "group": "firm",
+   "date": "2026-06-02",
+   "author": "Ruth Penhallow",
+   "filename": "BCP_Policy-Information-Barriers-Wall-Crossing_v4.pdf",
+   "version": "v4",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Brackenholt Capital Partners | Firm-wide | All staff | BCP_Policy-Information-Barriers-Wall-Crossing_v4.pdf This policy explains how Brackenholt Capital Partners keeps deal information and inside information within the people entitled to it. Version 4 was approved by the management committee on 2 June 2026. It is owned by the Compliance Officer, Ruth Penhallow, and applies to every partner, employee, contractor and secondee."
+    },
+    {
+     "id": "p2",
+     "text": "Section 2, what is protected. Deal information is anything received under a non-disclosure agreement with a seller or target. Inside information is precise information about a listed company or its shares that is not public and would be likely to move the share price if it were. A possible offer for a listed company is always inside information."
+    },
+    {
+     "id": "p3",
+     "text": "Section 3, wall-crossing. Only the Compliance Officer, or her deputy when she is absent, may approve bringing a person over the wall. A request is made on the wall-crossing form, and Compliance answers within 2 business hours. The person is added to the insider list before they receive any inside information, and must confirm in writing that they understand their duties."
+    },
+    {
+     "id": "p4",
+     "text": "Section 4, insider lists. Compliance keeps one insider list for each project. Each entry records the person's name, role, the date and time they were added and the reason. Insider lists are kept for 5 years after the project ends."
+    },
+    {
+     "id": "p5",
+     "text": "Section 5, restricted list. A listed company goes on the restricted list as soon as anyone at the firm is brought over the wall about it. No one at the firm may deal in the shares of a restricted company, for themselves or for anyone else, until Compliance removes it."
+    },
+    {
+     "id": "p6",
+     "text": "Section 6, deal data rooms. Each deal has its own data room, open only to the people named on the deal team list given to the seller under the non-disclosure agreement. Staff who are not on a deal must not ask anyone on the deal team about it, and deal team members must not discuss it on shared channels or in open-plan areas."
+    },
+    {
+     "id": "p7",
+     "text": "Section 7, systems and AI. The same lists apply to every firm system, including shared drives, search and the firm's AI assistant. A refusal from the assistant means the person is not on the list. Do not rephrase the question or ask a colleague to run it for you. If you believe you need access, ask Compliance to add you."
+    },
+    {
+     "id": "p8",
+     "text": "Section 8, breaches. Report any suspected breach, leak or unusual share price movement to Compliance within 1 hour. Compliance decides within the same business day whether the firm must notify a seller, a target or the regulator. A breach of this policy is a disciplinary matter."
+    },
+    {
+     "id": "p9",
+     "text": "Section 9, training. Every member of staff completes information barrier training when they join and every year by 31 March. Partners and anyone who has been on an insider list in the past year also attend a 1-hour case study session run by Compliance each autumn. Records of completion are kept for 5 years."
     }
    ]
   },
@@ -287,179 +336,241 @@
    "title": "Personal account dealing policy",
    "type": "policy",
    "group": "firm",
-   "date": "2026-09-14",
-   "author": "Sophie Lindqvist",
-   "filename": "CAW_Policy-Personal-Account-Dealing_v3.pdf",
+   "date": "2026-03-02",
+   "author": "Ruth Penhallow",
+   "filename": "BCP_Policy-Personal-Account-Dealing_v3.pdf",
    "version": "v3",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "Calder Ashby Wealth | Firm-wide | All staff | CAW_Policy-Personal-Account-Dealing_v3.pdf This policy applies to every employee and partner of Calder Ashby Wealth, a wealth manager with offices in Edinburgh and London. It covers any trade in shares, bonds or funds made for yourself, your spouse or partner, or anyone whose investments you control. The policy owner is the Compliance Officer, Sophie Lindqvist, and it is reviewed every September."
+     "text": "Brackenholt Capital Partners | Firm-wide | All staff | BCP_Policy-Personal-Account-Dealing_v3.pdf This policy covers dealing by staff in shares and other investments for their own account or for anyone connected to them, such as a spouse, partner or child under 18. Version 3 took effect on 2 March 2026."
     },
     {
      "id": "p2",
-     "text": "Pre-clearance. You must ask Compliance for clearance before every personal trade, using the dealing request form. Clearance is valid for 24 hours. If you have not dealt by then, you must ask again. Compliance replies to requests received before 3pm on the same working day. Trades in broad index funds do not need clearance."
+     "text": "Pre-clearance. Every trade in a listed share, bond, spread bet or contract for difference needs written pre-clearance from Compliance. Clearance is valid until the end of the next business day. Funds and investment trusts that are widely held, and government bonds, do not need clearance."
     },
     {
      "id": "p3",
-     "text": "Holding period. Any investment bought under this policy must be held for at least 60 days. You must not deal in any security on the restricted list, which Compliance updates every Monday. You must never deal on the basis of information about a client's orders or about a company that has not been made public."
+     "text": "Restricted list. Clearance is always refused for a company on the restricted list, and Compliance will not give a reason. A refusal may itself be sensitive and must not be discussed with anyone. Staff on a deal team may also be refused clearance for shares in a listed competitor, customer or supplier of a company the firm is looking at."
     },
     {
      "id": "p4",
-     "text": "Reporting. Send Compliance a contract note within 7 days of each trade. Each January you must confirm your holdings in writing for the year to 31 December. A breach of this policy is a disciplinary matter and may also have to be reported to the regulator. Related file: CAW_Policy-Suitability_v2.pdf."
+     "text": "Holding period. Investments must be held for at least 30 days after purchase. A loss-making position may be sold earlier with Compliance approval. Short selling is not allowed, and options or other derivatives may not be used to get round the 30-day rule."
+    },
+    {
+     "id": "p5",
+     "text": "Declarations. Staff declare all their holdings when they join and every year by 31 January, and send Compliance copies of contract notes within 5 business days of each trade. Breaches are reported to the management committee and may lead to disciplinary action and the reversal of the trade at the person's own cost."
     }
    ]
   },
   {
-   "id": "firm-policy-suitability",
-   "title": "Suitability and concentration policy",
+   "id": "firm-policy-valuation",
+   "title": "Portfolio valuation policy",
    "type": "policy",
    "group": "firm",
-   "date": "2026-10-01",
-   "author": "Sophie Lindqvist",
-   "filename": "CAW_Policy-Suitability_v2.pdf",
+   "date": "2026-01-20",
+   "author": "Imogen Ashcombe",
+   "filename": "BCP_Policy-Portfolio-Valuation_v5.pdf",
+   "version": "v5",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Brackenholt Capital Partners | Firm-wide | All staff | BCP_Policy-Portfolio-Valuation_v5.pdf This policy sets out how Brackenholt values the companies its funds own, for quarterly reports to investors and for the annual audited accounts. Version 5 was approved by the management committee on 20 January 2026 and follows the international private equity valuation guidelines."
+    },
+    {
+     "id": "p2",
+     "text": "Valuation committee. A valuation committee of 3 people, chaired by the Chief Financial Officer and including one partner not involved in the company, approves every valuation each quarter. Valuations are approved within 15 business days of the quarter end. The deal partner for a company may present but may not vote."
+    },
+    {
+     "id": "p3",
+     "text": "Method. Companies are normally valued on a multiple of last-twelve-month EBITDA, taken from listed peers and recent deals, less a discount of 10 to 25 per cent for size and lack of a market. A company is held at cost for the first 12 months unless something material has changed."
+    },
+    {
+     "id": "p4",
+     "text": "Write-downs. A company is reviewed for a write-down if it breaches a bank covenant, loses a customer worth more than 10 per cent of revenue, or misses budget EBITDA by more than 20 per cent for two quarters in a row."
+    },
+    {
+     "id": "p5",
+     "text": "Audit. The auditor, Ormsby Kell LLP, reviews the year-end valuations and a sample of 3 quarterly valuations each year. Any difference of more than 5 per cent from the auditor's view goes to the valuation committee within 10 business days."
+    }
+   ]
+  },
+  {
+   "id": "firm-procedure-data-room-access",
+   "title": "Deal data room access procedure",
+   "type": "checklist",
+   "group": "firm",
+   "date": "2026-07-15",
+   "author": "Ruth Penhallow",
+   "filename": "BCP_Procedure-Deal-Data-Room-Access_v2.pdf",
    "version": "v2",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "Calder Ashby Wealth | Firm-wide | All staff | CAW_Policy-Suitability_v2.pdf This policy sets the rules that advisers at Calder Ashby Wealth must follow when they recommend investments. It applies from 1 October 2026 to every advised client account. Its purpose is to make sure that each portfolio fits the client's objectives, capacity for loss and risk profile, and that the reasons are written down."
+     "text": "Brackenholt Capital Partners | Firm-wide | All staff | BCP_Procedure-Deal-Data-Room-Access_v2.pdf This procedure sets out how deal teams open, use and close data rooms and how the firm keeps to its non-disclosure agreements with sellers. Version 2 took effect on 15 July 2026. It sits under section 6 of the information barriers and wall-crossing policy."
     },
     {
      "id": "p2",
-     "text": "Suitability reports. A written suitability report must be sent to the client before any recommended transaction is carried out. Each client must have a full review at least once every 12 months. The review must confirm the risk profile, which the firm scores from 1, the most cautious, to 7, the most adventurous."
+     "text": "Step 1, register the NDA. Every signed non-disclosure agreement is logged in the NDA register within 1 business day of signature, with the seller, the date, the length of any no-contact and non-solicitation periods, and any clause that limits the tools used to process evaluation material."
     },
     {
      "id": "p3",
-     "text": "Concentration. No single directly held share may make up more than 10 per cent of a client's portfolio. No single fund may make up more than 15 per cent. An exception needs a written reason from the adviser and sign-off from Compliance, and it must be reviewed every 6 months."
+     "text": "Step 2, name the deal team. The deal partner sends Compliance the deal team list on the day the NDA is signed. Compliance gives data room and firm system access only to the people on that list. Adding a person later needs the deal partner's approval and, where the NDA requires it, written notice to the seller's adviser first."
     },
     {
      "id": "p4",
-     "text": "Withdrawals. A withdrawal of more than £50,000 from an advised account needs a second adviser to check the tax position and the effect on the client's plan before the instruction is placed. The check must be recorded on the client file within 2 working days of the request."
+     "text": "Step 3, work inside firm systems. Evaluation material stays in the seller's virtual data room and in firm systems. It must not be copied to personal email, personal devices or public AI tools. Downloads are watermarked with the user's name, and printing is switched off for documents marked highly confidential."
     },
     {
      "id": "p5",
-     "text": "Vulnerable clients. An adviser who sees signs of vulnerability, such as bereavement, poor health or confusion, must add the vulnerable client flag to the account on the same day. Flagged clients are offered a meeting with a second member of staff present, and no transaction is rushed. Related file: CAW_Schedule-Fees_v1.docx."
+     "text": "Step 4, close the data room. If the firm withdraws or loses a deal, the deal team closes its access within 2 business days. Evaluation material is destroyed within 10 business days, including copies held in firm search indexes, and Compliance signs a destruction certificate for the seller."
     }
    ]
   },
   {
-   "id": "firm-schedule-fees",
-   "title": "Client fee schedule for 2026 to 2027",
+   "id": "ir-fund3-ai-ddq-responses",
+   "title": "Fund III, answers to an investor's AI due diligence questions",
    "type": "memo",
-   "group": "firm",
-   "date": "2026-04-01",
-   "author": "James Calder",
-   "filename": "CAW_Schedule-Fees_v1.docx",
+   "group": "ir",
+   "matter": "IR-FUND3",
+   "date": "2026-11-30",
+   "author": "Ruth Penhallow",
+   "filename": "BCP_IR-FUND3_AI-DDQ-Responses_Aldermoor_v1.docx",
    "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "Calder Ashby Wealth | Firm-wide | All staff | CAW_Schedule-Fees_v1.docx This is the published fee schedule of Calder Ashby Wealth for the year from 1 April 2026. It is given to every client at onboarding and is open to all staff. Fees are charged quarterly in arrears, based on the value of the portfolio on the last working day of each quarter."
+     "text": "Brackenholt Capital Partners | Investor relations | IR-FUND3 | BCP_IR-FUND3_AI-DDQ-Responses_Aldermoor_v1.docx Draft answers to the AI section of the operational due diligence questionnaire from the Aldermoor County Pension Fund, an investor in Fund III. The section has 13 questions. Answers are due on 12 December 2026 and must be approved by Imogen Ashcombe before they are sent."
     },
     {
      "id": "p2",
-     "text": "Annual management fee. The fee is 1.10 per cent a year on the first £500,000 of a portfolio, 0.85 per cent on the part between £500,000 and £2 million, and 0.60 per cent on the part above £2 million. Accounts belonging to one household are added together when the tiers are applied."
+     "text": "Where it runs. The firm's AI assistant runs on open-weight models inside a cloud account that the firm controls, in a London data centre region. No prompt, document or answer is sent to an outside AI provider, and the models are not trained on firm data."
     },
     {
      "id": "p3",
-     "text": "Other charges. There is no charge for dealing in funds. Dealing in individual shares costs £18 per trade. Fund managers' own charges are paid from the funds and are shown separately in each annual statement. A transfer out to another manager is free of charge."
+     "text": "Who sees what. The assistant answers only from documents the person asking may already open. Deal data rooms follow the deal team list kept under each seller's non-disclosure agreement, and inside information follows the insider list. When someone asks about a deal they are not on, the assistant refuses and the refusal is logged."
     },
     {
      "id": "p4",
-     "text": "Minimum. The minimum portfolio for the advised service is £250,000. The initial financial planning report costs £1,500, which is refunded against the first year's fee if the client invests. Fee changes are notified to clients in writing at least 60 days before they take effect. Related file: CAW_Policy-Personal-Account-Dealing_v3.pdf."
+     "text": "Records. Every question, answer, cited source and refusal is logged with the user's name and time and kept for 7 years. Compliance reviews a sample of 40 logged answers each month. Any refused question that looks like an attempt to reach a walled deal is raised with the person's manager."
+    },
+    {
+     "id": "p5",
+     "text": "Testing. Accuracy is tested every month against 30 questions with known answers drawn from firm documents. Attempts to get round the access rules are tested every quarter, and the results go to the management committee. The latest test pack, with the questions, the answers and the sources cited, can be shared with investors under the confidentiality terms of the fund."
     }
    ]
   },
   {
-   "id": "res-fund-review-corrie-glen",
-   "title": "Fund review of Corrie Glen Global Equity Fund",
-   "type": "memo",
-   "group": "res",
-   "matter": "RES-FUNDS",
-   "date": "2026-11-12",
-   "author": "Tom Reyes",
-   "filename": "CAW_RES-FUNDS_Fund-Review-Corrie-Glen_v1.docx",
+   "id": "ir-fund3-lp-report-q3-2026",
+   "title": "Fund III quarterly report to investors, Q3 2026",
+   "type": "report",
+   "group": "ir",
+   "matter": "IR-FUND3",
+   "date": "2026-11-14",
+   "author": "Ruth Penhallow",
+   "filename": "BCP_IR-FUND3_Quarterly-Report_Q3-2026_final.pdf",
+   "version": "final",
+   "label": "SYNTHETIC DEMO DATA",
+   "paragraphs": [
+    {
+     "id": "p1",
+     "text": "Brackenholt Capital Partners | Investor relations | IR-FUND3 | BCP_IR-FUND3_Quarterly-Report_Q3-2026_final.pdf Quarterly report to the investors in Brackenholt Capital Partners Fund III for the quarter to 30 September 2026, sent on 14 November 2026. Confidential to the fund's 31 investors under the limited partnership agreement."
+    },
+    {
+     "id": "p2",
+     "text": "Fund summary. Fund III closed in 2023 with commitments of £850 million. At 30 September 2026, 58 per cent of commitments had been drawn, the fund held 7 companies and the net asset value was £612 million. Undrawn commitments were £357 million, of which £60 million is reserved for fees and follow-on investment in existing companies."
+    },
+    {
+     "id": "p3",
+     "text": "Performance. Gross multiple of invested capital was 1.6 times. Net of fees and carried interest, the fund's value to paid-in capital was 1.38 times and its distributions to paid-in capital were 0.21 times. The net IRR since the first close was 14.2 per cent."
+    },
+    {
+     "id": "p4",
+     "text": "Companies. Fernmoor Dental Group was valued at 1.9 times cost, using 11.5 times last-twelve-month EBITDA less a 15 per cent discount to listed peers. One company, a packaging business, was written down by £8.3 million to 0.7 times cost after losing its second-largest customer."
+    },
+    {
+     "id": "p5",
+     "text": "Activity. The fund made one partial realisation in the quarter, returning £34.0 million to investors on 12 August 2026. The next capital call, of about £45 million, is expected in the first quarter of 2027. Investors will receive at least 10 business days' notice of each call, as the limited partnership agreement requires."
+    },
+    {
+     "id": "p6",
+     "text": "Fees. The management fee for the quarter was £3.7 million, 1.75 per cent a year on commitments. Transaction fees received from portfolio companies were offset 100 per cent against the management fee. No fees were waived in the quarter, and fund expenses were £0.4 million."
+    }
+   ]
+  },
+  {
+   "id": "port-6201-board-report-q3-2026",
+   "title": "Fernmoor Dental Group, board report for Q3 2026",
+   "type": "report",
+   "group": "ops",
+   "matter": "PORT-6201",
+   "date": "2026-10-22",
+   "author": "Owen Tresidder",
+   "filename": "BCP_PORT-6201_Board-Report_Q3-2026_v1.pdf",
    "version": "v1",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "Calder Ashby Wealth | Research | RES-FUNDS | CAW_RES-FUNDS_Fund-Review-Corrie-Glen_v1.docx This is the research team's review of the Corrie Glen Global Equity Fund, a fund on the firm's approved list. The review was prompted by a change of manager. It was prepared by Tom Reyes and approved by Evander Skelwith on 12 November 2026."
+     "text": "Brackenholt Capital Partners | Portfolio operations | PORT-6201 | BCP_PORT-6201_Board-Report_Q3-2026_v1.pdf Board report for Fernmoor Dental Group Ltd for the quarter to 30 September 2026, prepared by the portfolio operations team for the board meeting on 29 October 2026. Fernmoor is a Fund III investment, bought in March 2024."
     },
     {
      "id": "p2",
-     "text": "Facts. The fund has assets of £2.3 billion and an ongoing charge of 0.68 per cent a year. It holds 47 companies. The lead manager for 9 years, Isadora Wrenthorpe, stepped down on 1 October 2026 and was replaced by her deputy, Lucan Abberley."
+     "text": "Trading. Revenue for the nine months to 30 September 2026 was £71.3 million, 11 per cent ahead of the same period in 2025. EBITDA for the last twelve months was £19.6 million, against a budget of £20.4 million. The group had 64 practices at 30 September 2026, after buying 3 practices in the quarter."
     },
     {
      "id": "p3",
-     "text": "Assessment. Performance over 5 years is in the top quarter of comparable funds, but that record belongs to the former manager. The new manager has run money alone for only 2 years. The process and the team of 6 analysts are unchanged, which gives some comfort."
+     "text": "Debt. Net debt at 30 September 2026 was £88.2 million, so leverage was 4.5 times last-twelve-month EBITDA. The bank covenant is 6.25 times, which leaves headroom of 28 per cent. The next covenant test date is 31 December 2026. Cash at 30 September 2026 was £9.8 million, with £18 million undrawn on the revolving facility."
     },
     {
      "id": "p4",
-     "text": "Rating. The rating is changed from Buy to Hold. Advisers should not add new money to the fund but need not sell existing holdings. The team will meet the new manager on 3 February 2027 and review the rating again within 6 months of the manager change."
+     "text": "Clinicians. There were 37 vacancies for associate dentists at the end of the quarter, up from 29 at 30 June. Seven practices closed some NHS sessions because of vacancies. Recruitment from overseas added 9 dentists in the quarter, each with a 2-year retention bonus of £8,000."
+    },
+    {
+     "id": "p5",
+     "text": "Mix. Private treatment was 58 per cent of revenue in the quarter, up from 54 per cent a year earlier. The membership plan reached 41,300 patients paying an average of £17.40 a month. Practices that joined the plan in 2025 grew private revenue by 19 per cent in the quarter."
+    },
+    {
+     "id": "p6",
+     "text": "Actions. The board is asked to approve the purchase of 2 practices in Shropshire for a total of £4.6 million, at 5.4 times EBITDA, and to note a delay of 3 months to the new practice management system, now due in March 2027."
     }
    ]
   },
   {
-   "id": "res-model-portfolio-balanced",
-   "title": "Balanced model portfolio specification",
+   "id": "port-6201-value-creation-plan",
+   "title": "Fernmoor Dental Group, value creation plan",
    "type": "memo",
-   "group": "res",
-   "matter": "RES-HOUSE",
-   "date": "2026-12-02",
-   "author": "Evander Skelwith",
-   "filename": "CAW_RES-HOUSE_Model-Portfolio-Balanced_v1.docx",
-   "version": "v1",
+   "group": "ops",
+   "matter": "PORT-6201",
+   "date": "2026-06-30",
+   "author": "Owen Tresidder",
+   "filename": "BCP_PORT-6201_Value-Creation-Plan_2026-2028_v2.pdf",
+   "version": "v2",
    "label": "SYNTHETIC DEMO DATA",
    "paragraphs": [
     {
      "id": "p1",
-     "text": "Calder Ashby Wealth | Research | RES-HOUSE | CAW_RES-HOUSE_Model-Portfolio-Balanced_v1.docx This document specifies the balanced model portfolio of Calder Ashby Wealth, which is designed for clients with a risk profile of 4 on the firm's scale. It takes effect on 2 December 2026 and replaces the version dated 3 September 2026. Advisers should move client portfolios to the new weights by 29 January 2027."
+     "text": "Brackenholt Capital Partners | Portfolio operations | PORT-6201 | BCP_PORT-6201_Value-Creation-Plan_2026-2028_v2.pdf Value creation plan for Fernmoor Dental Group for 2026 to 2028, agreed by the Fernmoor board on 30 June 2026. Owned by the portfolio operations team, which reports progress to the Fernmoor board every quarter."
     },
     {
      "id": "p2",
-     "text": "Target weights. Equities 52 per cent. Bonds 30 per cent. Alternatives, including infrastructure and property funds, 10 per cent. Cash 8 per cent. The equity part is split 40 per cent United Kingdom, 35 per cent other developed markets and 25 per cent global funds."
+     "text": "Buy and build. The plan is to grow from 61 practices at 30 June 2026 to 90 practices by 31 December 2028 by buying 29 practices at an average price of 5.5 times EBITDA. An acquisition facility of £40 million is available for this, of which £12.6 million had been drawn by 30 June 2026."
     },
     {
      "id": "p3",
-     "text": "Rebalancing. A portfolio is rebalanced when any asset class drifts more than 5 percentage points from its target weight. The research team runs the drift report on the first working day of each month and sends advisers a list of accounts that need attention."
+     "text": "Procurement. A single buying contract for dental materials and laboratory work across all practices is expected to save £1.9 million a year from 2027. The contract with the main dental supplier was re-tendered in May 2026. Savings are tracked monthly by the portfolio operations team against the 2025 cost base of each practice."
     },
     {
      "id": "p4",
-     "text": "Fund limits. The model holds between 14 and 18 funds. No fund may exceed 15 per cent of the model. Every fund must appear on the approved list, and a fund rated Sell must be removed from client portfolios within 30 days of the rating change. Related file: CAW_RES-HOUSE_Note-View-Q1-2027_v1.docx."
-    }
-   ]
-  },
-  {
-   "id": "res-note-house-view-q1-2027",
-   "title": "House view for the first quarter of 2027",
-   "type": "memo",
-   "group": "res",
-   "matter": "RES-HOUSE",
-   "date": "2026-12-01",
-   "author": "Evander Skelwith",
-   "filename": "CAW_RES-HOUSE_Note-View-Q1-2027_v1.docx",
-   "version": "v1",
-   "label": "SYNTHETIC DEMO DATA",
-   "paragraphs": [
-    {
-     "id": "p1",
-     "text": "Calder Ashby Wealth | Research | RES-HOUSE | CAW_RES-HOUSE_Note-View-Q1-2027_v1.docx This note sets out the investment committee's house view for the first quarter of 2027. It was agreed at the committee meeting on 26 November 2026 and is written by the Head of Research, Evander Skelwith. It guides the model portfolios and is for advisers and the research team. It contains opinions and is not a forecast."
+     "text": "Private mix. The target is for private treatment to reach 65 per cent of revenue by the end of 2028, mainly through the membership plan and through orthodontic aligners, which are offered in 22 practices today and are planned for 45."
     },
     {
-     "id": "p2",
-     "text": "Equities. The committee has reduced the equity weight in the balanced model from 55 per cent to 52 per cent. It sees company valuations in the largest overseas market as stretched. Within equities it prefers companies in the United Kingdom and Europe with steady dividends."
-    },
-    {
-     "id": "p3",
-     "text": "Bonds. The committee has moved to an overweight position in gilts with 5 to 10 years to maturity. Its central assumption is that the base rate will fall to 3.25 per cent by the end of 2027. Bond weight in the balanced model rises from 27 per cent to 30 per cent."
-    },
-    {
-     "id": "p4",
-     "text": "Risks. The main risks to this view are a rise in inflation above 4 per cent and a sharp fall in sterling. The committee will review the view at its next meeting on 14 January 2027, or sooner if the main share index falls by more than 10 per cent from its level on 26 November 2026. Related file: CAW_RES-HOUSE_Model-Portfolio-Balanced_v1.docx."
+     "id": "p5",
+     "text": "Exit. The plan targets EBITDA of £32.0 million in 2028. At an exit multiple of 11 times EBITDA, the plan returns 2.8 times Fund III's investment of £96.0 million. The earliest planned exit window is the second half of 2028."
     }
    ]
   }

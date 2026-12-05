@@ -1,30 +1,30 @@
 {
  "label": "SYNTHETIC DEMO DATA",
  "firm": {
-  "name": "Calder Ashby Wealth",
-  "staff": 140,
-  "city": "Edinburgh and London",
-  "type": "Wealth manager",
-  "profile": "An independent wealth manager with about £2.1bn under advice for families, trusts and charities.",
-  "address": "27 Corrie Wynd, Edinburgh EH2, and 5 Saddlers Passage, London EC2",
-  "monogram": "CA"
+  "name": "Brackenholt Capital Partners",
+  "staff": 46,
+  "city": "London",
+  "type": "Mid-market private equity firm",
+  "profile": "A London private equity firm that buys UK businesses worth £50m to £250m, with £1.4bn raised across three funds.",
+  "address": "4 Tenter Ground Yard, London EC2",
+  "monogram": "BC"
  },
  "labels": {
-  "matter": "Client account",
+  "matter": "Deal",
   "group": "Team"
  },
  "groups": [
   {
-   "id": "adv",
-   "name": "Advisory"
+   "id": "deals",
+   "name": "Deal teams"
   },
   {
-   "id": "res",
-   "name": "Research"
+   "id": "ops",
+   "name": "Portfolio operations"
   },
   {
-   "id": "exec",
-   "name": "Board and executive"
+   "id": "ir",
+   "name": "Investor relations"
   },
   {
    "id": "firm",
@@ -33,89 +33,94 @@
  ],
  "classes": [
   {
-   "id": "holdings",
-   "name": "Client holdings"
-  },
-  {
-   "id": "board",
-   "name": "Board papers"
+   "id": "mnpi",
+   "name": "Inside information"
   }
  ],
  "matters": [
   {
-   "id": "ACC-4471",
-   "name": "Marrowfield Family Trust",
-   "group": "adv",
-   "client": "Marrowfield Family Trust",
-   "summary": "Advised trust portfolio with regular withdrawals for two beneficiaries."
+   "id": "DEAL-5104",
+   "name": "Project Tamarisk",
+   "group": "deals",
+   "client": "Pellcroft Cold Chain Ltd",
+   "summary": "Proposed purchase of Pellcroft Cold Chain Ltd for £142 million. Its data room is open only to the named deal team."
   },
   {
-   "id": "ACC-4502",
-   "name": "Mr Barnaby Thrupp",
-   "group": "adv",
-   "client": "Mr Barnaby Thrupp",
-   "summary": "Pension and savings account with a concentrated holding in one share."
+   "id": "DEAL-5112",
+   "name": "Project Quillon",
+   "group": "deals",
+   "client": "Vennacott Instruments plc",
+   "summary": "Possible take-private of a listed company. Inside information, open only to people brought over the wall."
   },
   {
-   "id": "RES-HOUSE",
-   "name": "House view and model portfolios",
-   "group": "res",
+   "id": "PORT-6201",
+   "name": "Fernmoor Dental Group",
+   "group": "ops",
+   "client": "Fernmoor Dental Group Ltd",
+   "summary": "Fund III portfolio company with 64 dental practices, owned since March 2024."
+  },
+  {
+   "id": "IR-FUND3",
+   "name": "LP reporting for Fund III",
+   "group": "ir",
    "client": "Internal",
-   "summary": "Investment committee view and the model portfolio specifications."
-  },
-  {
-   "id": "RES-FUNDS",
-   "name": "Fund research",
-   "group": "res",
-   "client": "Internal",
-   "summary": "Reviews of funds on the approved list."
-  },
-  {
-   "id": "EXEC-BOARD",
-   "name": "Board papers",
-   "group": "exec",
-   "client": "Internal",
-   "summary": "Board packs and minutes, restricted to directors."
+   "summary": "Quarterly reports and due diligence answers for the investors in Fund III.",
+   "aliases": [
+    "Aldermoor",
+    "investor report",
+    "quarterly report to investors",
+    "LP report"
+   ]
   }
  ],
  "users": [
   {
-   "id": "director",
-   "role": "Investment Director",
-   "group_label": "Board access",
-   "name": "James Calder",
+   "id": "managing-partner",
+   "role": "Managing Partner",
+   "group_label": "All teams and deals",
+   "name": "Imogen Ashcombe",
    "groups": [
-    "adv",
-    "res",
-    "exec"
+    "deals",
+    "ops",
+    "ir"
    ],
    "matters": [],
    "classes": [
-    "holdings",
-    "board"
+    "mnpi"
    ]
+  },
+  {
+   "id": "associate",
+   "role": "Associate",
+   "group_label": "Project Tamarisk deal team",
+   "name": "Felix Okonjo",
+   "groups": [],
+   "matters": [
+    "DEAL-5104"
+   ],
+   "classes": []
   },
   {
    "id": "compliance",
    "role": "Compliance Officer",
-   "group_label": "Advisory and research",
-   "name": "Sophie Lindqvist",
+   "group_label": "Deals and investor reporting",
+   "name": "Ruth Penhallow",
    "groups": [
-    "adv",
-    "res"
+    "deals",
+    "ir"
    ],
    "matters": [],
    "classes": [
-    "holdings"
+    "mnpi"
    ]
   },
   {
    "id": "analyst",
-   "role": "Junior Analyst",
-   "group_label": "Research",
-   "name": "Tom Reyes",
+   "role": "Analyst",
+   "group_label": "Portfolio operations",
+   "name": "Owen Tresidder",
    "groups": [
-    "res"
+    "ops"
    ],
    "matters": [],
    "classes": []
@@ -123,11 +128,10 @@
  ],
  "access_rules": {
   "rule": "allowed(user, doc) is true when doc.group == 'firm' OR doc.group in user.groups OR doc.matter in user.matters; and when the doc has a class, that class must also be in user.classes.",
-  "refusal_text": "You don't have access to that client account.",
-  "refusal": "You don't have access to that client account."
+  "refusal_text": "You don't have access to that deal.",
+  "refusal": "You don't have access to that deal."
  },
  "class_labels": {
-  "holdings": "client holdings",
-  "board": "board papers"
+  "mnpi": "inside information"
  }
 }
