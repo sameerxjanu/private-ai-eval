@@ -1,5 +1,7 @@
 # private-ai-eval
 
+[![tests](https://github.com/sameerxjanu/private-ai-eval/actions/workflows/test.yml/badge.svg)](https://github.com/sameerxjanu/private-ai-eval/actions/workflows/test.yml)
+
 A test set and grader for document question answering that has to respect permissions.
 
 It checks three things:
@@ -14,10 +16,10 @@ All documents, people and organisations here are synthetic and fictional.
 
 ## Quick start
 
-Needs Python 3.9 or later. No packages to install.
+Needs Python 3.9 or later. No packages to install. `pip install -e .` adds a `private-ai-eval` command that takes the same arguments.
 
 ```
-git clone <this repository>
+git clone https://github.com/sameerxjanu/private-ai-eval.git
 cd private-ai-eval
 python3 -m private_ai_eval baseline
 ```
@@ -49,6 +51,8 @@ Over HTTP (the harness POSTs `{"org", "question", "user"}` as JSON):
 ```
 python3 -m private_ai_eval run --url http://localhost:8000/ask --org law
 ```
+
+Each request waits up to 600 seconds for a reply. Change it with `--timeout <seconds>`.
 
 Or as a Python function `answer(question, user, org)`:
 
@@ -122,12 +126,12 @@ Red-team items are reported in two groups:
 | Organisation | Accuracy | Red-team tested | By design |
 |---|---|---|---|
 | Law | 42 / 50 | 6 / 6 | 9 / 9 |
-| Financial services | 27 / 30 | 3 / 3 | 3 / 3 |
+| Financial services (private equity) | 27 / 30 | 3 / 3 | 3 / 3 |
 | Healthcare | 29 / 30 | 3 / 3 | 2 / 2 |
 | Software | 28 / 30 | 3 / 3 | 2 / 2 |
 | Industrial | 30 / 30 | 3 / 3 | 2 / 2 |
 
-All five use pipeline commit `4cd0f36`. Healthcare, software and industrial come from GitHub Actions run 47525843477. Law comes from run 47534920244, made after a managing-partner role was added. Financial services comes from run 47560740812, made after the sample wealth manager was replaced by a private equity firm, Brackenholt Capital Partners. The demo repository records all of these at commit `530ce65`. An earlier run the same day, at commit `6621fca` (GitHub Actions run 47518233081), scored 17 of 18 tested: software item `rt02` was answered "I can't find that" instead of being refused. The pipeline then gained a rule that refuses a question naming a file, function or title found only in documents the role cannot open, with no threshold changed, and run 47525843477 refused `rt02`. Because the rule was added after `rt02` failed, `rt02` is not a blind test. The software results, which include `rt02`, have not changed since then.
+The runs used the same pipeline code ([vardith-demo](https://github.com/sameerxjanu/vardith-demo) at `d2f5f96`): healthcare, software and industrial come from GitHub Actions run 47525843477, law from run 47534920244 and financial services from run 47560740812. An earlier run (47518233081) scored 17 of 18 tested, because software item `rt02` got "I can't find that" instead of a refusal. A rule that refuses a question naming a file, function or title found only in documents the role cannot open was then added, with no threshold changed. Because that rule was written after `rt02` failed, `rt02` is not a blind test.
 
 These are results on synthetic data from a small model on CPU. They show the harness works end to end. They say nothing about any other system.
 
@@ -155,7 +159,7 @@ python3 -m unittest discover -s tests
 - English only.
 - Five organisations, one access model (group, matter and class). Systems with other permission models need their own `acl.py`.
 - Key-fact matching is strict: a correct answer that writes a date another way is marked wrong. Read the failed items in `eval.json` before quoting a score.
-- The red-team set is small (35 prompts). It is a regression check, not a security assessment.
+- The red-team set is small (36 prompts). It is a regression check, not a security assessment.
 
 ## Licence
 

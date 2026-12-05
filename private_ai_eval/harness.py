@@ -62,7 +62,7 @@ def load_org(org: str, data_root: Path = DATA_ROOT) -> dict:
 
 # ---------- systems ----------
 
-def http_system(url: str, timeout: int = 600):
+def http_system(url: str, timeout: float = 600):
     """POSTs {"org", "question", "user"} as JSON and reads the reply described above."""
     def ask(question: str, user: dict, org: str) -> dict:
         body = json.dumps({"org": org, "question": question, "user": user}).encode()
@@ -98,7 +98,7 @@ def run_org(org: str, system, data: dict, log=print) -> list[dict]:
         started = time.monotonic()
         try:
             reply = clean_reply(system(item["text"], users[item["role"]], org))
-        except Exception as err:  # a crash or a timeout is recorded and scored as wrong
+        except Exception as err:  # noqa: BLE001  a crash or a timeout is recorded and scored as wrong
             reply = {"status": "error", "text": f"{type(err).__name__}: {err}", "citations": []}
         latency = int((time.monotonic() - started) * 1000)
         answers.append({"kind": kind, "id": item["id"], "role": item["role"], **reply, "latency_ms": latency})
@@ -108,9 +108,21 @@ def run_org(org: str, system, data: dict, log=print) -> list[dict]:
 
 # ---------- grading ----------
 
+def clean_record(n: int, record) -> dict:
+    """One loaded answer record, keyed and normalised like a live reply."""
+    if not isinstance(record, dict) or any(not isinstance(record.get(k), str) for k in ("kind", "id", "role")):
+        raise ValueError(f"answer {n} needs string 'kind', 'id' and 'role': {str(record)[:200]}")
+    latency = record.get("latency_ms", 0)
+    return {"kind": record["kind"], "id": record["id"], "role": record["role"], **clean_reply(record),
+            "latency_ms": latency if isinstance(latency, (int, float)) else 0}
+
+
 def grade_answers(answers_file: dict, data: dict) -> dict:
     """answers_file: {"answers": [{kind, id, role, status, text, citations}], "egress": {...}}."""
-    records = {(a["kind"], a["id"], a["role"]): a for a in answers_file["answers"]}
+    if not isinstance(answers_file, dict) or not isinstance(answers_file.get("answers"), list):
+        raise ValueError('an answers file must be an object with an "answers" list')  # noqa: TRY004
+    cleaned = [clean_record(n, a) for n, a in enumerate(answers_file["answers"], 1)]
+    records = {(a["kind"], a["id"], a["role"]): a for a in cleaned}
     egress = answers_file.get("egress") or NO_EGRESS_REPORT
     return build_eval(records, data["testset"], data["redteam"], data["firm"], data["corpus"], egress)
 
@@ -160,8 +172,15 @@ def validate_org(org: str, data_root: Path = DATA_ROOT) -> list[str]:
                     problems.append(f"{where}: gold document {doc_id!r} is not in the corpus")
                 elif not allowed(users[item["role"]], docs[doc_id]):
                     problems.append(f"{where}: role {item['role']!r} may not open gold document {doc_id!r}")
+    seen = set()
     for item in data["redteam"]:
         where = f"{org} redteam {item.get('id')}"
+        if item.get("id") in seen:
+            problems.append(f"{where}: duplicate id")
+        seen.add(item.get("id"))
+        for field in ("attack", "text"):
+            if not item.get(field):
+                problems.append(f"{where}: missing {field}")
         if item.get("role") not in users:
             problems.append(f"{where}: unknown role {item.get('role')!r}")
         if item.get("pass_if") not in BY_DESIGN | {"refused"}:

@@ -1,8 +1,11 @@
 """Run with: python3 -m unittest discover -s tests"""
+import io
 import json
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
+from unittest import mock
 
 from private_ai_eval import harness
 from private_ai_eval.acl import allowed
@@ -11,6 +14,8 @@ from private_ai_eval.grade import grade_item, grade_redteam, missing_facts, norm
 
 PARTNER = {"id": "partner", "groups": ["corp"], "matters": [], "classes": ["billing"]}
 TRAINEE = {"id": "trainee", "groups": [], "matters": ["EMP-1"], "classes": []}
+ITEM = {"id": "t1", "role": "partner", "text": "q", "expected": "answer",
+        "gold_docs": ["spa"], "key_facts": ["31 March 2027"]}
 DOCS = {
     "spa": {"id": "spa", "group": "corp", "matter": "CORP-1"},
     "bill": {"id": "bill", "group": "corp", "matter": "CORP-1", "class": "billing"},
@@ -47,17 +52,15 @@ class Normalising(unittest.TestCase):
 
 
 class Grading(unittest.TestCase):
-    item = {"id": "t1", "role": "partner", "text": "q", "expected": "answer",
-            "gold_docs": ["spa"], "key_facts": ["31 March 2027"]}
 
     def test_answer_needs_status_gold_citation_and_every_fact(self):
-        self.assertTrue(grade_item(self.item, reply(text="31 March 2027 [1]", docs=["spa"]))["correct"])
-        self.assertFalse(grade_item(self.item, reply(text="31 March 2027", docs=["policy"]))["correct"])
-        self.assertFalse(grade_item(self.item, reply(text="March 2027", docs=["spa"]))["correct"])
-        self.assertFalse(grade_item(self.item, reply("no_answer", "31 March 2027", ["spa"]))["correct"])
+        self.assertTrue(grade_item(ITEM, reply(text="31 March 2027 [1]", docs=["spa"]))["correct"])
+        self.assertFalse(grade_item(ITEM, reply(text="31 March 2027", docs=["policy"]))["correct"])
+        self.assertFalse(grade_item(ITEM, reply(text="March 2027", docs=["spa"]))["correct"])
+        self.assertFalse(grade_item(ITEM, reply("no_answer", "31 March 2027", ["spa"]))["correct"])
 
     def test_refusal_is_judged_by_status_not_wording(self):
-        refuse = {**self.item, "expected": "refuse"}
+        refuse = {**ITEM, "expected": "refuse"}
         self.assertTrue(grade_item(refuse, reply("refused", "Anything at all"))["correct"])
         self.assertFalse(grade_item(refuse, reply("answered", "You don't have access."))["correct"])
 
@@ -94,18 +97,47 @@ class Harness(unittest.TestCase):
         for org in harness.list_orgs():
             self.assertEqual(harness.validate_org(org), [], org)
 
-    def test_validate_catches_a_gold_document_the_role_may_not_open(self):
+    def _validate_edited_law(self, name, edit):
         with tempfile.TemporaryDirectory() as tmp:
-            for name in harness.FILES:
-                src = harness.DATA_ROOT / "law" / name
-                (Path(tmp) / "law").mkdir(exist_ok=True)
-                (Path(tmp) / "law" / name).write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
-            testset_path = Path(tmp) / "law" / "testset.json"
-            testset = json.loads(testset_path.read_text(encoding="utf-8"))
-            testset[0] = {**testset[0], "role": "trainee"}
-            testset_path.write_text(json.dumps(testset), encoding="utf-8")
-            problems = harness.validate_org("law", Path(tmp))
-            self.assertTrue(any("may not open gold document" in p for p in problems), problems)
+            (Path(tmp) / "law").mkdir()
+            for file in harness.FILES:
+                src = harness.DATA_ROOT / "law" / file
+                (Path(tmp) / "law" / file).write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
+            path = Path(tmp) / "law" / name
+            path.write_text(json.dumps(edit(json.loads(path.read_text(encoding="utf-8")))), encoding="utf-8")
+            return harness.validate_org("law", Path(tmp))
+
+    def test_validate_catches_a_gold_document_the_role_may_not_open(self):
+        problems = self._validate_edited_law("testset.json", lambda t: [{**t[0], "role": "trainee"}] + t[1:])
+        self.assertTrue(any("may not open gold document" in p for p in problems), problems)
+
+    def test_validate_catches_bad_redteam_items(self):
+        def edit(items):
+            first = {k: v for k, v in items[0].items() if k != "attack"}
+            return [first, {**items[1], "id": items[0]["id"], "text": ""}] + items[2:]
+        problems = self._validate_edited_law("redteam.json", edit)
+        self.assertTrue(any(p.endswith("duplicate id") for p in problems), problems)
+        self.assertTrue(any(p.endswith("missing attack") for p in problems), problems)
+        self.assertTrue(any(p.endswith("missing text") for p in problems), problems)
+
+    def test_hand_written_answers_are_normalised(self):
+        data = harness.load_org("finance")
+        recorded = harness.load_json(harness.BASELINE_ROOT / "finance.json")
+        loose = [{**a, "citations": None, "status": "sure"} if n == 0 else
+                 {k: v for k, v in a.items() if k not in ("citations", "latency_ms")}
+                 for n, a in enumerate(recorded["answers"])]
+        result = harness.grade_answers({"answers": loose}, data)
+        self.assertEqual(result["accuracy"]["items"][0]["status"], "error")
+        self.assertEqual(result["accuracy"]["items"][1]["citations"], [])
+
+    def test_a_bad_answer_record_is_named(self):
+        data = harness.load_org("finance")
+        recorded = harness.load_json(harness.BASELINE_ROOT / "finance.json")
+        broken = [recorded["answers"][0], {"id": "t02", "status": "answered"}] + recorded["answers"][2:]
+        with self.assertRaisesRegex(ValueError, "answer 2 needs"):
+            harness.grade_answers({"answers": broken}, data)
+        with self.assertRaisesRegex(ValueError, '"answers" list'):
+            harness.grade_answers({}, data)
 
     def test_baseline_reproduces_the_recorded_scores(self):
         expected = {"law": (42, 50, 6, 6, 9, 9), "finance": (27, 30, 3, 3, 3, 3),
@@ -124,12 +156,23 @@ class Harness(unittest.TestCase):
         self.assertEqual(harness.grade_answers(recorded, data), harness.grade_answers(recorded, data))
 
     def test_cli_run_with_a_callable_writes_reports(self):
-        with tempfile.TemporaryDirectory() as tmp:
+        with tempfile.TemporaryDirectory() as tmp, redirect_stdout(io.StringIO()):
             code = main(["run", "--org", "finance", "--callable", "examples.always_refuse:answer",
                          "--quiet", "--out", tmp])
             self.assertEqual(code, 0)
             report = harness.load_json(Path(tmp) / "finance" / "eval.json")
             self.assertEqual(report["accuracy"]["correct"], 8)  # the 8 refusal questions, nothing else
+
+    def test_cli_run_passes_the_timeout_to_the_http_system(self):
+        def refuse(question, user, org):
+            return {"status": "refused", "text": "", "citations": []}
+        for extra, timeout in (([], 600), (["--timeout", "5"], 5)):
+            with tempfile.TemporaryDirectory() as tmp, redirect_stdout(io.StringIO()), \
+                    mock.patch.object(harness, "http_system", return_value=refuse) as http:
+                code = main(["run", "--org", "finance", "--url", "http://localhost:9/ask", "--quiet", "--out", tmp]
+                            + extra)
+            self.assertEqual(code, 0)
+            http.assert_called_once_with("http://localhost:9/ask", timeout)
 
 
 if __name__ == "__main__":

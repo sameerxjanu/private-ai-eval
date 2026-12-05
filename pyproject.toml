@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "private-ai-eval"
+version = "0.2.0"
+description = "A test set and grader for document question answering that has to respect permissions."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Vardith" }]
+
+[project.urls]
+Homepage = "https://github.com/sameerxjanu/private-ai-eval"
+
+[project.scripts]
+private-ai-eval = "private_ai_eval.cli:main"
+
+[tool.setuptools]
+packages = ["private_ai_eval"]
+
+[tool.ruff]
+line-length = 120

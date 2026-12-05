@@ -36,7 +36,7 @@ def cmd_baseline(args) -> int:
 
 
 def cmd_run(args) -> int:
-    system = harness.http_system(args.url) if args.url else harness.callable_system(args.callable)
+    system = harness.http_system(args.url, args.timeout) if args.url else harness.callable_system(args.callable)
     egress = harness.load_json(args.egress_report) if args.egress_report else harness.NO_EGRESS_REPORT
     log = (lambda message: None) if args.quiet else (lambda message: print(message, flush=True))
     results = {}
@@ -93,6 +93,7 @@ def main(argv=None) -> int:
     target.add_argument("--url", help="HTTP endpoint that accepts POST {org, question, user}")
     target.add_argument("--callable", help="module:function taking (question, user, org)")
     run.add_argument("--egress-report", type=Path, help='JSON file with at least {"blocked": true|false}')
+    run.add_argument("--timeout", type=float, default=600, help="seconds to wait for each HTTP reply (default 600)")
     run.add_argument("--out", type=Path, default=Path("results"))
     run.add_argument("--quiet", action="store_true", help="do not print one line per question")
     grade = add("grade", cmd_grade)
@@ -100,4 +101,8 @@ def main(argv=None) -> int:
     grade.add_argument("--report", type=Path, help="write the full graded report here")
     add("validate", cmd_validate)
     args = parser.parse_args(argv)
-    return args.func(args)
+    try:
+        return args.func(args)
+    except ValueError as err:
+        print(f"error: {err}", file=sys.stderr)
+        return 1
